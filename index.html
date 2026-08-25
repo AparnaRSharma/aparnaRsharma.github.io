@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Centre for Quantitative Glaciology</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      color: #17313a;
+      background: #f5f7f5;
+      line-height: 1.6;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    /* NAVIGATION */
+
+    nav {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      padding: 20px 7%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: rgba(8, 30, 37, 0.92);
+      color: white;
+      z-index: 1000;
+    }
+
+    .logo {
+      font-size: 1.1rem;
+      font-weight: bold;
+      letter-spacing: 3px;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 30px;
+      font-size: 0.85rem;
+    }
+
+    nav a:hover {
+      opacity: 0.65;
+    }
+
+    /* HERO */
+
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      padding: 120px 8%;
+      color: white;
+
+      background:
+        linear-gradient(
+          rgba(5, 28, 35, 0.62),
+          rgba(5, 28, 35, 0.62)
+        ),
+        url("https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=2200&q=85");
+
+      background-size: cover;
+      background-position: center;
+    }
+
+    .hero-content {
+      max-width: 850px;
+    }
+
+    .eyebrow {
+      text-transform: uppercase;
+      letter-spacing: 4px;
+      font-size: 0.75rem;
+      margin-bottom: 20px;
+      opacity: 0.75;
+    }
+
+    h1 {
+      font-family: Georgia, serif;
+      font-size: clamp(3.2rem, 7vw, 6.5rem);
+      font-weight: normal;
+      line-height: 1.02;
+      margin-bottom: 25px;
+    }
+
+    .tagline {
+      font-size: 1.05rem;
+      letter-spacing: 3px;
+      margin-bottom: 30px;
+    }
+
+    .hero-description {
+      max-width: 620px;
+      font-size: 1.2rem;
+      margin-bottom: 35px;
+    }
+
+    .button {
+      display: inline-block;
+      padding: 13px 24px;
+      border: 1px solid white;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      font-size: 0.75rem;
+      transition: 0.3s;
+    }
+
+    .button:hover {
+      background: white;
+      color: #17313a;
+    }
+
+    /* GENERAL SECTIONS */
+
+    section {
+      padding: 110px 8%;
+    }
+
+    .section-label {
+      text-transform: uppercase;
+      letter-spacing: 4px;
+      font-size: 0.7rem;
+      color: #58747b;
+      margin-bottom: 15px;
+    }
+
+    h2 {
+      font-family: Georgia, serif;
+      font-weight: normal;
+      font-size: clamp(2.5rem, 5vw, 4.5rem);
+      line-height: 1.1;
+      margin-bottom: 25px;
+    }
+
+    /* ABOUT */
+
+    .about {
+      max-width: 1050px;
+    }
+
+    .about p {
+      max-width: 760px;
+      font-size: 1.2rem;
+      color: #4d5d61;
+    }
+
+    /* RESEARCH */
+
+    .research {
+      background: #e7eeec;
+    }
+
+    .research-intro {
+      max-width: 650px;
+      margin-bottom: 60px;
+      color: #526467;
+    }
+
+    .research-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1px;
+      background: #b9c5c3;
+    }
+
+    .research-card {
+      background: #e7eeec;
+      padding: 40px 30px;
+      min-height: 230px;
+    }
+
+    .research-number {
+      font-size: 0.75rem;
+      letter-spacing: 2px;
+      color: #718487;
+    }
+
+    .research-card h3 {
+      margin: 25px 0 12px;
+      font-size: 1.25rem;
+    }
+
+    .research-card p {
+      color: #59696c;
+      font-size: 0.95rem;
+    }
+
+    /* FOCUS */
+
+    .focus {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      padding: 0;
+    }
+
+    .focus-image {
+      min-height: 600px;
+
+      background:
+        linear-gradient(
+          rgba(7, 37, 45, 0.15),
+          rgba(7, 37, 45, 0.15)
+        ),
+        url("https://images.unsplash.com/photo-1528164344705-47542687000d?auto=format&fit=crop&w=1500&q=85");
+
+      background-size: cover;
+      background-position: center;
+    }
+
+    .focus-text {
+      padding: 100px 10%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .focus-text p {
+      color: #566568;
+      max-width: 550px;
+      margin-bottom: 20px;
+    }
+
+    /* PEOPLE */
+
+    .person {
+      border-top: 1px solid #c8d0ce;
+      border-bottom: 1px solid #c8d0ce;
+      padding: 45px 0;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 50px;
+    }
+
+    .person h3 {
+      font-family: Georgia, serif;
+      font-size: 2.5rem;
+      font-weight: normal;
+    }
+
+    .role {
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      font-size: 0.7rem;
+      color: #6a7c80;
+      margin-bottom: 10px;
+    }
+
+    .bio {
+      color: #526164;
+    }
+
+    /* MANIFESTO */
+
+    .manifesto {
+      background: #17313a;
+      color: white;
+      text-align: center;
+      padding: 130px 8%;
+    }
+
+    .manifesto p {
+      font-family: Georgia, serif;
+      font-size: clamp(2rem, 4vw, 4rem);
+      line-height: 1.2;
+    }
+
+    /* CONTACT */
+
+    .contact {
+      max-width: 900px;
+    }
+
+    .contact p {
+      max-width: 650px;
+      color: #58676a;
+      font-size: 1.1rem;
+    }
+
+    .email {
+      display: inline-block;
+      margin-top: 25px;
+      font-weight: bold;
+      border-bottom: 1px solid #17313a;
+      padding-bottom: 5px;
+    }
+
+    /* FOOTER */
+
+    footer {
+      background: #0d232a;
+      color: #b9c7c9;
+      padding: 35px 8%;
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.8rem;
+    }
+
+    /* MOBILE */
+
+    @media (max-width: 800px) {
+
+      nav ul {
+        display: none;
+      }
+
+      .research-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .focus {
+        grid-template-columns: 1fr;
+      }
+
+      .focus-image {
+        min-height: 400px;
+      }
+
+      .person {
+        grid-template-columns: 1fr;
+      }
+
+      footer {
+        flex-direction: column;
+        gap: 10px;
+      }
+    }
+  </style>
+</head>
+
+
+<body>
+
+  <!-- NAVIGATION -->
+
+  <nav>
+    <div class="logo">CQG</div>
+
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#research">Research</a></li>
+      <li><a href="#focus">Focus</a></li>
+      <li><a href="#people">People</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+
+  <!-- HERO -->
+
+  <section class="hero">
+
+    <div class="hero-content">
+
+      <p class="eyebrow">
+        Independent Research Initiative
+      </p>
+
+      <h1>
+        Centre for<br>
+        Quantitative Glaciology
+      </h1>
+
+      <p class="tagline">
+        Mathematics · Models · Observations · Glaciers
+      </p>
+
+      <p class="hero-description">
+        Developing quantitative and computational approaches
+        to understand glaciers and their response to a changing climate.
+      </p>
+
+      <a href="#research" class="button">
+        Explore our research
+      </a>
+
+    </div>
+
+  </section>
+
+
+  <!-- ABOUT -->
+
+  <section id="about">
+
+    <div class="about">
+
+      <p class="section-label">
+        About CQG
+      </p>
+
+      <h2>
+        Glaciers are dynamic physical systems.
+      </h2>
+
+      <p>
+        The Centre for Quantitative Glaciology is an independent
+        research initiative focused on using mathematics,
+        computation, remote sensing and observations to investigate
+        how glaciers evolve across timescales.
+      </p>
+
+    </div>
+
+  </section>
+
+
+  <!-- RESEARCH -->
+
+  <section class="research" id="research">
+
+    <p class="section-label">
+      Research
+    </p>
+
+    <h2>
+      Questions, not boundaries.
+    </h2>
+
+    <p class="research-intro">
+      We work across mathematics, physics, Earth science and
+      data-driven methods to understand glacier change.
+    </p>
+
+
+    <div class="research-grid">
+
+      <div class="research-card">
+        <span class="research-number">01</span>
+        <h3>Glacier Dynamics</h3>
+        <p>
+          Ice flow, geometry, velocity, retreat and the physical
+          controls on glacier evolution.
+        </p>
+      </div>
+
+
+      <div class="research-card">
+        <span class="research-number">02</span>
+        <h3>Computational Glaciology</h3>
+        <p>
+          Numerical and mathematical modelling of glaciers and
+          their response to changing forcing.
+        </p>
+      </div>
+
+
+      <div class="research-card">
+        <span class="research-number">03</span>
+        <h3>Remote Sensing</h3>
+        <p>
+          Satellite observations, digital elevation models,
+          glacier velocity and long-term change.
+        </p>
+      </div>
+
+
+      <div class="research-card">
+        <span class="research-number">04</span>
+        <h3>Glacier–Climate Interactions</h3>
+        <p>
+          Connecting climate variability and change with
+          spatially heterogeneous glacier responses.
+        </p>
+      </div>
+
+
+      <div class="research-card">
+        <span class="research-number">05</span>
+        <h3>Glacial Lakes & Hazards</h3>
+        <p>
+          Understanding glacier-lake evolution and
+          cryosphere-related hazards.
+        </p>
+      </div>
+
+
+      <div class="research-card">
+        <span class="research-number">06</span>
+        <h3>Paleoglaciology</h3>
+        <p>
+          Exploring glacier histories across longer
+          climatic and geological timescales.
+        </p>
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- CURRENT FOCUS -->
+
+  <section class="focus" id="focus">
+
+    <div class="focus-image"></div>
+
+    <div class="focus-text">
+
+      <p class="section-label">
+        Current Scientific Focus
+      </p>
+
+      <h2>
+        Himalayan glacier dynamics
+      </h2>
+
+      <p>
+        Our initial focus is on the glaciers of the Himalaya:
+        quantifying observed change and investigating the
+        physical mechanisms that control glacier response
+        to climate forcing.
+      </p>
+
+      <p>
+        Research projects and reproducible resources will be
+        added as the initiative develops.
+      </p>
+
+    </div>
+
+  </section>
+
+
+  <!-- PEOPLE -->
+
+  <section id="people">
+
+    <p class="section-label">
+      People
+    </p>
+
+    <div class="person">
+
+      <div>
+
+        <p class="role">
+          Founder · Independent Researcher
+        </p>
+
+        <h3>
+          Aparna Sharma
+        </h3>
+
+      </div>
+
+      <div class="bio">
+
+        <p>
+          <strong>MSc Applied Mathematics</strong>
+        </p>
+
+        <p>
+          Research interests include glacier dynamics,
+          computational modelling, remote sensing and
+          Himalayan cryosphere change.
+        </p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- MANIFESTO -->
+
+  <section class="manifesto">
+
+    <p>
+      “The aim is not to fit glaciers into disciplines,
+      but to use the right tools to understand them.”
+    </p>
+
+  </section>
+
+
+  <!-- CONTACT -->
+
+  <section class="contact" id="contact">
+
+    <p class="section-label">
+      Contact
+    </p>
+
+    <h2>
+      Interested in quantitative glaciology?
+    </h2>
+
+    <p>
+      CQG is an emerging independent research initiative.
+      Collaboration, discussion and research ideas are welcome.
+    </p>
+
+    <a class="email" href="mailto:contact@example.com">
+      contact@example.com →
+    </a>
+
+  </section>
+
+
+  <!-- FOOTER -->
+
+  <footer>
+
+    <span>
+      <strong>Centre for Quantitative Glaciology</strong>
+      · Independent research initiative
+    </span>
+
+    <span>
+      © 2026 CQG
+    </span>
+
+  </footer>
+
+</body>
+</html>
