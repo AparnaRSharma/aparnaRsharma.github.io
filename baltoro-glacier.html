@@ -1,0 +1,372 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Baltoro Glacier | CQG</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f3f7fa;
+  color: #263746;
+  line-height: 1.65;
+}
+
+header {
+  background: #102b46;
+  color: white;
+  padding: 18px 7%;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 22px;
+  font-size: 14px;
+}
+
+main {
+  max-width: 1200px;
+  margin: auto;
+  padding: 35px 24px 60px;
+}
+
+.hero {
+  margin-bottom: 30px;
+}
+
+.hero h1 {
+  color: #123653;
+  font-size: 38px;
+  margin-bottom: 5px;
+}
+
+.subtitle {
+  color: #61798b;
+  margin-top: 0;
+}
+
+h2 {
+  color: #123653;
+  margin-top: 0;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin: 25px 0 38px;
+}
+
+.photo-card {
+  background: white;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 3px 12px rgba(20, 50, 75, 0.08);
+}
+
+.photo-card img {
+  width: 100%;
+  height: 245px;
+  object-fit: cover;
+  display: block;
+}
+
+.photo-credit {
+  padding: 12px 14px;
+  font-size: 12px;
+  color: #526879;
+}
+
+.photo-credit a {
+  color: #176b91;
+  text-decoration: none;
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px;
+  margin: 35px 0;
+}
+
+.info-box {
+  background: white;
+  border-radius: 18px;
+  padding: 25px;
+  box-shadow: 0 3px 12px rgba(20, 50, 75, 0.07);
+}
+
+.info-box h2 {
+  border-bottom: 2px solid #dce8ef;
+  padding-bottom: 12px;
+}
+
+.info-box ul {
+  padding-left: 20px;
+}
+
+.info-box li {
+  margin-bottom: 10px;
+}
+
+.references {
+  background: white;
+  border-radius: 18px;
+  padding: 28px;
+  margin-top: 35px;
+}
+
+.references li {
+  margin-bottom: 13px;
+}
+
+.references a {
+  color: #176b91;
+  overflow-wrap: anywhere;
+}
+
+footer {
+  background: #102b46;
+  color: #dce8ef;
+  text-align: center;
+  padding: 22px;
+  font-size: 13px;
+}
+
+@media (max-width: 800px) {
+  .gallery {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .info-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 520px) {
+  nav {
+    align-items: flex-start;
+    gap: 12px;
+    flex-direction: column;
+  }
+
+  nav a {
+    margin: 0 12px 0 0;
+  }
+
+  .gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .hero h1 {
+    font-size: 30px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <nav>
+    <div class="logo">CQG</div>
+    <div>
+      <a href="index.html">Home</a>
+      <a href="himalayan-glacier-atlas.html">Glacier Atlas</a>
+    </div>
+  </nav>
+</header>
+
+<main>
+
+<section class="hero">
+  <h1>Baltoro Glacier</h1>
+  <p class="subtitle">Eastern Karakoram · Gilgit-Baltistan, Pakistan</p>
+  <p>
+    One of the major valley glacier systems of the Karakoram,
+    Baltoro Glacier flows through a landscape of high peaks,
+    extensive debris cover and interconnected tributary glaciers.
+  </p>
+</section>
+
+<section>
+  <h2>Photographic Collection</h2>
+
+  <div class="gallery">
+
+    <article class="photo-card">
+      <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Baltoro%20Glacier.png"
+           alt="Aerial view of Baltoro Glacier">
+      <div class="photo-credit">
+        Photograph: Arsalan Majid, 21 May 2018.
+        <a href="https://commons.wikimedia.org/wiki/File:Baltoro_Glacier.png" target="_blank">Original image</a>.
+        Licence: CC BY-SA 4.0.
+      </div>
+    </article>
+
+    <article class="photo-card">
+      <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Baltoro.jpg"
+           alt="View from Baltoro Glacier towards Masherbrum">
+      <div class="photo-credit">
+        Photograph: Zacharie Grossen, 21 July 2015.
+        <a href="https://commons.wikimedia.org/wiki/File:Baltoro.jpg" target="_blank">Original image</a>.
+        Licence: CC BY-SA 4.0.
+      </div>
+    </article>
+
+    <article class="photo-card">
+      <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Baltoro%20Glacier.jpg"
+           alt="Baltoro Glacier near Concordia">
+      <div class="photo-credit">
+        Photograph: Shahnawaz Zafar, 11 January 2013.
+        <a href="https://commons.wikimedia.org/wiki/File:Baltoro_Glacier.jpg" target="_blank">Original image</a>.
+        Licence: CC BY-SA 3.0.
+      </div>
+    </article>
+
+    <article class="photo-card">
+      <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Glacier%20-%20Baltoro%20Glacier.jpg"
+           alt="Hanging glacier above Baltoro">
+      <div class="photo-credit">
+        Photograph: Aapkamajid, 19 June 2011.
+        <a href="https://commons.wikimedia.org/wiki/File:Glacier_-_Baltoro_Glacier.jpg" target="_blank">Original image</a>.
+        Licence: CC BY-SA 3.0.
+      </div>
+    </article>
+
+    <article class="photo-card">
+      <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Clear%20Water%20-%20Baltoro%20Glacier.jpg"
+           alt="Meltwater on Baltoro Glacier">
+      <div class="photo-credit">
+        Photograph: Sallahuddin shah, 22 June 2010.
+        <a href="https://commons.wikimedia.org/wiki/File:Clear_Water_-_Baltoro_Glacier.jpg" target="_blank">Original image</a>.
+        Licence: CC BY-SA 4.0.
+      </div>
+    </article>
+
+    <article class="photo-card">
+      <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Baltoro%20Glacier%2C%20Pakistan.jpg"
+           alt="Baltoro Glacier in Pakistan">
+      <div class="photo-credit">
+        Photograph: Thsulemani, 29 June 2012.
+        <a href="https://commons.wikimedia.org/wiki/File:Baltoro_Glacier,_Pakistan.jpg" target="_blank">Original image</a>.
+        Licence: CC BY-SA 3.0.
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<section class="info-grid">
+
+  <div class="info-box">
+    <h2>Geographical Information</h2>
+    <ul>
+      <li><strong>Mountain range:</strong> Karakoram</li>
+      <li><strong>Region:</strong> Gilgit-Baltistan, northern Pakistan</li>
+      <li><strong>Drainage:</strong> Indus River basin</li>
+      <li><strong>Glacier type:</strong> Valley glacier system</li>
+      <li><strong>Approximate length:</strong> 62–63 km, depending on the mapped flowline and glacier boundary</li>
+      <li><strong>Reported glacier area:</strong> Estimates vary; approximately 524–660 km² in different studies and delineations.</li>
+      <li><strong>Terminus elevation:</strong> Approximately 3,410 m a.s.l.</li>
+      <li><strong>Major tributaries:</strong> Godwin Austen Glacier and Baltoro South Glacier</li>
+      <li><strong>Confluence:</strong> The major tributaries meet near Concordia, at approximately 4,600 m a.s.l.</li>
+    </ul>
+    <p>
+      Baltoro has a substantial debris-covered ablation zone.
+      Its glacier system includes several tributaries and a
+      prominent main trunk flowing westward from Concordia.
+    </p>
+  </div>
+
+  <div class="info-box">
+    <h2>Historical Changes</h2>
+    <ul>
+      <li><strong>1954–2004:</strong> A comparison of historical photographs reported approximately 200 m of retreat in the studied southern part of the glacier tongue.</li>
+      <li><strong>1913–2004:</strong> An earlier analysis reported limited terminus fluctuations and an approximately 65 m cumulative change in terminus position.</li>
+      <li><strong>2001–2012:</strong> Research documented changes in the glacier's surface cover, including debris-covered areas.</li>
+      <li><strong>1992–2017:</strong> Satellite observations were used to investigate glacier surface velocity and its relationship with climate and supraglacial lakes.</li>
+      <li><strong>2016–2020:</strong> Researchers examined the seasonal evolution of supraglacial lakes on Baltoro Glacier.</li>
+    </ul>
+    <p>
+      These observations describe different periods and parts of
+      the glacier. They should not be interpreted as one continuous
+      measurement of terminus retreat or glacier-wide mass loss.
+    </p>
+  </div>
+
+</section>
+
+<section class="references">
+  <h2>References</h2>
+
+  <ol>
+    <li>
+      Mayer, C., Lambrecht, A., Belò, M., Smiraglia, C., and Diolaiuti, G. (2006).
+      <em>Glaciological characteristics of the ablation zone of Baltoro glacier, Karakoram, Pakistan.</em>
+      Annals of Glaciology, 43.
+      <a href="https://doi.org/10.3189/172756406781812104" target="_blank">https://doi.org/10.3189/172756406781812104</a>
+    </li>
+
+    <li>
+      <em>Changes in glacier surface cover on Baltoro glacier, Karakoram, north Pakistan, 2001–2012.</em>
+      Journal of Maps (2017).
+      <a href="https://doi.org/10.1080/17445647.2016.1264319" target="_blank">https://doi.org/10.1080/17445647.2016.1264319</a>
+    </li>
+
+    <li>
+      <em>Impacts of Climate and Supraglacial Lakes on the Surface Velocity of Baltoro Glacier from 1992 to 2017.</em>
+      Remote Sensing (2018).
+      <a href="https://doi.org/10.3390/rs10111681" target="_blank">https://doi.org/10.3390/rs10111681</a>
+    </li>
+
+    <li>
+      <em>Seasonal Evolution of Supraglacial Lakes on Baltoro Glacier From 2016 to 2020.</em>
+      Frontiers in Earth Science (2021).
+      <a href="https://doi.org/10.3389/feart.2021.725394" target="_blank">https://doi.org/10.3389/feart.2021.725394</a>
+    </li>
+
+    <li>
+      Mayer, C., et al. (2006).
+      <em>Glaciological characteristics of the ablation zone of Baltoro glacier, Karakoram, Pakistan.</em>
+      Historical terminus observations and glacier characteristics.
+      <a href="https://www.cambridge.org/core/services/aop-cambridge-core/content/view/15D82A0F246442DDBD05B3DEA3585B20/S0260305500261843a.pdf" target="_blank">Read paper</a>.
+    </li>
+  </ol>
+
+  <p>
+    <strong>Photographic credits:</strong> All six photographs are
+    linked to their original Wikimedia Commons file pages.
+    Please consult the individual file pages for licence terms
+    and attribution details.
+  </p>
+</section>
+
+</main>
+
+<footer>
+  Centre for Quantitative Glaciology · CQG
+</footer>
+
+</body>
+</html>
