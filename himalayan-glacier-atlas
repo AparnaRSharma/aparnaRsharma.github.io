@@ -1,0 +1,305 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Himalayan Glacier Atlas | CQG</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f7f6;
+  color: #23332f;
+}
+
+header {
+  background: #173d36;
+  color: white;
+  padding: 45px 8%;
+}
+
+header a {
+  color: #d9e9df;
+  text-decoration: none;
+}
+
+header h1 {
+  font-size: 38px;
+  margin-bottom: 12px;
+}
+
+header p {
+  max-width: 650px;
+  line-height: 1.7;
+  color: #dce8e3;
+}
+
+main {
+  max-width: 1150px;
+  margin: auto;
+  padding: 35px 22px;
+}
+
+.intro {
+  line-height: 1.8;
+  max-width: 800px;
+}
+
+.search {
+  width: 100%;
+  padding: 15px;
+  margin: 25px 0;
+  border: 1px solid #cbd5d0;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+h2 {
+  margin-top: 35px;
+  color: #173d36;
+}
+
+.region {
+  margin-top: 35px;
+}
+
+.glacier-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 20px;
+}
+
+.glacier-card {
+  background: white;
+  border-radius: 10px;
+  padding: 22px;
+  border: 1px solid #e0e6e2;
+}
+
+.glacier-card h3 {
+  margin-top: 0;
+  color: #245b4e;
+}
+
+.glacier-card p {
+  color: #68766f;
+  line-height: 1.6;
+  font-size: 14px;
+}
+
+.glacier-card a {
+  display: inline-block;
+  margin-top: 8px;
+  color: #176b57;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.note {
+  background: #e7efeb;
+  padding: 20px;
+  border-radius: 8px;
+  margin-top: 40px;
+  line-height: 1.7;
+}
+
+footer {
+  background: #173d36;
+  color: white;
+  padding: 25px;
+  text-align: center;
+  margin-top: 50px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <a href="index.html">← Centre for Quantitative Glaciology</a>
+  <h1>Himalayan Glacier Atlas</h1>
+  <p>
+    Explore the glaciers of the Himalaya through photographs,
+    satellite imagery and scientific resources.
+  </p>
+</header>
+
+<main>
+
+<section class="intro">
+  <h2>Discover the Himalayan cryosphere</h2>
+  <p>
+    The Himalayan Glacier Atlas is an open visual directory
+    developed by the Centre for Quantitative Glaciology (CQG).
+    It aims to bring together photographs and visual records
+    of glaciers across the Himalayan region, with appropriate
+    attribution to the original creators.
+  </p>
+  <p>
+    Select a glacier to explore its image collection.
+    This directory is a growing project.
+  </p>
+</section>
+
+<input
+  class="search"
+  type="text"
+  id="glacierSearch"
+  placeholder="Search for a glacier..."
+  onkeyup="searchGlaciers()"
+>
+
+<div id="glacierDirectory">
+
+<section class="region">
+<h2>Karakoram</h2>
+<div class="glacier-grid">
+
+<div class="glacier-card">
+<h3>Siachen Glacier</h3>
+<p>Karakoram Range · Eastern Karakoram</p>
+<a href="https://commons.wikimedia.org/wiki/Category:Siachen_Glacier" target="_blank">Explore image collection →</a>
+</div>
+
+<div class="glacier-card">
+<h3>Baltoro Glacier</h3>
+<p>Karakoram Range · Pakistan</p>
+<a href="https://commons.wikimedia.org/wiki/Category:Baltoro_Glacier" target="_blank">Explore image collection →</a>
+</div>
+
+<div class="glacier-card">
+<h3>Biafo Glacier</h3>
+<p>Karakoram Range · Pakistan</p>
+<a href="https://commons.wikimedia.org/wiki/Category:Biafo_Glacier" target="_blank">Explore image collection →</a>
+</div>
+
+<div class="glacier-card">
+<h3>Hispar Glacier</h3>
+<p>Karakoram Range · Pakistan</p>
+<a href="https://commons.wikimedia.org/wiki/Category:Hispar_Glacier" target="_blank">Explore image collection →</a>
+</div>
+
+</div>
+</section>
+
+<section class="region">
+<h2>Western Himalaya</h2>
+<div class="glacier-grid">
+
+<div class="glacier-card">
+<h3>Gangotri Glacier</h3>
+<p>Uttarakhand · India</p>
+<a href="https://commons.wikimedia.org/wiki/Category:Gangotri_Glacier" target="_blank">Explore image collection →</a>
+</div>
+
+<div class="glacier-card">
+<h3>Milam Glacier</h3>
+<p>Uttarakhand · India</p>
+<a href="https://commons.wikimedia.org/wiki/Category:Milam_Glacier" target="_blank">Explore image collection →</a>
+</div>
+
+<div class="glacier-card">
+<h3>Pindari Glacier</h3>
+<p>Uttarakhand · India</p>
+<a href="https://commons.wikimedia.org/wiki/Category:Pindari_Glacier" target="_blank">Explore image collection →</a>
+</div>
+
+<div class="glacier-card">
+<h3>Chhota Shigri Glacier</h3>
+<p>Himachal Pradesh · India</p>
+<a href="https://commons.wikimedia.org/wiki/Category:Chhota_Shigri_Glacier" target="_blank">Explore image collection →</a>
+</div>
+
+</div>
+</section>
+
+<section class="region">
+<h2>Nepal Himalaya</h2>
+<div class="glacier-grid">
+
+<div class="glacier-card">
+<h3>Khumbu Glacier</h3>
+<p>Everest Region · Nepal</p>
+<a href="https://commons.wikimedia.org/wiki/Category:Khumbu_Glacier" target="_blank">Explore image collection →</a>
+</div>
+
+<div class="glacier-card">
+<h3>Imja Glacier</h3>
+<p>Everest Region · Nepal</p>
+<a href="https://commons.wikimedia.org/wiki/Category:Imja_Glacier" target="_blank">Explore image collection →</a>
+</div>
+
+<div class="glacier-card">
+<h3>Langtang Glacier</h3>
+<p>Langtang Himal · Nepal</p>
+<a href="https://commons.wikimedia.org/wiki/Category:Langtang_Glacier" target="_blank">Explore image collection →</a>
+</div>
+
+<div class="glacier-card">
+<h3>Yala Glacier</h3>
+<p>Langtang Himal · Nepal</p>
+<a href="https://commons.wikimedia.org/wiki/Category:Yala_Glacier" target="_blank">Explore image collection →</a>
+</div>
+
+</div>
+</section>
+
+<section class="region">
+<h2>Eastern Himalaya and Bhutan</h2>
+<div class="glacier-grid">
+
+<div class="glacier-card">
+<h3>Zemu Glacier</h3>
+<p>Sikkim · India</p>
+<a href="https://commons.wikimedia.org/wiki/Category:Zemu_Glacier" target="_blank">Explore image collection →</a>
+</div>
+
+<div class="glacier-card">
+<h3>Raphstreng Glacier</h3>
+<p>Bhutan Himalaya · Bhutan</p>
+<a href="https://commons.wikimedia.org/wiki/Category:Raphstreng_Glacier" target="_blank">Explore image collection →</a>
+</div>
+
+</div>
+</section>
+
+</div>
+
+<div class="note">
+<strong>About image attribution</strong>
+<p>
+This atlas links to external image collections. Images remain
+hosted by their respective repositories and creators.
+Before reproducing any image on CQG, we will check its individual
+creator, source and licence, and display the required attribution.
+</p>
+</div>
+
+</main>
+
+<footer>
+<p>Centre for Quantitative Glaciology (CQG)</p>
+<p>Himalayan Glacier Atlas · An open visual resource</p>
+</footer>
+
+<script>
+function searchGlaciers() {
+  let input = document.getElementById("glacierSearch");
+  let filter = input.value.toLowerCase();
+  let cards = document.querySelectorAll(".glacier-card");
+
+  cards.forEach(function(card) {
+    let text = card.innerText.toLowerCase();
+    card.style.display = text.includes(filter) ? "" : "none";
+  });
+}
+</script>
+
+</body>
+</html>
