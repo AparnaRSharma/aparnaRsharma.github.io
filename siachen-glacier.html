@@ -1,416 +1,796 @@
 
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Siachen Glacier | CQG Himalayan Glacier Atlas</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<style>
-* { box-sizing: border-box; }
+  <title>Siachen Glacier | Himalayan Glacier Atlas | CQG</title>
 
-body {
-  margin: 0;
-  font-family: Arial, sans-serif;
-  background: #f5f7f6;
-  color: #263b35;
-}
+  <meta name="description"
+    content="Photographic and scientific profile of Siachen Glacier, Eastern Karakoram. An initiative of the Centre for Quantitative Glaciology.">
 
-header {
-  background: #173d36;
-  color: white;
-  padding: 40px 8%;
-}
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
 
-header a {
-  color: #d9e9df;
-  text-decoration: none;
-}
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f3f7fa;
+      color: #253746;
+      line-height: 1.7;
+    }
 
-header h1 {
-  font-size: 38px;
-  margin-bottom: 10px;
-}
+    header {
+      background: #102b3f;
+      color: white;
+      padding: 22px 8%;
+    }
 
-header p {
-  line-height: 1.7;
-  max-width: 700px;
-}
+    .nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
 
-main {
-  max-width: 1050px;
-  margin: auto;
-  padding: 35px 22px;
-}
+    .logo {
+      font-size: 22px;
+      font-weight: bold;
+      letter-spacing: 2px;
+    }
 
-section { margin-bottom: 40px; }
+    .nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 20px;
+      font-size: 14px;
+    }
 
-h2 { color: #245b4e; }
+    .nav a:hover {
+      color: #9bd5e8;
+    }
 
-p { line-height: 1.8; }
+    .hero {
+      background: linear-gradient(135deg, #173e57, #356b82);
+      color: white;
+      padding: 65px 8%;
+    }
 
-.gallery {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  gap: 25px;
-}
+    .hero h1 {
+      font-size: clamp(34px, 5vw, 54px);
+      margin-bottom: 12px;
+    }
 
-.photo {
-  background: white;
-  border-radius: 10px;
-  overflow: hidden;
-  border: 1px solid #e0e6e2;
-}
+    .hero p {
+      max-width: 700px;
+      font-size: 17px;
+      color: #d9eaf1;
+    }
 
-.photo img {
-  display: block;
-  width: 100%;
-  height: 260px;
-  object-fit: cover;
-}
+    .hero-label {
+      display: inline-block;
+      margin-bottom: 15px;
+      padding: 5px 12px;
+      border: 1px solid #8ebdce;
+      border-radius: 30px;
+      font-size: 12px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
 
-.caption {
-  padding: 18px;
-}
+    main {
+      max-width: 1250px;
+      margin: auto;
+      padding: 45px 25px;
+    }
 
-.credit {
-  font-size: 13px;
-  color: #65756e;
-  line-height: 1.7;
-}
+    .section-heading {
+      margin-bottom: 25px;
+    }
 
-.credit a {
-  color: #176b57;
-}
+    .section-heading h2 {
+      color: #173e57;
+      font-size: 27px;
+      margin-bottom: 6px;
+    }
 
-.note {
-  background: #e7efeb;
-  padding: 20px;
-  border-radius: 8px;
-}
+    .section-heading p {
+      color: #657987;
+      font-size: 14px;
+    }
 
-footer {
-  background: #173d36;
-  color: white;
-  text-align: center;
-  padding: 25px;
-}
-</style>
+    /* PHOTO GALLERY */
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 22px;
+      margin-bottom: 55px;
+    }
+
+    .photo {
+      background: white;
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1px solid #dce6ec;
+      box-shadow: 0 4px 15px rgba(25, 54, 73, 0.06);
+    }
+
+    .photo img {
+      display: block;
+      width: 100%;
+      height: 245px;
+      object-fit: cover;
+      background: #dce8ee;
+    }
+
+    .caption {
+      padding: 17px;
+    }
+
+    .caption h3 {
+      color: #173e57;
+      font-size: 17px;
+      margin-bottom: 9px;
+    }
+
+    .credit {
+      color: #647783;
+      font-size: 12px;
+      line-height: 1.8;
+      overflow-wrap: anywhere;
+    }
+
+    .credit a {
+      color: #24718d;
+      text-decoration: none;
+    }
+
+    .credit a:hover {
+      text-decoration: underline;
+    }
+
+    /* INFORMATION BOXES */
+
+    .information-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 24px;
+      align-items: stretch;
+      margin-bottom: 55px;
+    }
+
+    .info-box {
+      background: white;
+      border: 1px solid #dce6ec;
+      border-radius: 18px;
+      padding: 28px;
+      box-shadow: 0 5px 18px rgba(25, 54, 73, 0.06);
+    }
+
+    .info-box h2 {
+      color: #173e57;
+      font-size: 23px;
+      margin-bottom: 16px;
+    }
+
+    .info-box h3 {
+      color: #28617a;
+      font-size: 16px;
+      margin-top: 23px;
+      margin-bottom: 8px;
+    }
+
+    .info-box p {
+      color: #536775;
+      font-size: 14px;
+      margin-bottom: 13px;
+    }
+
+    .info-box ul {
+      padding-left: 20px;
+      color: #536775;
+      font-size: 14px;
+    }
+
+    .info-box li {
+      margin-bottom: 9px;
+    }
+
+    .data-note {
+      background: #eef5f8;
+      border-left: 3px solid #4b91a9;
+      padding: 12px 15px;
+      margin-top: 20px;
+      font-size: 12px;
+      color: #536775;
+    }
+
+    /* REFERENCES */
+
+    .references {
+      background: white;
+      border: 1px solid #dce6ec;
+      border-radius: 18px;
+      padding: 30px;
+      margin-bottom: 25px;
+      box-shadow: 0 5px 18px rgba(25, 54, 73, 0.05);
+    }
+
+    .references h2 {
+      color: #173e57;
+      font-size: 25px;
+      margin-bottom: 20px;
+    }
+
+    .reference-item {
+      padding: 16px 0;
+      border-bottom: 1px solid #e5edf1;
+      font-size: 14px;
+      color: #536775;
+    }
+
+    .reference-item:last-child {
+      border-bottom: none;
+    }
+
+    .reference-item a {
+      color: #24718d;
+      text-decoration: none;
+      overflow-wrap: anywhere;
+    }
+
+    .reference-item a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      background: #102b3f;
+      color: #d8e6ed;
+      text-align: center;
+      padding: 28px 15px;
+      font-size: 13px;
+    }
+
+    footer p {
+      margin: 4px 0;
+    }
+
+    @media (max-width: 850px) {
+      .gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .information-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 550px) {
+      header {
+        padding: 18px 6%;
+      }
+
+      .nav {
+        align-items: flex-start;
+      }
+
+      .nav a {
+        margin-left: 0;
+        margin-right: 13px;
+      }
+
+      .hero {
+        padding: 45px 6%;
+      }
+
+      main {
+        padding: 35px 16px;
+      }
+
+      .gallery {
+        grid-template-columns: 1fr;
+      }
+
+      .photo img {
+        height: 240px;
+      }
+
+      .info-box,
+      .references {
+        padding: 21px;
+      }
+    }
+  </style>
 </head>
 
 <body>
 
 <header>
-  <a href="himalayan-glacier-atlas.html">
-    ← Back to Himalayan Glacier Atlas
-  </a>
+  <nav class="nav">
+    <div class="logo">CQG</div>
+
+    <div>
+      <a href="index.html">Home</a>
+      <a href="himalayan-glacier-atlas.html">Glacier Atlas</a>
+      <a href="glacier-questions.html">Glacier Questions</a>
+    </div>
+  </nav>
+</header>
+
+
+<section class="hero">
+  <span class="hero-label">Himalayan Glacier Atlas</span>
 
   <h1>Siachen Glacier</h1>
+
   <p>
-    Exploring the landscape, photographs and visual records
-    of one of the major glaciers of the Karakoram.
+    A photographic and scientific profile of one of the
+    largest glaciers of the Eastern Karakoram, documenting
+    its geographical setting, surface characteristics
+    and historical changes.
   </p>
-</header>
+</section>
+
 
 <main>
 
-<section>
-  <h2>About the glacier</h2>
-  <p>
-    Siachen Glacier lies in the eastern Karakoram range
-    of the Himalaya. This gallery brings together available
-    photographs and visual records to help visitors explore
-    the glacier and its surrounding landscape.
-  </p>
-  
-<h3>Historical changes and glacier behaviour</h3>
+  <!-- PHOTOGRAPH COLLECTION -->
 
-<p>
-  Satellite observations have revealed spatially heterogeneous
-  changes in Siachen Glacier. Although its total areal extent
-  showed no significant change between 1980 and 2014, changes
-  occurred in its exposed-ice area, lower ablation region
-  and debris-covered tongue.
-</p>
+  <section>
 
-<ul>
-  <li>
-    <strong>1980–2014 — Glacier area:</strong>
-    The total areal extent showed no significant change,
-    while the exposed-ice area decreased.
-  </li>
-
-  <li>
-    <strong>1999–2007 — Surface elevation:</strong>
-    The terminus region experienced average downwasting
-    of approximately 30 m.
-  </li>
-
-  <li>
-    <strong>2007–2014 — Debris transition:</strong>
-    The transition between exposed and debris-covered ice
-    retreated up-glacier by approximately 1.3 km.
-  </li>
-
-  <li>
-    <strong>1999–2007 — Mass balance:</strong>
-    The estimated glacier-wide mass balance was
-    −0.03 ± 0.21 m water equivalent per year.
-  </li>
-
-  <li>
-    <strong>2008–2009 — Ice velocity:</strong>
-    The estimated average velocity across the glacier
-    was 12.3 ± 0.4 cm per day.
-  </li>
-</ul>
-
-<h3>Long-term mass balance modelling</h3>
-
-<p>
-  A modelling study by Kumar et al. (2020) estimated:
-</p>
-
-<ul>
-  <li>
-    <strong>1986–2006:</strong>
-    −0.02 ± 0.05 m w.e. per year.
-  </li>
-  <li>
-    <strong>2007–2018:</strong>
-    −0.11 ± 0.05 m w.e. per year.
-  </li>
-  <li>
-    <strong>1986–2018:</strong>
-    −0.05 ± 0.05 m w.e. per year.
-  </li>
-</ul>
-
-<h3>Research references</h3>
-
-<p>
-  <strong>Agarwal, V. et al. (2017).</strong>
-  Area and mass changes of Siachen Glacier (East Karakoram).
-  <em>Journal of Glaciology, 63</em>(237), 148–163.
-  <a href="https://doi.org/10.1017/jog.2016.127"
-     target="_blank" rel="noopener">
-    https://doi.org/10.1017/jog.2016.127
-  </a>
-</p>
-
-<p>
-  <strong>Kumar, A., Negi, H. S. &amp; Kumar, K. (2020).</strong>
-  Long-term mass balance modelling (1986–2018) and climate
-  sensitivity of Siachen Glacier, East Karakoram.
-  <em>Environmental Monitoring and Assessment, 192</em>, 368.
-  <a href="https://doi.org/10.1007/s10661-020-08323-0"
-     target="_blank" rel="noopener">
-    https://doi.org/10.1007/s10661-020-08323-0
-  </a>
-</p>
-
-</section>
-
-<section>
-  <h2>Photographic gallery</h2>
-
-
-<div class="gallery">
-
-  <!-- Photograph 1 -->
-  <article class="photo">
-    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Siachen_glacier.jpg"
-         alt="Siachen Glacier" loading="lazy">
-    <div class="caption">
-      <h3>Siachen Glacier</h3>
-      <div class="credit">
-        Photograph by <strong>Sadia17301</strong>.<br>
-        <a href="https://commons.wikimedia.org/wiki/File:Siachen_glacier.jpg"
-           target="_blank" rel="noopener">Original source</a>.<br>
-        Licence: CC BY-SA 4.0.
-      </div>
+    <div class="section-heading">
+      <h2>Photographic Collection</h2>
+      <p>
+        Photographs and satellite imagery of Siachen Glacier.
+        Original creators and sources are credited individually.
+      </p>
     </div>
-  </article>
 
-  <!-- Photograph 2 -->
-  <article class="photo">
-    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Siachen_Glacier2.JPG"
-         alt="Siachen Glacier" loading="lazy">
-    <div class="caption">
-      <h3>Siachen Glacier</h3>
-      <div class="credit">
-        Photograph by <strong>Haseeb97</strong>.<br>
-        <a href="https://commons.wikimedia.org/wiki/File:Siachen_Glacier2.JPG"
-           target="_blank" rel="noopener">Original source</a>.<br>
-        Licence: CC BY-SA 4.0.
-      </div>
+    <div class="gallery">
+
+      <!-- PHOTO 1 -->
+
+      <article class="photo">
+
+        <img
+          src="https://commons.wikimedia.org/wiki/Special:FilePath/Siachen_glacier.jpg"
+          alt="Siachen Glacier"
+          loading="lazy"
+        >
+
+        <div class="caption">
+          <h3>Siachen Glacier</h3>
+
+          <div class="credit">
+            Photograph by <strong>Sadia17301</strong>.<br>
+            <a href="https://commons.wikimedia.org/wiki/File:Siachen_glacier.jpg"
+               target="_blank" rel="noopener">
+              Original image and source
+            </a>.<br>
+            Licence:
+            <a href="https://creativecommons.org/licenses/by-sa/4.0/"
+               target="_blank" rel="noopener">
+              CC BY-SA 4.0
+            </a>.
+          </div>
+        </div>
+
+      </article>
+
+
+      <!-- PHOTO 2 -->
+
+      <article class="photo">
+
+        <img
+          src="https://commons.wikimedia.org/wiki/Special:FilePath/Siachen_Glacier2.JPG"
+          alt="Photograph of Siachen Glacier"
+          loading="lazy"
+        >
+
+        <div class="caption">
+          <h3>Siachen Glacier</h3>
+
+          <div class="credit">
+            Photograph by <strong>Haseeb97</strong>.<br>
+            <a href="https://commons.wikimedia.org/wiki/File:Siachen_Glacier2.JPG"
+               target="_blank" rel="noopener">
+              Original image and source
+            </a>.<br>
+            Licence:
+            <a href="https://creativecommons.org/licenses/by-sa/4.0/"
+               target="_blank" rel="noopener">
+              CC BY-SA 4.0
+            </a>.
+          </div>
+        </div>
+
+      </article>
+
+
+      <!-- PHOTO 3 -->
+
+      <article class="photo">
+
+        <img
+          src="https://commons.wikimedia.org/wiki/Special:FilePath/Goma%2Csiachen_glacier.jpg"
+          alt="Goma near Siachen Glacier"
+          loading="lazy"
+        >
+
+        <div class="caption">
+          <h3>Goma, near Siachen Glacier</h3>
+
+          <div class="credit">
+            Photograph by <strong>Sadia17301</strong>.<br>
+            <a href="https://commons.wikimedia.org/wiki/File:Goma%2Csiachen_glacier.jpg"
+               target="_blank" rel="noopener">
+              Original image and source
+            </a>.<br>
+            Licence:
+            <a href="https://creativecommons.org/licenses/by-sa/4.0/"
+               target="_blank" rel="noopener">
+              CC BY-SA 4.0
+            </a>.
+          </div>
+        </div>
+
+      </article>
+
+
+      <!-- PHOTO 4 -->
+
+      <article class="photo">
+
+        <img
+          src="https://commons.wikimedia.org/wiki/Special:FilePath/Siachen_glacier_4.jpg"
+          alt="Siachen Glacier and surrounding mountains"
+          loading="lazy"
+        >
+
+        <div class="caption">
+          <h3>Siachen Glacier Landscape</h3>
+
+          <div class="credit">
+            Photograph by <strong>Sadia17301</strong>.<br>
+            <a href="https://commons.wikimedia.org/wiki/File:Siachen_glacier_4.jpg"
+               target="_blank" rel="noopener">
+              Original image and source
+            </a>.<br>
+            Licence:
+            <a href="https://creativecommons.org/licenses/by-sa/4.0/"
+               target="_blank" rel="noopener">
+              CC BY-SA 4.0
+            </a>.
+          </div>
+        </div>
+
+      </article>
+
+
+      <!-- PHOTO 5 -->
+
+      <article class="photo">
+
+        <img
+          src="https://commons.wikimedia.org/wiki/Special:FilePath/Siachen_Glacier.JPG"
+          alt="Landscape near Siachen Glacier"
+          loading="lazy"
+        >
+
+        <div class="caption">
+          <h3>Landscape near Siachen</h3>
+
+          <div class="credit">
+            Photograph by <strong>Haseeb97</strong>.<br>
+            <a href="https://commons.wikimedia.org/wiki/File:Siachen_Glacier.JPG"
+               target="_blank" rel="noopener">
+              Original image and source
+            </a>.<br>
+            Licence:
+            <a href="https://creativecommons.org/licenses/by-sa/4.0/"
+               target="_blank" rel="noopener">
+              CC BY-SA 4.0
+            </a>.
+          </div>
+        </div>
+
+      </article>
+
+
+      <!-- SATELLITE IMAGE -->
+
+      <article class="photo">
+
+        <img
+          src="https://commons.wikimedia.org/wiki/Special:FilePath/SiachenGlacier_satellite.jpg"
+          alt="Landsat 7 satellite image of Siachen Glacier, 18 May 2001"
+          loading="lazy"
+        >
+
+        <div class="caption">
+          <h3>Siachen Glacier from Space</h3>
+
+          <div class="credit">
+            Image credit: <strong>Jesse Allen, NASA Earth Observatory</strong>.<br>
+            Satellite: Landsat 7 ETM+.<br>
+            Acquisition date: 18 May 2001.<br>
+            <a href="https://commons.wikimedia.org/wiki/File:SiachenGlacier_satellite.jpg"
+               target="_blank" rel="noopener">
+              Original image and source
+            </a>.<br>
+            Licence: Public domain (NASA image).
+          </div>
+        </div>
+
+      </article>
+
     </div>
-  </article>
 
-  <!-- Photograph 3 -->
-  <article class="photo">
-    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Goma%2Csiachen_glacier.jpg"
-         alt="Goma, near Siachen Glacier" loading="lazy">
-    <div class="caption">
-      <h3>Goma, near Siachen Glacier</h3>
-      <div class="credit">
-        Photograph by <strong>Sadia17301</strong>.<br>
-        <a href="https://commons.wikimedia.org/wiki/File:Goma%2Csiachen_glacier.jpg"
-           target="_blank" rel="noopener">Original source</a>.<br>
-        Licence: CC BY-SA 4.0.
+  </section>
+
+
+  <!-- GEOGRAPHICAL AND HISTORICAL INFORMATION -->
+
+  <section class="information-grid">
+
+
+    <!-- GEOGRAPHICAL INFORMATION -->
+
+    <article class="info-box">
+
+      <h2>Geographical Information</h2>
+
+      <p>
+        Siachen Glacier is a large valley glacier situated
+        in the Eastern Karakoram range. It forms part of
+        the Nubra–Shyok drainage system.
+      </p>
+
+      <h3>Geographical setting</h3>
+
+      <ul>
+        <li>
+          <strong>Mountain range:</strong>
+          Eastern Karakoram
+        </li>
+
+        <li>
+          <strong>Region:</strong>
+          Ladakh
+        </li>
+
+        <li>
+          <strong>Drainage basin:</strong>
+          Nubra–Shyok basin
+        </li>
+
+        <li>
+          <strong>Glacier type:</strong>
+          Valley glacier
+        </li>
+
+        <li>
+          <strong>Latitude extent:</strong>
+          35°10′–35°42′ N
+        </li>
+
+        <li>
+          <strong>Longitude extent:</strong>
+          76°46′–77°25′ E
+        </li>
+      </ul>
+
+      <h3>Glacier measurements</h3>
+
+      <ul>
+        <li>
+          <strong>Length:</strong>
+          73 ± 0.54 km
+        </li>
+
+        <li>
+          <strong>Area:</strong>
+          862 ± 16 km²
+        </li>
+
+        <li>
+          <strong>Elevation range:</strong>
+          3,702–7,318 m above sea level
+        </li>
+      </ul>
+
+      <div class="data-note">
+        Measurements are from the 2019 Ladakh glacier
+        inventory published in 2022. Elevation and area
+        estimates depend on inventory methods and glacier
+        outlines.
       </div>
-    </div>
-  </article>
 
-  <!-- Photograph 4 -->
-  <article class="photo">
-    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Siachen_glacier_4.jpg"
-         alt="Siachen Glacier landscape" loading="lazy">
-    <div class="caption">
-      <h3>Siachen Glacier landscape</h3>
-      <div class="credit">
-        Photograph by <strong>Sadia17301</strong>.<br>
-        <a href="https://commons.wikimedia.org/wiki/File:Siachen_glacier_4.jpg"
-           target="_blank" rel="noopener">Original source</a>.<br>
-        Licence: CC BY-SA 4.0.
+    </article>
+
+
+    <!-- HISTORICAL CHANGES -->
+
+    <article class="info-box">
+
+      <h2>Historical Changes</h2>
+
+      <p>
+        Satellite observations show that changes in Siachen
+        Glacier have varied across its surface. Its total
+        area, exposed-ice area, debris-covered tongue and
+        surface elevation do not exhibit identical trends.
+      </p>
+
+      <h3>1980–2014: Glacier area</h3>
+
+      <p>
+        The total areal extent showed no significant change
+        during this period. However, exposed-ice area
+        decreased by approximately 1.3%, while
+        debris-covered area increased by approximately 10.5%.
+      </p>
+
+      <h3>1999–2007: Surface elevation</h3>
+
+      <p>
+        The terminus region experienced average downwasting
+        of approximately 30 m.
+      </p>
+
+      <h3>2007–2014: Debris transition</h3>
+
+      <p>
+        The boundary between exposed and debris-covered ice
+        retreated up-glacier by approximately 1.3 km along
+        the main glacier trunk.
+      </p>
+
+      <h3>1999–2007: Mass balance</h3>
+
+      <p>
+        The estimated glacier-wide mass balance was
+        −0.03 ± 0.21 m water equivalent per year.
+      </p>
+
+      <h3>2008–2009: Ice velocity</h3>
+
+      <p>
+        The estimated average glacier velocity was
+        12.3 ± 0.4 cm per day.
+      </p>
+
+      <div class="data-note">
+        These measurements refer to different periods and
+        physical quantities. In particular, retreat of the
+        exposed-ice/debris-covered-ice boundary should not
+        be interpreted as equivalent to retreat of the
+        glacier terminus.
       </div>
+
+    </article>
+
+  </section>
+
+
+  <!-- REFERENCES -->
+
+  <section class="references">
+
+    <h2>References and Further Reading</h2>
+
+
+    <div class="reference-item">
+
+      <strong>1. Multitemporal glacier inventory of Ladakh (2022).</strong>
+
+      <p>
+        Multitemporal glacier inventory revealing four
+        decades of glacier changes in the Ladakh region.
+        <em>Earth System Science Data.</em>
+      </p>
+
+      <a href="https://essd.copernicus.org/articles/14/4171/2022/"
+         target="_blank" rel="noopener">
+        Read the research paper
+      </a>
+
     </div>
-  </article>
 
-  <!-- Photograph 5 -->
-  <article class="photo">
-    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Siachen_Glacier.JPG"
-         alt="Landscape near Siachen Glacier" loading="lazy">
-    <div class="caption">
-      <h3>Landscape near Siachen</h3>
-      <div class="credit">
-        Photographer: <strong>Haseeb97</strong>.<br>
-        <a href="https://commons.wikimedia.org/wiki/File:Siachen_Glacier.JPG"
-           target="_blank" rel="noopener">Original source</a>.<br>
-        Licence: CC BY-SA 4.0.
-      </div>
+
+    <div class="reference-item">
+
+      <strong>2. Agarwal, V. et al. (2017).</strong>
+
+      <p>
+        Area and mass changes of Siachen Glacier
+        (East Karakoram).
+        <em>Journal of Glaciology, 63</em>(237), 148–163.
+      </p>
+
+      <a href="https://doi.org/10.1017/jog.2016.127"
+         target="_blank" rel="noopener">
+        https://doi.org/10.1017/jog.2016.127
+      </a>
+
     </div>
-  </article>
 
-  <!-- Satellite image -->
-  <article class="photo">
-    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/SiachenGlacier_satellite.jpg"
-         alt="Landsat 7 satellite image of Siachen Glacier, 18 May 2001"
-         loading="lazy">
-    <div class="caption">
-      <h3>Siachen Glacier from space</h3>
-      <div class="credit">
-        Image credit: <strong>Jesse Allen, NASA Earth Observatory</strong>.<br>
-        Satellite data: Landsat 7 ETM+, 18 May 2001.<br>
-        <a href="https://commons.wikimedia.org/wiki/File:SiachenGlacier_satellite.jpg"
-           target="_blank" rel="noopener">Original source</a>.<br>
-        Public domain (NASA image).
-      </div>
+
+    <div class="reference-item">
+
+      <strong>3. Kumar, A., Negi, H. S. and Kumar, K. (2020).</strong>
+
+      <p>
+        Long-term mass balance modelling (1986–2018)
+        and climate sensitivity of Siachen Glacier,
+        East Karakoram.
+        <em>Environmental Monitoring and Assessment, 192</em>, 368.
+      </p>
+
+      <a href="https://doi.org/10.1007/s10661-020-08323-0"
+         target="_blank" rel="noopener">
+        https://doi.org/10.1007/s10661-020-08323-0
+      </a>
+
     </div>
-  </article>
-
-</div>
-
-</section>
 
 
-<section class="note">
+    <div class="reference-item">
 
-  <h2>About Siachen Glacier</h2>
+      <strong>4. NASA Earth Observatory — Satellite imagery.</strong>
 
-  <p>
-    Siachen Glacier is a large valley glacier in the eastern
-    Karakoram range of the Himalaya, in the region of Ladakh.
-    It occupies part of the Nubra River basin.
-  </p>
+      <p>
+        Landsat 7 satellite image of Siachen Glacier,
+        acquired on 18 May 2001.
+        Image by Jesse Allen, NASA Earth Observatory.
+      </p>
 
-  <p>
-    The glacier is an important component of the Karakoram
-    cryosphere. Its behaviour is influenced by snowfall,
-    temperature, ice dynamics, surface elevation and
-    interactions with the surrounding mountain environment.
-  </p>
+      <a href="https://commons.wikimedia.org/wiki/File:SiachenGlacier_satellite.jpg"
+         target="_blank" rel="noopener">
+        View image metadata and original source
+      </a>
 
-  
-<h3>Geographical setting</h3>
+    </div>
 
-<ul>
-  <li><strong>Mountain range:</strong> Eastern Karakoram</li>
-  <li></li><strong>Region:</strong> Ladakh, eastern Karakoram</li>
-  <li><strong>Drainage basin:</strong> Nubra–Shyok basin</li>
-  <li><strong>Glacier type:</strong> Valley glacier</li>
-  <li><strong>Latitude extent:</strong> 35°10′–35°42′ N</li>
-  <li><strong>Longitude extent:</strong> 76°46′–77°25′ E</li>
-  <li><strong>Length:</strong> 73 ± 0.54 km (2019 inventory)</li>
-  <li><strong>Elevation range:</strong> 3,702–7,318 m (2019 inventory)</li>
-  <li><strong>Area:</strong> 862 ± 16 km² (2019 inventory)</li>
-</ul>
 
-<p>
-  <strong>Data sources:</strong>
-  <a href="https://essd.copernicus.org/articles/14/4171/2022/"
-     target="_blank" rel="noopener">
-    Multitemporal glacier inventory revealing four decades
-    of glacier changes in the Ladakh region (2022)
-  </a>.
-  Geographic extent:
-  <a href="https://doi.org/10.1017/jog.2016.127"
-     target="_blank" rel="noopener">
-    Agarwal et al. (2017), Journal of Glaciology
-  </a>.
-</p>
+    <div class="reference-item">
 
-<h3>Scientific questions</h3>
+      <strong>5. Further scientific resources.</strong>
 
-<ul>
-  <li>How does the glacier respond to changing snowfall and temperature?</li>
-  <li>How do ice-flow dynamics influence its long-term evolution?</li>
-  <li>How have its surface features changed over time?</li>
-  <li>What can satellite observations reveal about its mass balance and velocity?</li>
-</ul>
+      <p>
+        <a href="https://nsidc.org/"
+           target="_blank" rel="noopener">
+          National Snow and Ice Data Center (NSIDC)
+        </a>
+      </p>
 
-<h3>Further reading</h3>
+      <p>
+        <a href="https://www.usgs.gov/landsat-missions"
+           target="_blank" rel="noopener">
+          USGS Landsat Missions
+        </a>
+      </p>
 
-<ul>
-  <li>
-    <a href="https://nsidc.org/" target="_blank" rel="noopener">
-      National Snow and Ice Data Center (NSIDC)
-    </a>
-  </li>
-  <li>
-    <a href="https://www.usgs.gov/landsat-missions"
-       target="_blank" rel="noopener">
-      USGS Landsat Missions
-    </a>
-  </li>
-</ul>
+    </div>
 
-</section>
-
-<section class="note">
-
-  <h2>About this collection</h2>
-
-  <p>
-    CQG acknowledges the original creators of all photographs
-    displayed in this gallery. Images are hosted by their
-    respective source repositories. Each photograph retains
-    its own source and licensing information.
-  </p>
-
-  <p>
-    This is an expanding collection. Additional historical
-    photographs, satellite imagery and scientific visualisations
-    will be added as their sources and reuse permissions are verified.
-  </p>
-
-</section>
+  </section>
 
 </main>
 
+
 <footer>
-  <p>Centre for Quantitative Glaciology (CQG)</p>
-  <p>Himalayan Glacier Atlas</p>
+  <p><strong>Centre for Quantitative Glaciology (CQG)</strong></p>
+  <p>Himalayan Glacier Atlas · Siachen Glacier</p>
+  <p>Photographic documentation and scientific references</p>
 </footer>
 
 </body>
