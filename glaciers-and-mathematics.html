@@ -1,0 +1,1011 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Glaciers and Mathematics | CQG</title>
+
+<style>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f7f5;
+  color: #17313a;
+  line-height: 1.7;
+}
+
+header {
+  background: #102b35;
+  color: white;
+  padding: 24px 8%;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.logo {
+  font-weight: bold;
+  letter-spacing: 3px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 22px;
+  font-size: .9rem;
+}
+
+nav a:hover {
+  color: #a9d2d8;
+}
+
+.hero {
+  padding: 95px 8%;
+  background: #173943;
+  color: white;
+}
+
+.hero small {
+  letter-spacing: 4px;
+  text-transform: uppercase;
+}
+
+h1 {
+  font-family: Georgia, serif;
+  font-size: clamp(3rem, 6vw, 5rem);
+  font-weight: normal;
+  margin: 20px 0;
+}
+
+.hero p {
+  max-width: 780px;
+  color: #d0dfe0;
+}
+
+main {
+  padding: 75px 8%;
+}
+
+section {
+  margin-bottom: 75px;
+}
+
+h2 {
+  font-family: Georgia, serif;
+  font-size: 2.35rem;
+  font-weight: normal;
+  margin-bottom: 20px;
+}
+
+h3 {
+  font-family: Georgia, serif;
+  font-weight: normal;
+}
+
+.intro {
+  max-width: 850px;
+  color: #607174;
+  margin-bottom: 30px;
+}
+
+.overview {
+  background: white;
+  padding: 35px;
+  border: 1px solid #dce5e1;
+}
+
+.overview p {
+  color: #607174;
+  margin-bottom: 16px;
+}
+
+.theme-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.theme-card {
+  background: white;
+  padding: 28px;
+  border: 1px solid #dce5e1;
+}
+
+.theme-card small {
+  color: #789096;
+  letter-spacing: 2px;
+  font-size: .72rem;
+}
+
+.theme-card h3 {
+  font-size: 1.45rem;
+  margin: 12px 0;
+}
+
+.theme-card p {
+  color: #607174;
+  font-size: .94rem;
+}
+
+.timeline {
+  border-left: 2px solid #b8cfca;
+  margin: 35px 0 0 12px;
+  padding-left: 30px;
+}
+
+.timeline-item {
+  position: relative;
+  background: white;
+  border: 1px solid #dce5e1;
+  padding: 25px 30px;
+  margin-bottom: 25px;
+}
+
+.timeline-item::before {
+  content: "";
+  position: absolute;
+  left: -39px;
+  top: 30px;
+  width: 14px;
+  height: 14px;
+  background: #39798a;
+  border-radius: 50%;
+}
+
+.timeline-item small {
+  color: #39798a;
+  letter-spacing: 2px;
+  font-weight: bold;
+}
+
+.timeline-item h3 {
+  font-size: 1.55rem;
+  margin: 8px 0 12px;
+}
+
+.timeline-item p {
+  color: #607174;
+}
+
+.timeline-item a {
+  display: inline-block;
+  color: #24677a;
+  text-decoration: none;
+  font-weight: bold;
+  margin-top: 12px;
+}
+
+.timeline-item a:hover {
+  text-decoration: underline;
+}
+
+.equation-box {
+  background: #102b35;
+  color: white;
+  padding: 30px;
+  margin: 25px 0;
+  overflow-x: auto;
+}
+
+.equation-box h3 {
+  font-size: 1.35rem;
+  margin-bottom: 15px;
+}
+
+.equation {
+  font-family: Georgia, serif;
+  font-size: 1.3rem;
+  text-align: center;
+  padding: 15px 0;
+  color: #d7e8e6;
+  white-space: nowrap;
+}
+
+.equation-note {
+  color: #b9c7c9;
+  font-size: .88rem;
+  text-align: center;
+}
+
+.table-wrap {
+  overflow-x: auto;
+  background: white;
+  border: 1px solid #dce5e1;
+  margin-top: 25px;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+  min-width: 850px;
+  font-size: .9rem;
+}
+
+th {
+  background: #173943;
+  color: white;
+  text-align: left;
+  padding: 17px;
+  font-weight: normal;
+}
+
+td {
+  padding: 17px;
+  border-bottom: 1px solid #e2e9e5;
+  vertical-align: top;
+  color: #53666a;
+}
+
+tr:hover td {
+  background: #f8faf9;
+}
+
+td a {
+  color: #24677a;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+td a:hover {
+  text-decoration: underline;
+}
+
+.method-list {
+  background: white;
+  padding: 30px 35px;
+  border: 1px solid #dce5e1;
+}
+
+.method-list ul {
+  padding-left: 22px;
+  color: #607174;
+}
+
+.method-list li {
+  margin-bottom: 13px;
+}
+
+.question-list {
+  background: white;
+  padding: 30px 35px;
+  border: 1px solid #dce5e1;
+}
+
+.question-list ul {
+  padding-left: 22px;
+  color: #607174;
+}
+
+.question-list li {
+  margin-bottom: 14px;
+}
+
+.scope-note {
+  background: #eaf1ef;
+  border-left: 4px solid #39798a;
+  padding: 22px 25px;
+  margin-top: 25px;
+  color: #53666a;
+}
+
+footer {
+  background: #0d232a;
+  color: #b9c7c9;
+  padding: 30px 8%;
+  font-size: .85rem;
+}
+
+@media(max-width:700px) {
+  nav {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  nav a {
+    margin: 0 12px 0 0;
+  }
+
+  main {
+    padding: 55px 6%;
+  }
+
+  .hero {
+    padding: 65px 6%;
+  }
+
+  .overview,
+  .question-list,
+  .method-list {
+    padding: 25px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <nav>
+    <div class="logo">CQG</div>
+    <div>
+      <a href="index.html">Home</a>
+      <a href="glacier-questions.html">Glacier Questions</a>
+      <a href="himalayan-glacier-atlas.html">Glacier Atlas</a>
+      <a href="glacier-studies.html">Glacier Studies</a>
+    </div>
+  </nav>
+</header>
+
+<section class="hero">
+  <small>Centre for Quantitative Glaciology</small>
+  <h1>Glaciers and Mathematics</h1>
+  <p>
+    Exploring the mathematical foundations of glaciology:
+    from continuum mechanics and nonlinear ice deformation
+    to numerical modelling, differential equations,
+    inverse problems and computational approaches to
+    understanding glacier evolution.
+  </p>
+</section>
+
+<main>
+
+<section>
+  <h2>Mathematics Behind Glaciology</h2>
+
+  <div class="overview">
+    <p>
+      Glaciology is fundamentally a quantitative science.
+      The movement, deformation and evolution of glaciers
+      are governed by physical laws that can be expressed
+      through mathematical equations.
+    </p>
+
+    <p>
+      The development of mathematical glaciology transformed
+      the study of glaciers from primarily observational
+      descriptions into a discipline capable of explaining
+      ice flow, predicting glacier response to climate
+      forcing and investigating the interactions between
+      ice, water, atmosphere and the underlying bed.
+    </p>
+
+    <p>
+      Mathematics provides the language through which
+      glacier processes are represented. Differential
+      equations describe ice deformation and heat transfer;
+      continuum mechanics explains stress and strain;
+      numerical methods solve equations for realistic
+      glacier geometries; and statistical methods help
+      interpret observations and quantify uncertainty.
+    </p>
+
+    <p>
+      This page traces the major mathematical developments
+      across glaciology and introduces the theories,
+      equations and computational methods that form
+      the foundations of modern glacier research.
+    </p>
+  </div>
+</section>
+
+<section>
+  <h2>Major Mathematical Fields</h2>
+
+  <p class="intro">
+    Mathematical glaciology draws on several interconnected
+    areas of applied mathematics, physics and computation.
+  </p>
+
+  <div class="theme-grid">
+
+    <div class="theme-card">
+      <small>01 · CONTINUUM MECHANICS</small>
+      <h3>Ice Flow Mechanics</h3>
+      <p>
+        Stress tensors, strain-rate tensors, conservation
+        of mass and momentum, and the mechanics of
+        deforming glacier ice.
+      </p>
+    </div>
+
+    <div class="theme-card">
+      <small>02 · RHEOLOGY</small>
+      <h3>Nonlinear Ice Deformation</h3>
+      <p>
+        Glen's flow law, power-law creep, temperature-dependent
+        viscosity, anisotropy and constitutive relationships.
+      </p>
+    </div>
+
+    <div class="theme-card">
+      <small>03 · DIFFERENTIAL EQUATIONS</small>
+      <h3>Glacier Evolution</h3>
+      <p>
+        Partial differential equations, continuity equations,
+        kinematic waves, transient glacier response
+        and equilibrium states.
+      </p>
+    </div>
+
+    <div class="theme-card">
+      <small>04 · FLUID MECHANICS</small>
+      <h3>Basal Sliding and Hydrology</h3>
+      <p>
+        Ice-bed interactions, subglacial water pressure,
+        drainage systems, cavitation and coupled
+        ice-water flow.
+      </p>
+    </div>
+
+    <div class="theme-card">
+      <small>05 · THERMODYNAMICS</small>
+      <h3>Heat and Energy Transfer</h3>
+      <p>
+        Heat conduction, advection-diffusion equations,
+        temperature-dependent ice flow, latent heat
+        and polythermal glacier modelling.
+      </p>
+    </div>
+
+    <div class="theme-card">
+      <small>06 · ASYMPTOTIC ANALYSIS</small>
+      <h3>Approximations and Scaling</h3>
+      <p>
+        Shallow-ice and shallow-shelf approximations,
+        perturbation methods, nondimensionalisation
+        and dominant-balance analysis.
+      </p>
+    </div>
+
+    <div class="theme-card">
+      <small>07 · FRACTURE MECHANICS</small>
+      <h3>Crevasses and Calving</h3>
+      <p>
+        Stress-induced fracture, elastic mechanics,
+        damage mechanics, crack propagation and
+        glacier-front instability.
+      </p>
+    </div>
+
+    <div class="theme-card">
+      <small>08 · NUMERICAL MATHEMATICS</small>
+      <h3>Computational Glaciology</h3>
+      <p>
+        Finite differences, finite elements, finite volumes,
+        numerical optimisation and large-scale
+        ice-flow simulations.
+      </p>
+    </div>
+
+    <div class="theme-card">
+      <small>09 · APPLIED STATISTICS</small>
+      <h3>Inverse Problems</h3>
+      <p>
+        Parameter estimation, Bayesian inference,
+        uncertainty quantification, data assimilation
+        and statistical modelling.
+      </p>
+    </div>
+
+    <div class="theme-card">
+      <small>10 · COMPUTATIONAL METHODS</small>
+      <h3>Machine Learning</h3>
+      <p>
+        Data-driven glacier modelling, emulators,
+        physics-informed neural networks and
+        hybrid physical-statistical approaches.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<section>
+  <h2>Historical Development of Mathematical Glaciology</h2>
+
+  <p class="intro">
+    The mathematical treatment of glaciers developed
+    gradually, with major advances in mechanics,
+    rheology, analytical theory and computational
+    modelling.
+  </p>
+
+  <div class="timeline">
+
+    <div class="timeline-item">
+      <small>19TH CENTURY · EARLY MATHEMATICAL IDEAS</small>
+      <h3>Glaciers as Moving Bodies</h3>
+      <p>
+        Early investigators began applying ideas from
+        mechanics and fluid motion to explain glacier
+        movement. Mathematical descriptions of ice flow
+        and glacier geometry emerged alongside field
+        observations.
+      </p>
+    </div>
+
+    <div class="timeline-item">
+      <small>1896–1907 · CONSERVATION AND GLACIER VARIATIONS</small>
+      <h3>Mass Conservation and Glacier Response</h3>
+      <p>
+        Early work by Harry Fielding Reid and Sebastian
+        Finsterwalder helped establish mathematical
+        relationships between glacier mass balance,
+        ice flux, thickness changes and glacier
+        variations.
+      </p>
+    </div>
+
+    <div class="timeline-item">
+      <small>1951–1958 · THE RHEOLOGICAL REVOLUTION</small>
+      <h3>Plasticity Theory and Glen's Flow Law</h3>
+      <p>
+        John Glen's laboratory experiments established
+        the nonlinear power-law relationship between
+        stress and deformation rate in ice.
+        John Nye developed the mathematical theory
+        of glacier flow using this constitutive
+        relationship and continuum mechanics.
+      </p>
+      <a href="https://doi.org/10.3189/S0022143000034362"
+         target="_blank" rel="noopener">
+        Glen (1955) · The creep of polycrystalline ice →
+      </a>
+    </div>
+
+    <div class="timeline-item">
+      <small>1950s–1970s · DYNAMICAL THEORY</small>
+      <h3>Sliding, Kinematic Waves and Glacier Surges</h3>
+      <p>
+        Mathematical descriptions of basal sliding,
+        glacier waves, surges and time-dependent
+        glacier behaviour were developed.
+        These theories connected local ice-flow
+        processes to large-scale glacier evolution.
+      </p>
+    </div>
+
+    <div class="timeline-item">
+      <small>1950s–1980s · SUBGLACIAL HYDROLOGY</small>
+      <h3>Mathematical Theory of Drainage Systems</h3>
+      <p>
+        Theoretical work on water flow beneath glaciers
+        established mathematical descriptions of
+        subglacial conduits, water pressure, drainage
+        evolution and glacial outburst floods.
+      </p>
+    </div>
+
+    <div class="timeline-item">
+      <small>1970s–1990s · ASYMPTOTIC THEORY</small>
+      <h3>Shallow-Ice and Shallow-Shelf Approximations</h3>
+      <p>
+        Simplified mathematical descriptions of
+        ice-sheet and ice-shelf flow made it possible
+        to study large ice masses using reduced
+        governing equations. Scaling analysis and
+        asymptotic approximations became central
+        tools in ice dynamics.
+      </p>
+    </div>
+
+    <div class="timeline-item">
+      <small>1980s–2000s · COMPUTATIONAL GLACIOLOGY</small>
+      <h3>Numerical Solutions of Ice-Flow Equations</h3>
+      <p>
+        Increasing computing power enabled numerical
+        solutions of increasingly realistic glacier
+        geometries. Finite-difference and finite-element
+        methods allowed researchers to investigate
+        three-dimensional flow, complex boundary
+        conditions and transient glacier evolution.
+      </p>
+    </div>
+
+    <div class="timeline-item">
+      <small>2000s–2010s · COUPLED SYSTEMS</small>
+      <h3>Thermomechanical and Coupled Modelling</h3>
+      <p>
+        Glacier models increasingly incorporated
+        temperature-dependent ice deformation,
+        basal processes, surface mass balance,
+        hydrology, calving and interactions
+        with the surrounding environment.
+      </p>
+    </div>
+
+    <div class="timeline-item">
+      <small>2010s–PRESENT · INVERSE AND DATA-DRIVEN METHODS</small>
+      <h3>Data Assimilation, Bayesian Methods and Machine Learning</h3>
+      <p>
+        Satellite observations, numerical models and
+        statistical inference are increasingly combined
+        to estimate unknown glacier parameters,
+        reconstruct ice dynamics, quantify uncertainty
+        and improve future projections.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<section>
+  <h2>Some Fundamental Mathematical Equations</h2>
+
+  <p class="intro">
+    The following equations illustrate the mathematical
+    structure underlying glacier dynamics. They are
+    foundational examples rather than a complete
+    description of every glacier process.
+  </p>
+
+  <div class="equation-box">
+    <h3>1. Conservation of Mass</h3>
+    <div class="equation">
+      ∂H/∂t + ∇ · q = a
+    </div>
+    <p class="equation-note">
+      Ice thickness evolution, horizontal ice flux
+      and net surface mass balance.
+    </p>
+  </div>
+
+  <div class="equation-box">
+    <h3>2. Glen's Flow Law</h3>
+    <div class="equation">
+      ε̇ᵢⱼ = A(T) τₑⁿ⁻¹ τᵢⱼ
+    </div>
+    <p class="equation-note">
+      Nonlinear relationship between strain rate
+      and deviatoric stress, with temperature-dependent
+      rate factor A(T).
+    </p>
+  </div>
+
+  <div class="equation-box">
+    <h3>3. Momentum Conservation</h3>
+    <div class="equation">
+      ∇ · σ + ρg = 0
+    </div>
+    <p class="equation-note">
+      Force balance in the usual slow-flow,
+      negligible-inertia approximation.
+    </p>
+  </div>
+
+  <div class="equation-box">
+    <h3>4. Ice Temperature Evolution</h3>
+    <div class="equation">
+      ρc (∂T/∂t + u · ∇T)
+      = ∇ · (k∇T) + Φ
+    </div>
+    <p class="equation-note">
+      Heat advection, conduction and internal
+      strain heating.
+    </p>
+  </div>
+
+  <div class="equation-box">
+    <h3>5. Shallow-Ice Approximation</h3>
+    <div class="equation">
+      q = - (2A/(n+2)) (ρg)ⁿ
+      Hⁿ⁺² |∇s|ⁿ⁻¹ ∇s
+    </div>
+    <p class="equation-note">
+      A simplified depth-integrated ice-flux
+      relationship under shallow-ice assumptions.
+    </p>
+  </div>
+
+  <div class="scope-note">
+    <strong>Notation:</strong>
+    H is ice thickness, q is depth-integrated ice flux,
+    a is mass balance expressed as an ice-equivalent
+    thickness rate, ε̇ is strain rate, τ is deviatoric
+    stress, A(T) is the ice rate factor, n is the
+    flow-law exponent, σ is the Cauchy stress tensor,
+    ρ is ice density, g is gravitational acceleration,
+    c is specific heat capacity, k is thermal conductivity
+    and Φ is volumetric strain heating. The sign convention
+    for ice flux and slope is chosen consistently with
+    the displayed equations.
+  </div>
+</section>
+
+<section>
+  <h2>Mathematical Methods and Their Applications</h2>
+
+  <p class="intro">
+    Different mathematical techniques address different
+    classes of problems in glaciology.
+  </p>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Mathematical method</th>
+          <th>What it helps describe</th>
+          <th>Applications in glaciology</th>
+        </tr>
+      </thead>
+      <tbody>
+
+        <tr>
+          <td>Ordinary Differential Equations</td>
+          <td>Time evolution of systems described by a finite number of state variables.</td>
+          <td>Reduced glacier models, response times and simplified energy-balance models.</td>
+        </tr>
+
+        <tr>
+          <td>Partial Differential Equations</td>
+          <td>Spatial and temporal evolution of continuous physical fields.</td>
+          <td>Ice flow, heat transfer, mass conservation and water transport.</td>
+        </tr>
+
+        <tr>
+          <td>Nonlinear Analysis</td>
+          <td>Nonlinear relationships, feedbacks and multiple possible system states.</td>
+          <td>Ice rheology, basal sliding, glacier instabilities and coupled processes.</td>
+        </tr>
+
+        <tr>
+          <td>Asymptotic Analysis</td>
+          <td>Simplification of equations using small or large dimensionless parameters.</td>
+          <td>Shallow-ice and shallow-shelf approximations and boundary-layer problems.</td>
+        </tr>
+
+        <tr>
+          <td>Perturbation Theory</td>
+          <td>Changes in system behaviour under small disturbances.</td>
+          <td>Glacier response to mass-balance perturbations and stability analysis.</td>
+        </tr>
+
+        <tr>
+          <td>Numerical Analysis</td>
+          <td>Approximate solutions to equations that cannot be solved analytically.</td>
+          <td>Three-dimensional ice-flow and glacier evolution models.</td>
+        </tr>
+
+        <tr>
+          <td>Optimisation and Inverse Theory</td>
+          <td>Estimation of unknown parameters from observations.</td>
+          <td>Basal friction, ice rheology, bed geometry and model calibration.</td>
+        </tr>
+
+        <tr>
+          <td>Bayesian Statistics</td>
+          <td>Parameter uncertainty and probabilistic inference.</td>
+          <td>Glacier projections, mass-balance reconstruction and uncertainty analysis.</td>
+        </tr>
+
+        <tr>
+          <td>Machine Learning</td>
+          <td>Complex patterns and nonlinear relationships in large datasets.</td>
+          <td>Velocity mapping, glacier classification, emulation and hybrid modelling.</td>
+        </tr>
+
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section>
+  <h2>Selected Foundational Literature</h2>
+
+  <p class="intro">
+    These reviews provide entry points into the historical
+    development, mathematical theory and computational
+    modelling of glaciers and ice sheets.
+  </p>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Publication</th>
+          <th>Contribution to mathematical glaciology</th>
+          <th>Year</th>
+          <th>Paper</th>
+        </tr>
+      </thead>
+
+      <tbody>
+
+        <tr>
+          <td>Glen – The creep of polycrystalline ice</td>
+          <td>Experimental foundation of the nonlinear flow law of glacier ice.</td>
+          <td>1955</td>
+          <td>
+            <a href="https://doi.org/10.3189/S0022143000034362"
+               target="_blank" rel="noopener">Read →</a>
+          </td>
+        </tr>
+
+        <tr>
+          <td>Nye – The mechanics of glacier flow</td>
+          <td>Mathematical treatment of glacier flow using ice rheology and continuum mechanics.</td>
+          <td>1952</td>
+          <td>
+            <a href="https://doi.org/10.3189/S0022143000036197"
+               target="_blank" rel="noopener">Read →</a>
+          </td>
+        </tr>
+
+        <tr>
+          <td>Blatter, Greve and Abe-Ouchi – A short history of the thermomechanical theory and modeling of glaciers and ice sheets</td>
+          <td>Historical development of mathematical physics and thermomechanical glacier modelling.</td>
+          <td>2011</td>
+          <td>
+            <a href="https://doi.org/10.3189/002214311796406059"
+               target="_blank" rel="noopener">Read →</a>
+          </td>
+        </tr>
+
+        <tr>
+          <td>Blatter, Greve and Abe-Ouchi – Present State and Prospects of Ice Sheet and Glacier Modelling</td>
+          <td>Governing equations, numerical models, basal sliding, calving and coupled modelling.</td>
+          <td>2011</td>
+          <td>
+            <a href="https://doi.org/10.1007/s10712-011-9128-0"
+               target="_blank" rel="noopener">Read →</a>
+          </td>
+        </tr>
+
+        <tr>
+          <td>Fowler – Weertman, Lliboutry and the development of sliding theory</td>
+          <td>Development of mathematical theories of basal sliding.</td>
+          <td>2010</td>
+          <td>
+            <a href="https://doi.org/10.3189/002214311796406059"
+               target="_blank" rel="noopener">Read →</a>
+          </td>
+        </tr>
+
+        <tr>
+          <td>Crevasses: Observations, models, and mass balance implications</td>
+          <td>Review of fracture mechanics and numerical models of crevasse formation.</td>
+          <td>2016</td>
+          <td>
+            <a href="https://doi.org/10.1002/2015RG000504"
+               target="_blank" rel="noopener">Read →</a>
+          </td>
+        </tr>
+
+        <tr>
+          <td>Ice-Dynamical Glacier Evolution Modeling – A Review</td>
+          <td>Modern numerical approaches for simulating individual glacier evolution.</td>
+          <td>2022</td>
+          <td>
+            <a href="https://doi.org/10.1029/2021RG000754"
+               target="_blank" rel="noopener">Read →</a>
+          </td>
+        </tr>
+
+        <tr>
+          <td>Fowler – Glacier and ice sheet flow</td>
+          <td>Historical and mathematical review of glacier flow, basal processes and ice dynamics.</td>
+          <td>2024</td>
+          <td>
+            <a href="https://doi.org/10.1080/03091929.2024.2346588"
+               target="_blank" rel="noopener">Read →</a>
+          </td>
+        </tr>
+
+      </tbody>
+    </table>
+  </div>
+
+  <div class="scope-note">
+    This is a selection of foundational and review literature,
+    not a complete bibliography. The historical timeline and
+    literature collection can be expanded as individual
+    mathematical developments are investigated.
+  </div>
+</section>
+
+<section>
+  <h2>Open Mathematical Questions</h2>
+
+  <p class="intro">
+    Despite substantial progress, many mathematical
+    challenges remain in understanding glacier systems.
+  </p>
+
+  <div class="question-list">
+    <ul>
+      <li>
+        Can we develop better constitutive laws for ice
+        that account for anisotropy, grain-scale processes
+        and changing ice fabric?
+      </li>
+
+      <li>
+        How can basal sliding laws represent the complex
+        interaction between ice, bedrock, sediments
+        and subglacial water pressure?
+      </li>
+
+      <li>
+        How can reduced-order models retain the essential
+        physics of full three-dimensional glacier dynamics?
+      </li>
+
+      <li>
+        Can mathematical stability analysis explain
+        the onset and evolution of glacier surges
+        and other dynamic instabilities?
+      </li>
+
+      <li>
+        How can we mathematically couple glacier flow,
+        surface energy balance, hydrology and proglacial
+        lake dynamics?
+      </li>
+
+      <li>
+        How can inverse methods distinguish between
+        uncertain basal conditions, ice rheology
+        and surface mass-balance forcing?
+      </li>
+
+      <li>
+        Can Bayesian and machine-learning methods
+        improve predictions without sacrificing
+        physical consistency?
+      </li>
+
+      <li>
+        What mathematical frameworks are best suited
+        to understanding glacier response times
+        and the memory of past climate forcing?
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>About This Collection</h2>
+
+  <p class="intro">
+    Glaciers and Mathematics is intended to be an evolving
+    resource documenting the mathematical development
+    of glaciology.
+  </p>
+
+  <p class="intro">
+    Its scope extends beyond a single glacier, geographical
+    region or research question. It aims to connect the
+    physical foundations of glacier science with the
+    mathematical theories and computational methods
+    used to investigate them.
+  </p>
+
+  <p class="intro">
+    The long-term objective is to build a structured
+    knowledge resource linking mathematical concepts,
+    foundational papers, modern developments and
+    unresolved research problems.
+  </p>
+</section>
+
+</main>
+
+<footer>
+  Centre for Quantitative Glaciology · CQG
+</footer>
+
+</body>
+</html>
