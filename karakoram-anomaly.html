@@ -1,0 +1,1028 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Karakoram Anomaly | CQG Research Library</title>
+
+<style>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #17313a;
+  background: #f5f7f5;
+  line-height: 1.7;
+}
+
+a {
+  color: inherit;
+}
+
+header {
+  background: #102b35;
+  color: white;
+  padding: 25px 8%;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.logo {
+  font-weight: bold;
+  letter-spacing: 3px;
+}
+
+nav a {
+  text-decoration: none;
+  font-size: 0.9rem;
+  margin-left: 22px;
+}
+
+.hero {
+  padding: 100px 8%;
+  color: white;
+  background:
+    linear-gradient(rgba(5,25,32,.65), rgba(5,25,32,.65)),
+    url("https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=2200&q=85");
+  background-size: cover;
+  background-position: center;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 4px;
+  font-size: .75rem;
+  margin-bottom: 20px;
+  opacity: .8;
+}
+
+h1 {
+  font-family: Georgia, serif;
+  font-weight: normal;
+  font-size: clamp(2.8rem, 6vw, 5.5rem);
+  line-height: 1.1;
+  max-width: 950px;
+  margin-bottom: 25px;
+}
+
+.hero p {
+  max-width: 750px;
+  font-size: 1.1rem;
+}
+
+main {
+  padding: 75px 6%;
+}
+
+section {
+  margin-bottom: 75px;
+}
+
+.section-label {
+  color: #658087;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-size: .72rem;
+  margin-bottom: 15px;
+}
+
+h2 {
+  font-family: Georgia, serif;
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  font-weight: normal;
+  margin-bottom: 22px;
+}
+
+.intro {
+  max-width: 900px;
+  color: #526467;
+  font-size: 1.08rem;
+}
+
+.note {
+  background: #e7eeec;
+  border-left: 4px solid #58747b;
+  padding: 22px 25px;
+  margin-top: 30px;
+  color: #40565b;
+}
+
+.scope {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  margin-top: 35px;
+}
+
+.scope-card {
+  background: white;
+  border: 1px solid #dce4e1;
+  padding: 25px;
+}
+
+.scope-card h3 {
+  font-family: Georgia, serif;
+  font-size: 1.3rem;
+  font-weight: normal;
+  margin-bottom: 10px;
+}
+
+.scope-card p {
+  color: #607174;
+  font-size: .95rem;
+}
+
+.table-intro {
+  color: #607174;
+  margin-bottom: 25px;
+  max-width: 850px;
+}
+
+.table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  background: white;
+  border: 1px solid #dce4e1;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+  min-width: 1500px;
+  font-size: .9rem;
+}
+
+thead {
+  background: #17313a;
+  color: white;
+}
+
+th {
+  text-align: left;
+  padding: 20px 16px;
+  font-size: .85rem;
+  font-weight: 600;
+  vertical-align: top;
+}
+
+td {
+  padding: 20px 16px;
+  border-bottom: 1px solid #e1e7e5;
+  vertical-align: top;
+  color: #465a5f;
+}
+
+tbody tr:hover {
+  background: #f2f6f4;
+}
+
+td.paper {
+  min-width: 260px;
+  color: #17313a;
+  font-weight: bold;
+}
+
+td a {
+  color: #24677a;
+  text-decoration: none;
+  border-bottom: 1px solid #9bb7bc;
+}
+
+td a:hover {
+  color: #102b35;
+}
+
+td.year {
+  font-weight: bold;
+  color: #17313a;
+  white-space: nowrap;
+}
+
+.tag {
+  display: inline-block;
+  background: #e7eeec;
+  color: #45636a;
+  font-size: .72rem;
+  padding: 4px 9px;
+  margin-bottom: 8px;
+  border-radius: 3px;
+}
+
+.gaps {
+  background: #e7eeec;
+  padding: 45px;
+}
+
+.gaps ul {
+  padding-left: 22px;
+  color: #526467;
+}
+
+.gaps li {
+  margin-bottom: 12px;
+}
+
+.references-note {
+  color: #607174;
+  font-size: .95rem;
+}
+
+footer {
+  background: #0d232a;
+  color: #b9c7c9;
+  padding: 30px 8%;
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  font-size: .82rem;
+}
+
+@media(max-width: 700px) {
+  header {
+    padding: 20px 5%;
+  }
+
+  nav {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  nav a {
+    margin-left: 0;
+    margin-right: 15px;
+  }
+
+  .hero {
+    padding: 80px 6%;
+  }
+
+  main {
+    padding: 55px 5%;
+  }
+
+  .scope {
+    grid-template-columns: 1fr;
+  }
+
+  .gaps {
+    padding: 28px;
+  }
+
+  footer {
+    flex-direction: column;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <nav>
+    <div class="logo">CQG</div>
+    <div>
+      <a href="index.html">Home</a>
+      <a href="himalayan-glacier-atlas.html">Glacier Atlas</a>
+      <a href="glacier-questions.html">Glacier Questions</a>
+    </div>
+  </nav>
+</header>
+
+<div class="hero">
+  <p class="eyebrow">CQG Research Library · Literature Review</p>
+
+  <h1>The Karakoram Anomaly</h1>
+
+  <p>
+    Understanding the unusual mass-balance behaviour of Karakoram
+    glaciers through observations, mathematical modelling,
+    climate science and remote sensing.
+  </p>
+</div>
+
+<main>
+
+<section>
+  <p class="section-label">01 · Introduction</p>
+
+  <h2>What is the Karakoram Anomaly?</h2>
+
+  <p class="intro">
+    The Karakoram Anomaly describes the unusual behaviour of glaciers
+    in the Karakoram region of High Mountain Asia. While glaciers
+    across much of the world have experienced substantial mass loss,
+    many Karakoram glaciers showed near-balanced or slightly positive
+    mass budgets during parts of the late twentieth and early
+    twenty-first centuries.
+  </p>
+
+  <p class="intro" style="margin-top:20px;">
+    The phenomenon has been associated with glacier stability,
+    local advances, changes in ice-flow velocity and widespread
+    surge activity. Its possible explanations include changes in
+    precipitation, temperature, atmospheric circulation, glacier
+    geometry, topography and surface processes.
+  </p>
+
+  <div class="note">
+    <strong>Important:</strong> The Karakoram Anomaly does not mean
+    that every glacier in the region is gaining mass. Glacier
+    behaviour varies spatially, between individual glaciers and
+    across observation periods.
+  </div>
+</section>
+
+<section>
+  <p class="section-label">02 · Scope of literature</p>
+
+  <h2>What does this review cover?</h2>
+
+  <div class="scope">
+
+    <div class="scope-card">
+      <h3>Direct studies</h3>
+      <p>
+        Research that explicitly investigates the Karakoram
+        Anomaly, its spatial distribution, persistence and
+        evolution through time.
+      </p>
+    </div>
+
+    <div class="scope-card">
+      <h3>Mechanism-related studies</h3>
+      <p>
+        Research on precipitation, westerlies, temperature,
+        glacier dynamics, surging, debris cover, topography
+        and other processes that may explain the anomaly.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<section>
+  <p class="section-label">03 · Literature database</p>
+
+  <h2>Chronological research summary</h2>
+
+  <p class="table-intro">
+    The following table is an initial curated bibliography.
+    Papers are arranged by publication year, from oldest to newest.
+    The summaries are concise research notes and should be checked
+    against full texts during the detailed literature review.
+  </p>
+
+  <div class="table-wrapper">
+    <table>
+
+      <thead>
+        <tr>
+          <th>What question does the paper address?</th>
+          <th>What method is used?</th>
+          <th>What results are found?</th>
+          <th>Implications or future scope</th>
+          <th>Link of paper</th>
+          <th>Year</th>
+        </tr>
+      </thead>
+
+      <tbody>
+
+        <tr>
+          <td>
+            <span class="tag">Direct study</span><br>
+            What explains the observed glacier expansion
+            and unusual behaviour in the central Karakoram?
+          </td>
+          <td>
+            Synthesis of field observations, short-term
+            monitoring, low-altitude weather records and
+            regional environmental characteristics.
+          </td>
+          <td>
+            Identified glacier expansion and exceptional
+            surge activity, particularly in high-elevation
+            glacier basins.
+          </td>
+          <td>
+            Highlights the need for high-altitude climate
+            observations and investigation of elevation,
+            precipitation and glacier-specific sensitivities.
+          </td>
+          <td class="paper">
+            <a href="https://doi.org/10.1659/0276-4741(2005)025[0332:tkagea]2.0.co;2" target="_blank">
+              Hewitt (2005) — The Karakoram Anomaly?
+            </a>
+          </td>
+          <td class="year">2005</td>
+        </tr>
+
+        <tr>
+          <td>
+            <span class="tag">Mechanism-related</span><br>
+            How do glacier velocities vary across the
+            central Karakoram?
+          </td>
+          <td>
+            Satellite image feature tracking and analysis
+            of glacier surface velocities.
+          </td>
+          <td>
+            Documented substantial velocity differences
+            and rapid movement associated with several
+            surge-type glaciers.
+          </td>
+          <td>
+            Provides a regional velocity baseline and
+            demonstrates why surge dynamics must be
+            distinguished from climate-driven changes.
+          </td>
+          <td class="paper">
+            <a href="https://doi.org/10.3189/172756409789624229" target="_blank">
+              Quincey et al. (2009) — Glacier velocities across the central Karakoram
+            </a>
+          </td>
+          <td class="year">2009</td>
+        </tr>
+
+        <tr>
+          <td>
+            <span class="tag">Mechanism-related</span><br>
+            How do glacier concentration, elevation and
+            environmental conditions influence glacier change?
+          </td>
+          <td>
+            Analysis of glacier characteristics, elevation
+            distribution, accumulation processes and
+            regional environmental conditions.
+          </td>
+          <td>
+            Emphasised all-year accumulation, avalanche
+            nourishment, elevation effects and the
+            concentration of ice at high elevations.
+          </td>
+          <td>
+            Calls for better high-altitude observations
+            and more detailed investigation of glacier
+            mass-balance processes.
+          </td>
+          <td class="paper">
+            <a href="https://doi.org/10.1659/MRD-JOURNAL-D-11-00020.1" target="_blank">
+              Hewitt (2011) — Glacier change, concentration and elevation effects
+            </a>
+          </td>
+          <td class="year">2011</td>
+        </tr>
+
+        <tr>
+          <td>
+            <span class="tag">Mechanism-related</span><br>
+            How do surge events develop and what are their
+            spatial and temporal characteristics?
+          </td>
+          <td>
+            Satellite remote sensing and feature tracking
+            of five glaciers in the Pakistan Karakoram.
+          </td>
+          <td>
+            Surge initiation varied between glaciers.
+            Surges developed over several years, with
+            peak velocities one to two orders of magnitude
+            above quiescent velocities.
+          </td>
+          <td>
+            More work is needed to understand the
+            interaction between glacier dynamics and
+            climatic forcing.
+          </td>
+          <td class="paper">
+            <a href="https://doi.org/10.1029/2011GL049004" target="_blank">
+              Quincey et al. (2011) — Karakoram glacier surge dynamics
+            </a>
+          </td>
+          <td class="year">2011</td>
+        </tr>
+
+        <tr>
+          <td>
+            <span class="tag">Direct study</span><br>
+            Did central Karakoram glaciers gain or lose
+            mass between 1999 and 2008?
+          </td>
+          <td>
+            Differencing of satellite-derived digital
+            elevation models from SRTM and SPOT-5 data.
+          </td>
+          <td>
+            Estimated a slightly positive regional
+            mass balance of +0.11 ± 0.22 m w.e. per year.
+            Strong spatial heterogeneity was observed.
+          </td>
+          <td>
+            Established important geodetic evidence for
+            the anomaly and highlighted the importance
+            of regional mass-balance measurements.
+          </td>
+          <td class="paper">
+            <a href="https://doi.org/10.1038/ngeo1450" target="_blank">
+              Gardelle et al. (2012) — Slight mass gain of Karakoram glaciers
+            </a>
+          </td>
+          <td class="year">2012</td>
+        </tr>
+
+        <tr>
+          <td>
+            <span class="tag">Direct study</span><br>
+            How does glacier mass change differ across
+            the Himalayan–Karakoram region?
+          </td>
+          <td>
+            Regional assessment combining geodetic
+            measurements and satellite observations.
+          </td>
+          <td>
+            Identified contrasting mass-change patterns,
+            with the Karakoram showing substantially
+            less negative mass balance than much of
+            the Himalaya.
+          </td>
+          <td>
+            Demonstrates the importance of regional
+            differences when estimating glacier
+            contributions to sea-level rise.
+          </td>
+          <td class="paper">
+            <a href="https://doi.org/10.1038/nature11324" target="_blank">
+              Kääb et al. (2012) — Contrasting patterns of early twenty-first-century glacier mass change
+            </a>
+          </td>
+          <td class="year">2012</td>
+        </tr>
+
+        <tr>
+          <td>
+            <span class="tag">Direct study</span><br>
+            Is the near-balanced mass budget confined to
+            central Karakoram, or does it extend regionally?
+          </td>
+          <td>
+            Geodetic mass-balance estimates from
+            digital elevation model differencing
+            across the Pamir–Karakoram–Himalaya.
+          </td>
+          <td>
+            Found +0.10 ± 0.16 m w.e. per year for
+            the central Karakoram and near-balanced
+            conditions in the western Pamir.
+          </td>
+          <td>
+            Suggested that the anomaly could be considered
+            part of a wider Pamir–Karakoram pattern.
+          </td>
+          <td class="paper">
+            <a href="https://doi.org/10.5194/tc-7-1263-2013" target="_blank">
+              Gardelle et al. (2013) — Region-wide glacier mass balances
+            </a>
+          </td>
+          <td class="year">2013</td>
+        </tr>
+
+        <tr>
+          <td>
+            <span class="tag">Mechanism-related</span><br>
+            How have glacier elevation and mass changed
+            across the central Karakoram between 2000 and 2012?
+          </td>
+          <td>
+            Differencing TanDEM-X and SRTM/X-SAR
+            digital elevation models, separating
+            surge-type and non-surge-type glaciers.
+          </td>
+          <td>
+            Stable and advancing glaciers showed nearly
+            balanced elevation changes. Surge-type
+            glaciers displayed distinct redistribution
+            of ice and kinematic waves.
+          </td>
+          <td>
+            Highlights the need to account for surge
+            dynamics when interpreting regional
+            glacier mass changes.
+          </td>
+          <td class="paper">
+            <a href="https://doi.org/10.3189/2016AoG71A024" target="_blank">
+              Rankl & Braun (2016) — Glacier elevation and mass changes
+            </a>
+          </td>
+          <td class="year">2016</td>
+        </tr>
+
+        <tr>
+          <td>
+            <span class="tag">Review</span><br>
+            How do glacier changes in the Himalaya and
+            Karakoram compare over historical and recent periods?
+          </td>
+          <td>
+            Comprehensive review of glacier length,
+            area and mass changes, including a
+            reliability assessment of field-based
+            mass-balance records.
+          </td>
+          <td>
+            Geodetic measurements indicated nearly
+            balanced Karakoram mass budgets since
+            the 1970s, contrasting with widespread
+            Himalayan mass loss.
+          </td>
+          <td>
+            Emphasises data reliability, improved
+            monitoring and the need to understand
+            regional climate and glacier responses.
+          </td>
+          <td class="paper">
+            <a href="https://doi.org/10.1017/jog.2017.86" target="_blank">
+              Azam et al. (2018) — Review of the status and mass changes of Himalayan-Karakoram glaciers
+            </a>
+          </td>
+          <td class="year">2018</td>
+        </tr>
+
+        <tr>
+          <td>
+            <span class="tag">Direct study</span><br>
+            Did the anomaly persist during 2008–2016,
+            and how did a major rock avalanche affect Siachen?
+          </td>
+          <td>
+            Differencing satellite optical-image DEMs
+            to estimate regional and individual-glacier
+            elevation and mass changes.
+          </td>
+          <td>
+            Central Karakoram mass balance was
+            +0.12 ± 0.14 m w.e. per year, while
+            eastern Karakoram lost mass at
+            −0.24 ± 0.12 m w.e. per year.
+          </td>
+          <td>
+            Shows that regional averages conceal
+            important spatial differences. Also
+            demonstrates that thick debris deposits
+            can have complex local effects.
+          </td>
+          <td class="paper">
+            <a href="https://doi.org/10.1017/jog.2019.32" target="_blank">
+              Berthier & Brun (2019) — Karakoram geodetic glacier mass balances
+            </a>
+          </td>
+          <td class="year">2019</td>
+        </tr>
+
+        <tr>
+          <td>
+            <span class="tag">Review</span><br>
+            What are the manifestations of the anomaly
+            and which physical mechanisms could explain it?
+          </td>
+          <td>
+            Synthesis of observational evidence and
+            proposed physical mechanisms from
+            glaciology, climatology and remote sensing.
+          </td>
+          <td>
+            Described balanced or slightly positive
+            glacier budgets, changes in ice-flow speeds,
+            stable or advancing termini and widespread
+            surge activity.
+          </td>
+          <td>
+            Identifies interacting climatic and
+            glaciological processes and the need
+            for improved observations and modelling.
+          </td>
+          <td class="paper">
+            <a href="https://doi.org/10.1038/s41561-019-0513-5" target="_blank">
+              Farinotti et al. (2020) — Manifestations and mechanisms of the Karakoram glacier Anomaly
+            </a>
+          </td>
+          <td class="year">2020</td>
+        </tr>
+
+        <tr>
+          <td>
+            <span class="tag">Direct study</span><br>
+            Did the Karakoram Anomaly continue during
+            2000–2021, and what factors influenced it?
+          </td>
+          <td>
+            SRTM-C DEM and ICESat-2 data combined
+            with analysis of climatic and topographic
+            influences.
+          </td>
+          <td>
+            Reported a regional mass-change rate of
+            +0.02 ± 0.09 m w.e. per year, with
+            positive or near-balanced conditions
+            in western and central Karakoram and
+            losses in the east.
+          </td>
+          <td>
+            Highlights the role of precipitation,
+            temperature, cloud cover, radiation,
+            topographic shading and debris cover.
+          </td>
+          <td class="paper">
+            <a href="https://doi.org/10.3390/rs14246281" target="_blank">
+              Continuous Karakoram Glacier Anomaly and Its Response to Climate Change during 2000–2021
+            </a>
+          </td>
+          <td class="year">2022</td>
+        </tr>
+
+        <tr>
+          <td>
+            <span class="tag">Review</span><br>
+            What does the published literature reveal
+            about glacier anomalies in the Karakoram
+            and High Mountain Asia?
+          </td>
+          <td>
+            Bibliometric analysis and systematic
+            review of glacier area, mass balance,
+            elevation change and surge behaviour.
+          </td>
+          <td>
+            Synthesised research trends and evidence
+            of glacier stabilisation or weak mass
+            gains in parts of the Karakoram and
+            neighbouring regions.
+          </td>
+          <td>
+            Provides a useful overview of research
+            development and helps identify topics
+            requiring further investigation.
+          </td>
+          <td class="paper">
+            <a href="https://doi.org/10.3390/w15183215" target="_blank">
+              Li et al. (2023) — A Review of Karakoram Glacier Anomalies
+            </a>
+          </td>
+          <td class="year">2023</td>
+        </tr>
+
+        <tr>
+          <td>
+            <span class="tag">Mechanism-related</span><br>
+            What can high-elevation ice-core records
+            reveal about the climatic drivers of the anomaly?
+          </td>
+          <td>
+            Stable water isotope and snow accumulation
+            records from a shallow ice core covering
+            1998–2018, together with correlation
+            analysis and backward air-mass trajectories.
+          </td>
+          <td>
+            Found decreasing δ18O and increasing
+            snow accumulation. The authors linked
+            these patterns to cooling and increased
+            precipitation associated with weakening
+            westerlies.
+          </td>
+          <td>
+            Demonstrates the value of high-elevation
+            climate archives and calls for further
+            investigation of atmospheric circulation
+            and accumulation processes.
+          </td>
+          <td class="paper">
+            <a href="https://doi.org/10.1029/2023JD040235" target="_blank">
+              The Interpretation of Karakoram Anomaly by High Karakoram Ice Core Record
+            </a>
+          </td>
+          <td class="year">2025</td>
+        </tr>
+
+        <tr>
+          <td>
+            <span class="tag">Mechanism-related</span><br>
+            How do glaciers in the Karakoram respond
+            to climate variability across different
+            elevations and sub-regions?
+          </td>
+          <td>
+            High-resolution geodetic glacier data
+            for 1991–2022, climate-variable comparison
+            and CMIP6-based future projections.
+          </td>
+          <td>
+            Reported contrasting responses across
+            Hunza and Shigar basins, including
+            elevation-dependent behaviour and
+            differences between sub-regions.
+          </td>
+          <td>
+            Highlights the need for continuous
+            field observations and further testing
+            of proposed topographic and climatic
+            explanations.
+          </td>
+          <td class="paper">
+            <a href="https://doi.org/10.1016/j.ophoto.2025.100105" target="_blank">
+              Batool et al. (2025) — Anomalous glaciers response to climate variability
+            </a>
+          </td>
+          <td class="year">2025</td>
+        </tr>
+
+        <tr>
+          <td>
+            <span class="tag">Direct study</span><br>
+            How did glacier mass balance vary across
+            western, central and eastern Karakoram
+            between 2000 and 2022?
+          </td>
+          <td>
+            NASA DEM and ICESat-2 elevation data
+            combined with hydrometeorological
+            and geographic information.
+          </td>
+          <td>
+            Estimated a regional mass balance of
+            −0.04 ± 0.15 m w.e. per year.
+            The anomaly was mainly present in
+            western and central Karakoram.
+          </td>
+          <td>
+            Emphasises sub-regional differences
+            and the importance of assessing
+            changing climatic drivers.
+          </td>
+          <td class="paper">
+            <a href="https://doi.org/10.1016/j.ejrh.2025.102616" target="_blank">
+              Investigating glacier mass balance and driving factors of the Karakoram Anomaly
+            </a>
+          </td>
+          <td class="year">2025</td>
+        </tr>
+
+        <tr>
+          <td>
+            <span class="tag">Direct study</span><br>
+            Has the Karakoram Anomaly persisted
+            during the 2000–2023 period?
+          </td>
+          <td>
+            Integration of NASA DEM, satellite
+            altimetry and satellite gravity data
+            to estimate mass changes across the
+            Pamir–Karakoram–Western Kunlun region.
+          </td>
+          <td>
+            Found near-equilibrium conditions
+            in the Karakoram over the full period,
+            but a notable mass deficit during
+            2018–2023.
+          </td>
+          <td>
+            Raises questions about the recent
+            weakening of the anomaly and the
+            changing climatic controls on glacier
+            mass balance.
+          </td>
+          <td class="paper">
+            <a href="https://doi.org/10.1080/15481603.2025.2548059" target="_blank">
+              Has the Karakoram anomaly persisted over the past two decades?
+            </a>
+          </td>
+          <td class="year">2025</td>
+        </tr>
+
+        <tr>
+          <td>
+            <span class="tag">Direct study</span><br>
+            How has glacier mass balance evolved
+            across the Karakoram between 2000 and 2024?
+          </td>
+          <td>
+            Integration of ASTER DEMs, NASA DEM
+            and ICESat-2 observations to estimate
+            mass balance across 17 sub-basins.
+          </td>
+          <td>
+            Estimated an overall mass balance
+            of −0.0386 ± 0.0032 m w.e. per year.
+            Reported a progressive weakening
+            and spatial contraction of the anomaly.
+          </td>
+          <td>
+            Highlights the need to examine
+            sub-basin variability, seasonal
+            changes and the changing influence
+            of climate forcing.
+          </td>
+          <td class="paper">
+            <a href="https://doi.org/10.1371/journal.pone.0358980" target="_blank">
+              Yu et al. (2026) — Investigation of glacier mass balance based on multi-source observation
+            </a>
+          </td>
+          <td class="year">2026</td>
+        </tr>
+
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section>
+  <p class="section-label">04 · Research directions</p>
+
+  <h2>Questions that remain open</h2>
+
+  <div class="gaps">
+    <ul>
+      <li>
+        How much of the anomaly is explained by winter
+        precipitation and the changing influence of westerlies?
+      </li>
+
+      <li>
+        What is the relative contribution of summer
+        temperature, snowfall and surface energy balance?
+      </li>
+
+      <li>
+        How do glacier geometry, elevation distribution
+        and topographic shading influence mass balance?
+      </li>
+
+      <li>
+        How should surge-type glacier dynamics be
+        separated from climate-driven mass changes?
+      </li>
+
+      <li>
+        Can coupled climate–glacier models reproduce
+        the observed spatial and temporal variability?
+      </li>
+
+      <li>
+        Is the recent weakening of the anomaly a
+        temporary fluctuation or a longer-term transition?
+      </li>
+
+      <li>
+        How do these changes affect runoff and water
+        availability in the Upper Indus Basin?
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <p class="section-label">05 · About this database</p>
+
+  <h2>A growing literature collection</h2>
+
+  <p class="references-note">
+    This page is an evolving CQG literature resource.
+    The current table is a curated starting bibliography,
+    not an exhaustive systematic review. Summaries are
+    intended as research notes and should be checked against
+    the original publications before being used in formal
+    scientific writing.
+  </p>
+
+  <p class="references-note" style="margin-top:15px;">
+    Future updates will expand the bibliography, include
+    additional mechanism-related studies, examine conflicting
+    findings and document research gaps in greater detail.
+  </p>
+</section>
+
+</main>
+
+<footer>
+  <span>
+    <strong>Centre for Quantitative Glaciology</strong>
+    · Research Library
+  </span>
+
+  <span>© 2026 CQG</span>
+</footer>
+
+</body>
+</html>
