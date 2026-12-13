@@ -1,0 +1,816 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Himalayan Glacier Hydrology | CQG</title>
+
+<style>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f7f5;
+  color: #17313a;
+  line-height: 1.7;
+}
+
+header {
+  background: #102b35;
+  color: white;
+  padding: 24px 8%;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.logo {
+  font-weight: bold;
+  letter-spacing: 3px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 22px;
+  font-size: .9rem;
+}
+
+nav a:hover {
+  color: #a9d2d8;
+}
+
+.hero {
+  padding: 90px 8%;
+  background: #173943;
+  color: white;
+}
+
+.hero small {
+  letter-spacing: 4px;
+  text-transform: uppercase;
+}
+
+h1 {
+  font-family: Georgia, serif;
+  font-size: clamp(2.7rem, 6vw, 5rem);
+  font-weight: normal;
+  margin: 20px 0;
+}
+
+.hero p {
+  max-width: 750px;
+  color: #d0dfe0;
+}
+
+main {
+  padding: 75px 8%;
+}
+
+section {
+  margin-bottom: 70px;
+}
+
+h2 {
+  font-family: Georgia, serif;
+  font-size: 2.3rem;
+  font-weight: normal;
+  margin-bottom: 20px;
+}
+
+h3 {
+  font-family: Georgia, serif;
+  font-weight: normal;
+}
+
+.intro {
+  max-width: 850px;
+  color: #607174;
+  margin-bottom: 30px;
+}
+
+.overview {
+  background: white;
+  padding: 35px;
+  border: 1px solid #dce5e1;
+}
+
+.overview p {
+  color: #607174;
+  margin-bottom: 15px;
+}
+
+.theme-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.theme-card {
+  background: white;
+  padding: 28px;
+  border: 1px solid #dce5e1;
+}
+
+.theme-card small {
+  color: #789096;
+  letter-spacing: 2px;
+  font-size: .72rem;
+}
+
+.theme-card h3 {
+  font-size: 1.45rem;
+  margin: 12px 0;
+}
+
+.theme-card p {
+  color: #607174;
+  font-size: .94rem;
+}
+
+.table-wrap {
+  overflow-x: auto;
+  background: white;
+  border: 1px solid #dce5e1;
+  margin-top: 25px;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+  min-width: 1150px;
+  font-size: .9rem;
+}
+
+th {
+  background: #173943;
+  color: white;
+  text-align: left;
+  padding: 18px;
+  font-weight: normal;
+  vertical-align: top;
+}
+
+td {
+  padding: 18px;
+  border-bottom: 1px solid #e2e9e5;
+  vertical-align: top;
+  color: #53666a;
+}
+
+tr:hover td {
+  background: #f8faf9;
+}
+
+td a {
+  color: #24677a;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+td a:hover {
+  text-decoration: underline;
+}
+
+.year {
+  font-weight: bold;
+  color: #173943;
+  white-space: nowrap;
+}
+
+.scope-note {
+  background: #eaf1ef;
+  border-left: 4px solid #39798a;
+  padding: 22px 25px;
+  margin-top: 25px;
+  color: #53666a;
+}
+
+.question-list {
+  background: white;
+  padding: 30px 35px;
+  border: 1px solid #dce5e1;
+}
+
+.question-list ul {
+  padding-left: 22px;
+  color: #607174;
+}
+
+.question-list li {
+  margin-bottom: 13px;
+}
+
+footer {
+  background: #0d232a;
+  color: #b9c7c9;
+  padding: 30px 8%;
+  font-size: .85rem;
+}
+
+@media(max-width:700px) {
+  nav {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  nav a {
+    margin: 0 12px 0 0;
+  }
+
+  main {
+    padding: 55px 6%;
+  }
+
+  .hero {
+    padding: 65px 6%;
+  }
+
+  .overview,
+  .question-list {
+    padding: 25px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <nav>
+    <div class="logo">CQG</div>
+    <div>
+      <a href="index.html">Home</a>
+      <a href="glacier-questions.html">Glacier Questions</a>
+      <a href="himalayan-glacier-atlas.html">Glacier Atlas</a>
+      <a href="glacier-studies.html">Glacier Studies</a>
+    </div>
+  </nav>
+</header>
+
+<section class="hero">
+  <small>Centre for Quantitative Glaciology</small>
+  <h1>Himalayan Glacier Hydrology</h1>
+  <p>
+    Understanding how water is generated, stored, transported
+    and released by Himalayan glaciers, and how changing
+    cryospheric conditions influence downstream river systems.
+  </p>
+</section>
+
+<main>
+
+<section>
+  <h2>Understanding Glacier Hydrology</h2>
+
+  <div class="overview">
+    <p>
+      Himalayan glacier hydrology examines the movement of water
+      through glacierised environments, from precipitation and
+      meltwater generation at the glacier surface to its transport
+      through englacial and subglacial drainage systems and eventual
+      contribution to downstream river discharge.
+    </p>
+
+    <p>
+      Himalayan rivers receive water from multiple sources,
+      including rainfall, seasonal snowmelt, glacier ice melt
+      and groundwater. Their relative contributions vary across
+      seasons, elevations, catchments and climatic regimes.
+    </p>
+
+    <p>
+      Understanding these interactions is essential for assessing
+      water availability, flood hazards and the hydrological
+      consequences of glacier retreat across the Indus, Ganges
+      and Brahmaputra river systems.
+    </p>
+  </div>
+</section>
+
+<section>
+  <h2>Major Research Themes</h2>
+
+  <p class="intro">
+    Himalayan glacier hydrology connects processes operating
+    at the glacier surface, within the ice and across entire
+    mountain catchments.
+  </p>
+
+  <div class="theme-grid">
+
+    <div class="theme-card">
+      <small>01 · WATER GENERATION</small>
+      <h3>Meltwater Sources</h3>
+      <p>
+        Contributions from snowmelt, glacier ice melt and rainfall,
+        and their seasonal and spatial variability.
+      </p>
+    </div>
+
+    <div class="theme-card">
+      <small>02 · WATER TRANSPORT</small>
+      <h3>Glacier Drainage Systems</h3>
+      <p>
+        Supraglacial channels, englacial conduits, subglacial
+        drainage networks and water-storage mechanisms.
+      </p>
+    </div>
+
+    <div class="theme-card">
+      <small>03 · RIVER SYSTEMS</small>
+      <h3>Runoff and Streamflow</h3>
+      <p>
+        Seasonal and diurnal variations in discharge,
+        hydrograph characteristics and source-water contributions.
+      </p>
+    </div>
+
+    <div class="theme-card">
+      <small>04 · FUTURE CHANGE</small>
+      <h3>Glacio-hydrological Change</h3>
+      <p>
+        Glacier retreat, peak water, changing runoff regimes
+        and future water availability.
+      </p>
+    </div>
+
+    <div class="theme-card">
+      <small>05 · WATER STORAGE</small>
+      <h3>Proglacial Lakes</h3>
+      <p>
+        Lake formation, water storage, glacier-lake interactions,
+        drainage and associated hydrological hazards.
+      </p>
+    </div>
+
+    <div class="theme-card">
+      <small>06 · QUANTITATIVE METHODS</small>
+      <h3>Hydrological Modelling</h3>
+      <p>
+        Distributed modelling, energy-balance approaches,
+        isotope-based hydrograph separation and climate scenarios.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<section>
+  <h2>Scientific Literature</h2>
+
+  <p class="intro">
+    Selected research on Himalayan glacier hydrology, drainage
+    processes, meltwater contributions and river-basin response.
+    The collection includes both glacier-scale investigations
+    and catchment-scale studies.
+  </p>
+
+  <div class="scope-note">
+    <strong>Scope of the literature:</strong>
+    This is an evolving, curated collection rather than an
+    exhaustive bibliography. The studies address different
+    spatial scales and hydrological processes; their results
+    should be interpreted within their respective study regions
+    and methods.
+  </div>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>What question does the paper address?</th>
+          <th>What method is used?</th>
+          <th>What results are found?</th>
+          <th>Implications or future scope</th>
+          <th>Link of paper</th>
+          <th>Year</th>
+        </tr>
+      </thead>
+
+      <tbody>
+
+        <tr>
+          <td>
+            How much of the Beas River discharge originates
+            from snow and glacier melt?
+          </td>
+          <td>
+            Snowmelt-runoff modelling using SNOWMOD,
+            combined with stable-isotope analysis of
+            streamflow, rainfall and snow samples.
+          </td>
+          <td>
+            Both approaches estimated snow and glacier
+            melt contributions at approximately half of
+            the total river flow during the study period.
+          </td>
+          <td>
+            Demonstrates the value of combining tracer-based
+            measurements and hydrological modelling to
+            constrain meltwater contributions.
+          </td>
+          <td>
+            <a href="https://doi.org/10.3189/2013AoG62A133"
+               target="_blank" rel="noopener">
+              Read Paper →
+            </a>
+          </td>
+          <td class="year">2013</td>
+        </tr>
+
+        <tr>
+          <td>
+            How are englacial drainage systems structured
+            in Himalayan debris-covered glaciers?
+          </td>
+          <td>
+            Three-dimensional mapping of englacial cave
+            systems in three debris-covered glaciers
+            in the Khumbu Himal.
+          </td>
+          <td>
+            Englacial conduits develop along structural
+            weaknesses, including debris-filled crevasse
+            traces, and evolve towards local base levels.
+          </td>
+          <td>
+            Highlights the importance of glacier structure
+            and supraglacial lakes in controlling englacial
+            drainage evolution.
+          </td>
+          <td>
+            <a href="https://www.cambridge.org/core/journals/journal-of-glaciology/article/structural-control-of-englacial-drainage-systems-in-himalayan-debriscovered-glaciers/B0AA91D261FADC3F0EB0ED5B5CBF9EDD"
+               target="_blank" rel="noopener">
+              Read Paper →
+            </a>
+          </td>
+          <td class="year">2017</td>
+        </tr>
+
+        <tr>
+          <td>
+            How does the drainage system of Ngozumpa Glacier
+            evolve, and how does it relate to patterns of
+            glacier mass loss?
+          </td>
+          <td>
+            Speleological exploration and satellite-image
+            analysis of the glacier's drainage system.
+          </td>
+          <td>
+            Identifies interconnected supraglacial,
+            englacial, sub-marginal and subglacial drainage
+            components, together with perched ponds and
+            a terminal lake system.
+          </td>
+          <td>
+            Shows that subsurface drainage processes influence
+            surface ice exposure and spatial patterns of
+            glacier mass loss.
+          </td>
+          <td>
+            <a href="https://doi.org/10.5194/tc-11-2247-2017"
+               target="_blank" rel="noopener">
+              Read Paper →
+            </a>
+          </td>
+          <td class="year">2017</td>
+        </tr>
+
+        <tr>
+          <td>
+            What are the hydrological implications of
+            glacier changes across the Himalaya and Karakoram?
+          </td>
+          <td>
+            Review and synthesis of observations and
+            research on glacier change and hydrological
+            processes across High Mountain Asia.
+          </td>
+          <td>
+            Examines glacier changes and their implications
+            for freshwater supply across major Asian
+            river basins.
+          </td>
+          <td>
+            Highlights regional differences and the need
+            for improved observations and hydrological
+            understanding across the mountain ranges.
+          </td>
+          <td>
+            <a href="https://www.nature.com/articles/s43017-020-00124-w"
+               target="_blank" rel="noopener">
+              Read Paper →
+            </a>
+          </td>
+          <td class="year">2021</td>
+        </tr>
+
+        <tr>
+          <td>
+            How have glacier changes influenced runoff
+            variations in the Himalayan Baspa River basin?
+          </td>
+          <td>
+            Remote-sensing-derived glacier and snow-cover
+            information combined with temperature-index
+            modelling and variable degree-day factors.
+          </td>
+          <td>
+            Investigates temporal changes in snow and
+            glacier melt runoff in the Baspa River basin.
+          </td>
+          <td>
+            Provides a framework for examining how changing
+            snow and glacier conditions influence basin-scale
+            runoff.
+          </td>
+          <td>
+            <a href="https://doi.org/10.1016/j.jhydrol.2020.125918"
+               target="_blank" rel="noopener">
+              Read Paper →
+            </a>
+          </td>
+          <td class="year">2021</td>
+        </tr>
+
+        <tr>
+          <td>
+            How do stable-isotope signatures reveal the
+            sources and pathways of Himalayan river water?
+          </td>
+          <td>
+            Four-year time series of stable isotopes in
+            river and rainwater, river discharge observations,
+            satellite precipitation data and moisture-source
+            trajectory analysis.
+          </td>
+          <td>
+            Identifies seasonal differences in precipitation
+            sources and highlights the role of groundwater
+            storage in sustaining river discharge.
+          </td>
+          <td>
+            Demonstrates the importance of groundwater
+            and precipitation pathways when interpreting
+            Himalayan river hydrology.
+          </td>
+          <td>
+            <a href="https://doi.org/10.1029/2022AV000735"
+               target="_blank" rel="noopener">
+              Read Paper →
+            </a>
+          </td>
+          <td class="year">2023</td>
+        </tr>
+
+        <tr>
+          <td>
+            How heterogeneous are glacio-hydrological
+            processes and streamflow contributions across
+            central Himalayan glaciers?
+          </td>
+          <td>
+            Stable-isotope analysis and estimation of
+            different water-source contributions to
+            streamflow from two central Himalayan glaciers.
+          </td>
+          <td>
+            Finds spatial differences in isotopic
+            composition and estimates substantial
+            snow and glacier melt contributions to
+            streamflow in the studied catchments.
+          </td>
+          <td>
+            Highlights the need to account for glacier
+            characteristics, debris cover and topography
+            when estimating water-source contributions.
+          </td>
+          <td>
+            <a href="https://doi.org/10.1016/j.ejrh.2023.101495"
+               target="_blank" rel="noopener">
+              Read Paper →
+            </a>
+          </td>
+          <td class="year">2023</td>
+        </tr>
+
+        <tr>
+          <td>
+            How do rainfall events over glaciers influence
+            ice-meltwater discharge into Himalayan rivers?
+          </td>
+          <td>
+            Stable-water-isotope measurements, three-component
+            hydrograph separation and energy-balance calculations
+            at Chorabari Glacier in the Upper Ganga basin.
+          </td>
+          <td>
+            Finds that rainfall events can enhance
+            ice-meltwater contributions to river discharge.
+            The study identifies seasonal changes in
+            snowmelt, rainfall and ice-melt contributions.
+          </td>
+          <td>
+            Calls for further investigation of rain-induced
+            melting and rainfall-driven changes in englacial
+            and subglacial drainage.
+          </td>
+          <td>
+            <a href="https://doi.org/10.1029/2023WR034528"
+               target="_blank" rel="noopener">
+              Read Paper →
+            </a>
+          </td>
+          <td class="year">2024</td>
+        </tr>
+
+        <tr>
+          <td>
+            What are the major developments and uncertainties
+            in modelling glacio-hydrological processes
+            across the Himalaya?
+          </td>
+          <td>
+            Review of Himalayan glacio-hydrological modelling
+            studies and their treatment of glacier, snow
+            and climate processes.
+          </td>
+          <td>
+            Identifies substantial uncertainty in simulated
+            runoff components, with precipitation errors
+            being a major source of uncertainty.
+          </td>
+          <td>
+            Emphasises the need to integrate glacier,
+            snow and permafrost processes and improve
+            model representation and observations.
+          </td>
+          <td>
+            <a href="https://doi.org/10.1016/j.geosus.2024.01.001"
+               target="_blank" rel="noopener">
+              Read Paper →
+            </a>
+          </td>
+          <td class="year">2024</td>
+        </tr>
+
+        <tr>
+          <td>
+            How can the hydrological components contributing
+            to Gangotri Glacier meltwater streamflow
+            be characterised?
+          </td>
+          <td>
+            Integrated hydrological modelling and
+            streamflow characterisation of Gangotri
+            Glacier meltwater.
+          </td>
+          <td>
+            Examines the combined contributions of
+            glacier melt, snowmelt, rainfall and
+            surface and subsurface runoff.
+          </td>
+          <td>
+            Provides a basis for improving hydrological
+            assessment and water-resource understanding
+            in glacierised Himalayan catchments.
+          </td>
+          <td>
+            <a href="https://doi.org/10.1007/s13201-024-02283-3"
+               target="_blank" rel="noopener">
+              Read Paper →
+            </a>
+          </td>
+          <td class="year">2024</td>
+        </tr>
+
+        <tr>
+          <td>
+            How do hydrological processes in glacierised
+            catchments of the western Himalaya vary across
+            multiple years?
+          </td>
+          <td>
+            Multi-year tracer-based hydrograph separation
+            using environmental isotopes to investigate
+            streamflow sources and variability.
+          </td>
+          <td>
+            Examines changes in water-source contributions
+            and streamflow behaviour across the studied
+            western Himalayan catchments.
+          </td>
+          <td>
+            Demonstrates the value of multi-year isotope
+            observations for understanding hydrological
+            responses to changing cryospheric conditions.
+          </td>
+          <td>
+            <a href="https://doi.org/10.1002/hyp.15083"
+               target="_blank" rel="noopener">
+              Read Paper →
+            </a>
+          </td>
+          <td class="year">2024</td>
+        </tr>
+
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section>
+  <h2>Open Research Questions</h2>
+
+  <p class="intro">
+    Several important questions remain unresolved,
+    particularly regarding the interaction between
+    glacier dynamics, water storage and downstream hydrology.
+  </p>
+
+  <div class="question-list">
+    <ul>
+      <li>
+        How does the geometry and evolution of englacial
+        and subglacial drainage networks control the
+        residence time and release of meltwater?
+      </li>
+
+      <li>
+        How do monsoon rainfall events alter glacier
+        melt rates, water storage and drainage-system
+        organisation?
+      </li>
+
+      <li>
+        How do debris cover, ice cliffs and supraglacial
+        ponds influence the spatial distribution of
+        meltwater generation?
+      </li>
+
+      <li>
+        How does the relative contribution of rainfall,
+        seasonal snowmelt, glacier ice melt and groundwater
+        vary across Himalayan river basins?
+      </li>
+
+      <li>
+        When will individual Himalayan catchments reach
+        peak water, and how does this timing depend on
+        glacier geometry and climatic conditions?
+      </li>
+
+      <li>
+        How do proglacial lakes modify glacier-front
+        ablation, water storage and downstream discharge?
+      </li>
+
+      <li>
+        Can physically based, coupled glacier-hydrology
+        models better represent seasonal and long-term
+        changes in Himalayan runoff?
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>About This Collection</h2>
+
+  <p class="intro">
+    This literature collection is intended as a starting
+    point for exploring Himalayan glacier hydrology.
+    It will be expanded as additional studies are identified
+    and evaluated.
+  </p>
+
+  <p class="intro">
+    The studies cover different glaciers, river basins,
+    observation periods and modelling approaches.
+    Their findings should not be treated as directly
+    interchangeable. The database distinguishes
+    glacier-scale drainage investigations from
+    catchment-scale hydrological assessments.
+  </p>
+</section>
+
+</main>
+
+<footer>
+  Centre for Quantitative Glaciology · CQG
+</footer>
+
+</body>
+</html>
