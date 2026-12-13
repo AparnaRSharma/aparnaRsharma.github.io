@@ -1,0 +1,202 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Glacier Studies | CQG</title>
+
+<style>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f7f5;
+  color: #17313a;
+  line-height: 1.7;
+}
+
+header {
+  background: #102b35;
+  color: white;
+  padding: 24px 8%;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.logo {
+  font-weight: bold;
+  letter-spacing: 3px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 22px;
+  font-size: .9rem;
+}
+
+.hero {
+  padding: 90px 8%;
+  background: #173943;
+  color: white;
+}
+
+.hero small {
+  letter-spacing: 4px;
+  text-transform: uppercase;
+}
+
+h1 {
+  font-family: Georgia, serif;
+  font-size: clamp(3rem, 6vw, 5rem);
+  font-weight: normal;
+  margin: 20px 0;
+}
+
+.hero p {
+  max-width: 700px;
+  color: #d0dfe0;
+}
+
+main {
+  padding: 75px 8%;
+}
+
+h2 {
+  font-family: Georgia, serif;
+  font-size: 2.4rem;
+  font-weight: normal;
+  margin-bottom: 18px;
+}
+
+.intro {
+  max-width: 800px;
+  color: #607174;
+  margin-bottom: 45px;
+}
+
+.study-card {
+  display: block;
+  background: white;
+  padding: 35px;
+  border: 1px solid #dce5e1;
+  text-decoration: none;
+  color: inherit;
+  max-width: 850px;
+  transition: .25s ease;
+}
+
+.study-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(20,50,55,.08);
+}
+
+.study-card small {
+  color: #789096;
+  letter-spacing: 2px;
+  font-size: .72rem;
+}
+
+.study-card h3 {
+  font-family: Georgia, serif;
+  font-size: 2rem;
+  font-weight: normal;
+  margin: 15px 0;
+}
+
+.study-card p {
+  color: #607174;
+  max-width: 700px;
+  margin-bottom: 22px;
+}
+
+.study-card span {
+  color: #24677a;
+  font-weight: bold;
+  font-size: .9rem;
+}
+
+footer {
+  background: #0d232a;
+  color: #b9c7c9;
+  padding: 30px 8%;
+  font-size: .85rem;
+}
+
+@media(max-width:700px) {
+  nav {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  nav a {
+    margin: 0 12px 0 0;
+  }
+
+  main {
+    padding: 55px 6%;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <nav>
+    <div class="logo">CQG</div>
+    <div>
+      <a href="index.html">Home</a>
+      <a href="glacier-questions.html">Glacier Questions</a>
+      <a href="himalayan-glacier-atlas.html">Glacier Atlas</a>
+    </div>
+  </nav>
+</header>
+
+<section class="hero">
+  <small>Centre for Quantitative Glaciology</small>
+  <h1>Glacier Studies</h1>
+  <p>
+    Focused explorations of important questions in glaciology,
+    bringing together scientific literature, observations,
+    physical processes and quantitative research.
+  </p>
+</section>
+
+<main>
+  <h2>Research Topics</h2>
+
+  <p class="intro">
+    Explore individual topics through chronological literature
+    reviews, research findings, scientific questions and
+    directions for future investigation.
+  </p>
+
+  <a class="study-card" href="karakoram-anomaly.html">
+    <small>01 · GLACIER STUDY</small>
+    <h3>The Karakoram Anomaly</h3>
+    <p>
+      Exploring the unusual mass-balance behaviour of Karakoram
+      glaciers, its climatic and glaciological mechanisms,
+      and the evolution of the anomaly through time.
+    </p>
+    <span>Explore Literature Review →</span>
+  </a>
+</main>
+
+<footer>
+  Centre for Quantitative Glaciology · CQG
+</footer>
+
+</body>
+</html>
