@@ -1,0 +1,1127 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Modelling Studies of Himalayan Glaciers | CQG</title>
+
+<style>
+:root {
+  --bg: #f4f7f9;
+  --white: #ffffff;
+  --text: #263943;
+  --muted: #687b87;
+  --accent: #247b91;
+  --dark: #173b50;
+  --line: #dce6eb;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Arial, sans-serif;
+  line-height: 1.7;
+}
+header {
+  background: var(--dark);
+  color: white;
+  padding: 58px 8%;
+}
+header small {
+  color: #a9dce7;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+header h1 {
+  max-width: 950px;
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  line-height: 1.15;
+  margin: 18px 0;
+}
+header p {
+  max-width: 850px;
+  color: #d4e4eb;
+  font-size: 1.05rem;
+}
+nav {
+  padding: 15px 8%;
+  background: white;
+  border-bottom: 1px solid var(--line);
+}
+nav a {
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: bold;
+}
+main {
+  max-width: 1250px;
+  margin: 35px auto;
+  padding: 0 22px 60px;
+}
+section { margin: 42px 0; }
+h2 {
+  color: var(--dark);
+  border-bottom: 2px solid var(--line);
+  padding-bottom: 10px;
+}
+h3 { color: #245d72; }
+p { color: #405461; }
+.intro { font-size: 1.06rem; }
+.lead {
+  background: white;
+  border-left: 4px solid var(--accent);
+  padding: 22px;
+  border-radius: 8px;
+  margin: 22px 0;
+}
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 17px;
+}
+.card {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  padding: 19px;
+}
+.card h3 { margin-top: 0; }
+.table-wrap {
+  overflow-x: auto;
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  margin: 20px 0;
+}
+table {
+  border-collapse: collapse;
+  width: 100%;
+  min-width: 1350px;
+  font-size: 0.9rem;
+}
+th, td {
+  padding: 15px;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  vertical-align: top;
+}
+th {
+  background: #e5eff3;
+  color: var(--dark);
+  font-size: 0.9rem;
+}
+td a {
+  color: var(--accent);
+  font-weight: bold;
+  text-decoration: none;
+}
+td a:hover, nav a:hover { text-decoration: underline; }
+tr:last-child td { border-bottom: none; }
+.year {
+  text-align: center;
+  font-weight: bold;
+  color: var(--dark);
+  white-space: nowrap;
+}
+.tag {
+  display: inline-block;
+  background: #eaf2f5;
+  color: #245d72;
+  padding: 3px 8px;
+  border-radius: 4px;
+  font-size: 0.78rem;
+  margin-bottom: 7px;
+}
+.note {
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 18px;
+}
+.flow {
+  background: #eaf2f5;
+  padding: 18px;
+  border-radius: 8px;
+  margin: 12px 0;
+  text-align: center;
+  color: var(--dark);
+  font-weight: bold;
+}
+.arrow {
+  text-align: center;
+  color: var(--accent);
+  font-size: 1.3rem;
+}
+footer {
+  background: var(--dark);
+  color: #d4e4eb;
+  text-align: center;
+  padding: 25px;
+  font-size: 0.9rem;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <small>Centre for Quantitative Glaciology · Glacier Studies</small>
+  <h1>Modelling Studies of Himalayan Glaciers</h1>
+  <p>
+    Exploring the mathematical and computational approaches
+    used to understand glacier mass balance, ice dynamics,
+    surface energy exchange, debris-covered glaciers,
+    hydrological processes and future glacier evolution
+    across the Himalaya.
+  </p>
+</header>
+
+<nav>
+  <a href="index.html">Home</a> &nbsp; / &nbsp;
+  <a href="glacier-studies.html">Glacier Studies</a> &nbsp; / &nbsp;
+  Himalayan Glacier Modelling
+</nav>
+
+<main>
+
+<section>
+<h2>1. Introduction</h2>
+
+<p class="intro">
+Mathematical modelling has become an essential approach
+for understanding the response of Himalayan glaciers
+to climatic and environmental change. Field measurements
+and satellite observations provide important information
+about glacier conditions, but models allow us to investigate
+the physical processes governing glacier evolution,
+reconstruct past changes and explore possible future scenarios.
+</p>
+
+<p>
+Himalayan glacier modelling involves several interconnected
+research areas. These include surface mass balance,
+energy balance, ice-flow dynamics, debris-covered glacier
+processes, glacier hydrology, ice thickness estimation
+and coupled climate–glacier–runoff modelling.
+</p>
+
+<p>
+The complexity of the Himalayan environment makes these
+models particularly challenging. Strong elevation gradients,
+complex topography, monsoon circulation, western disturbances,
+sparse meteorological observations and heterogeneous
+glacier surfaces all influence model performance.
+</p>
+
+<div class="lead">
+<strong>Central research question</strong>
+<p>
+How can mathematical and numerical models represent the
+physical processes controlling Himalayan glacier behaviour,
+and how can these models be used to understand past,
+present and future glacier evolution?
+</p>
+</div>
+</section>
+
+<section>
+<h2>2. Literature Review: Modelling Himalayan Glaciers</h2>
+
+<p>
+This is the central research collection of the page.
+The table brings together studies that develop, apply
+or evaluate mathematical and numerical models of
+Himalayan glaciers and glacierised catchments.
+</p>
+
+<p>
+The papers are organised chronologically. The collection
+includes individual-glacier models, catchment-scale
+glacio-hydrological models, distributed surface energy
+balance models, glacier flowline models and regional
+modelling frameworks.
+</p>
+
+<div class="table-wrap">
+<table>
+<thead>
+<tr>
+<th>What question does the paper address?</th>
+<th>What method is used?</th>
+<th>What result is found?</th>
+<th>Implications or future scope</th>
+<th>Link of paper</th>
+<th>Year</th>
+</tr>
+</thead>
+
+<tbody>
+
+<tr>
+<td>
+How will climate change influence glacier evolution
+and river discharge in a glacierised Himalayan catchment?
+</td>
+<td>
+Development of a high-resolution coupled cryospheric
+and hydrological model. The model explicitly represents
+glacier evolution and major hydrological processes,
+and is driven by downscaled climate model data.
+</td>
+<td>
+Applied to the Langtang catchment in Nepal. The model
+projects glacier-area decline and changes in runoff
+composition, with increasing contributions from rain
+and base flow relative to glacier runoff.
+</td>
+<td>
+Demonstrates the importance of coupling glacier
+evolution with catchment hydrology rather than
+prescribing a fixed glacier area in future projections.
+</td>
+<td>
+<a href="https://doi.org/10.1007/s10584-011-0143-4" target="_blank">
+Immerzeel et al. — Hydrological response to climate
+change in a glacierized catchment in the Himalayas
+</a>
+</td>
+<td class="year">2012</td>
+</tr>
+
+<tr>
+<td>
+How do debris transport, glacier mass balance and ice
+flow interact to control the evolution of a debris-covered
+Himalayan glacier?
+</td>
+<td>
+Development of a numerical model coupling ice flow,
+debris transport and glacier mass balance. Applied
+to Khumbu Glacier, Nepal, to reconstruct past changes
+and simulate future evolution.
+</td>
+<td>
+The model shows that debris transport and its interaction
+with ice flow influence glacier response to warming.
+It projects substantial volume loss and eventual
+dynamic detachment of the debris-covered tongue.
+</td>
+<td>
+An important step towards representing debris as a
+dynamically evolving component of glacier systems
+rather than a static surface layer.
+</td>
+<td>
+<a href="https://doi.org/10.1016/j.epsl.2015.09.004" target="_blank">
+Rowan et al. — Modelling the feedbacks between mass
+balance, ice flow and debris transport to predict the
+response to climate change of debris-covered glaciers
+in the Himalaya
+</a>
+</td>
+<td class="year">2015</td>
+</tr>
+
+<tr>
+<td>
+How can the hydrological behaviour of a Himalayan
+catchment be represented using field observations,
+remote sensing and numerical simulation?
+</td>
+<td>
+Integration of high-resolution field measurements,
+remote sensing and an advanced hydrological model.
+The study also investigates debris thickness and
+glacier surface energy balance.
+</td>
+<td>
+Demonstrates the value of combining multiple data
+sources to understand the hydrological functioning
+of a complex Himalayan catchment.
+</td>
+<td>
+Highlights the importance of detailed observations
+and distributed physical modelling for understanding
+debris-covered glacier hydrology.
+</td>
+<td>
+<a href="https://doi.org/10.1016/j.advwatres.2015.01.013" target="_blank">
+Ragettli et al. — Unraveling the hydrology of a Himalayan
+catchment through integration of high resolution in situ
+data and remote sensing with an advanced simulation model
+</a>
+</td>
+<td class="year">2015</td>
+</tr>
+
+<tr>
+<td>
+How will Chhota Shigri Glacier respond to past and
+future climatic changes?
+</td>
+<td>
+A one-dimensional numerical flowline model based on
+ice mass conservation. The model reconstructs historical
+front positions and simulates future glacier evolution
+under different temperature scenarios.
+</td>
+<td>
+The simulated historical front positions agree with
+observations. Future simulations show substantial
+retreat and volume loss under warmer climate scenarios.
+</td>
+<td>
+Demonstrates how relatively simple flowline models
+can connect climatic forcing, ice flow, glacier geometry
+and terminus response.
+</td>
+<td>
+<a href="https://www.cambridge.org/core/journals/annals-of-glaciology/article/numerical-modelling-of-past-retreat-and-future-evolution-of-chhota-shigri-glacier-in-western-indian-himalaya/FCC9F3F03ABD2A4DE8797C662762F3DA" target="_blank">
+Gantayat et al. — Numerical modelling of past retreat
+and future evolution of Chhota Shigri glacier in
+Western Indian Himalaya
+</a>
+</td>
+<td class="year">2017</td>
+</tr>
+
+<tr>
+<td>
+How have glacier mass balance and runoff evolved
+over several decades in the Chhota Shigri catchment?
+</td>
+<td>
+A distributed mass-balance model driven by gridded
+regional climate model data. Three regional climate
+models are downscaled and calibrated using local
+temperature and precipitation observations.
+</td>
+<td>
+Reconstructs glacier mass balance and runoff
+from 1955 to 2014, demonstrating the potential
+of long-term climate-driven modelling.
+</td>
+<td>
+Shows how regional climate simulations can be
+combined with glacier mass-balance models to
+reconstruct long-term glacier and runoff changes.
+</td>
+<td>
+<a href="https://www.cambridge.org/core/journals/journal-of-glaciology/article/modelling-60-years-of-glacier-mass-balance-and-runoff-for-chhota-shigri-glacier-western-himalaya-northern-india/FF01C6816122A0258CEF3CD5D2B16264" target="_blank">
+Engelhardt et al. — Modelling 60 years of glacier
+mass balance and runoff for Chhota Shigri Glacier,
+Western Himalaya, Northern India
+</a>
+</td>
+<td class="year">2017</td>
+</tr>
+
+<tr>
+<td>
+How can glacier mass balance and melt be reconstructed
+over long periods when direct observations are limited?
+</td>
+<td>
+Temperature-index modelling forced by bias-corrected
+ERA5 climate data. The study reconstructs mass balance
+for Dokriani Bamak and Chhota Shigri glaciers
+from 1979 to 2020 and investigates sublimation losses.
+</td>
+<td>
+Provides long-term mass- and energy-balance estimates
+for two benchmark Himalayan glaciers and evaluates
+the contribution of sublimation to glacier mass loss.
+</td>
+<td>
+Demonstrates the usefulness of reanalysis-driven
+modelling for extending short observational records,
+while highlighting the need to represent individual
+mass and energy fluxes.
+</td>
+<td>
+<a href="https://doi.org/10.3389/frwa.2022.874240" target="_blank">
+Srivastava and Azam — Mass- and Energy-Balance
+Modeling and Sublimation Losses on Dokriani Bamak
+and Chhota Shigri Glaciers in Himalaya Since 1979
+</a>
+</td>
+<td class="year">2022</td>
+</tr>
+
+<tr>
+<td>
+How can spatially distributed glacier surface energy
+and mass fluxes be estimated across Himalayan glaciers?
+</td>
+<td>
+Development of a two-dimensional distributed mass-
+and energy-balance model, applied to selected glaciers
+in the Chandra basin using remote sensing and
+meteorological observations.
+</td>
+<td>
+Produces spatially distributed estimates of glacier
+surface energy and mass fluxes for six hydrological
+years, 2013–2019.
+</td>
+<td>
+Shows the value of distributed energy-balance modelling
+for examining spatial differences in glacier melt
+and mass balance across a basin.
+</td>
+<td>
+<a href="https://doi.org/10.1002/hyp.14058" target="_blank">
+Estimation of mass and energy balance of glaciers
+using a distributed energy balance model over the
+Chandra river basin (Western Himalaya)
+</a>
+</td>
+<td class="year">2021</td>
+</tr>
+
+<tr>
+<td>
+How can different glacier modelling approaches
+represent the variability of the Himalayan cryosphere
+and its contribution to regional water resources?
+</td>
+<td>
+Review of glacier melt and mass-balance modelling,
+including temperature-index, enhanced temperature-index,
+surface energy-balance, OGGM and PyGEM approaches.
+</td>
+<td>
+Identifies the growing use of glacier models at
+individual-glacier, basin and regional scales.
+Highlights substantial uncertainty associated with
+climate forcing and model parameters.
+</td>
+<td>
+Provides a useful overview of the modelling landscape
+and identifies the need for better observations,
+model evaluation and uncertainty assessment.
+</td>
+<td>
+<a href="https://doi.org/10.3389/frwa.2022.909246" target="_blank">
+Challenges in Understanding the Variability of the
+Cryosphere in the Himalaya and Its Impact on
+Regional Water Resources
+</a>
+</td>
+<td class="year">2022</td>
+</tr>
+
+<tr>
+<td>
+How do different energy-balance processes control
+glacio-hydrological behaviour across the Upper Indus
+River Basin?
+</td>
+<td>
+Energy-balance modelling of heterogeneous
+glacio-hydrological regimes, with analysis of
+the contribution of glacier melt and radiation
+to basin runoff.
+</td>
+<td>
+Identifies regional differences in glacier contributions
+to runoff and the importance of solar radiation
+for simulating glacier-flood peaks and timing.
+</td>
+<td>
+Demonstrates why basin-scale models must account
+for spatially heterogeneous climatic and energy
+conditions.
+</td>
+<td>
+<a href="https://doi.org/10.1016/j.ejrh.2023.101515" target="_blank">
+Liu et al. — Energy-balance modeling of heterogeneous
+glacio-hydrological regimes at upper Indus
+</a>
+</td>
+<td class="year">2023</td>
+</tr>
+
+<tr>
+<td>
+How does glacier mass balance at Mera Glacier respond
+to changes in temperature and precipitation?
+</td>
+<td>
+Surface energy-balance modelling using in situ
+meteorological observations from 2016 to 2020.
+Synthetic meteorological forcing series are used
+to investigate climate sensitivity.
+</td>
+<td>
+Radiative fluxes account for most of the energy
+available during the melt season. The model also
+quantifies sensitivity of glacier-wide mass balance
+to temperature and precipitation changes.
+</td>
+<td>
+Demonstrates the value of physically based energy
+balance models for investigating glacier sensitivity
+and the limitations of relying only on temperature-index
+approaches.
+</td>
+<td>
+<a href="https://doi.org/10.1017/jog.2024.42" target="_blank">
+Khadka et al. — Surface energy and mass balance
+of Mera Glacier (Nepal, Central Himalaya) and
+their sensitivity to temperature and precipitation
+</a>
+</td>
+<td class="year">2024</td>
+</tr>
+
+<tr>
+<td>
+What are the uncertainties and future directions
+in modelling glacier-related hydrological processes
+across the Himalaya?
+</td>
+<td>
+Review of glacio-hydrological modelling approaches,
+including glacier mass balance, runoff components,
+climate forcing and future climate scenarios.
+</td>
+<td>
+Identifies large uncertainties in simulated runoff
+components and glacier melt peak timing. Precipitation
+forcing errors are a major source of uncertainty.
+</td>
+<td>
+Calls for improved meteorological observations
+and integrated models that represent glaciers,
+snow and permafrost processes.
+</td>
+<td>
+<a href="https://doi.org/10.1016/j.geosus.2024.01.001" target="_blank">
+Wang et al. — Modeling glacio-hydrological processes
+in the Himalayas: A review and future perspectives
+</a>
+</td>
+<td class="year">2024</td>
+</tr>
+
+<tr>
+<td>
+How can spatially distributed energy balance,
+mass balance and climate sensitivity be estimated
+for glaciers across the upper Chandra basin?
+</td>
+<td>
+Application of a physically based distributed
+energy-balance model to the upper Chandra basin
+for seven hydrological years, 2015–2022.
+</td>
+<td>
+Provides distributed estimates of surface energy
+and mass balance and investigates glacier sensitivity
+to climatic forcing.
+</td>
+<td>
+Provides a basis for evaluating glacier-to-glacier
+differences and improving distributed modelling
+of glacier response in the Western Himalaya.
+</td>
+<td>
+<a href="https://www.cambridge.org/core/journals/annals-of-glaciology/article/distributed-energy-balance-mass-balance-and-climate-sensitivity-of-upper-chandra-basin-glaciers-western-himalaya/7F8A32E0F095E0829CD176605B7326A6" target="_blank">
+Oulkar et al. — Distributed energy balance,
+mass balance and climate sensitivity of upper
+Chandra Basin glaciers, western Himalaya
+</a>
+</td>
+<td class="year">2025</td>
+</tr>
+
+<tr>
+<td>
+How does high-resolution atmospheric modelling
+influence simulations of glacier energy balance
+and hydrology in the Central Himalaya?
+</td>
+<td>
+Coupling of convection-permitting WRF atmospheric
+model output with the distributed WRF-Hydro/Glacier
+model. Results are compared with simulations forced
+by global reanalysis datasets and surface observations.
+</td>
+<td>
+The study finds that high-resolution WRF forcing
+better represents important fine-scale atmospheric
+processes for the Langtang catchment than the
+reanalysis forcing examined.
+</td>
+<td>
+Highlights the importance of resolving clouds
+and complex mountain atmospheric processes
+when modelling glacier melt and streamflow.
+</td>
+<td>
+<a href="https://doi.org/10.1016/j.jhydrol.2025.134258" target="_blank">
+Tiwari et al. — Comparing the performance of
+convection-permitting WRF output with reanalysis
+datasets for glacier energy balance and hydrological
+modelling in the Central Himalaya
+</a>
+</td>
+<td class="year">2026</td>
+</tr>
+
+<tr>
+<td>
+How should temperature and precipitation be
+distributed across a high-altitude Himalayan
+glacier for reliable accumulation modelling?
+</td>
+<td>
+Uses a dense network of weather stations in the
+Khumbu Valley to derive temperature and precipitation
+parameterisations and compares them with
+GlacierMIP parameterisations.
+</td>
+<td>
+Finds seasonally varying temperature gradients
+and an exponential precipitation gradient.
+The resulting modelled Khumbu Glacier accumulation
+is lower than estimates from the models surveyed.
+</td>
+<td>
+Shows that simplified climate-forcing parameterisations
+can introduce substantial errors into glacier
+mass-balance and future evolution modelling.
+</td>
+<td>
+<a href="https://doi.org/10.1017/jog.2026.10147" target="_blank">
+Graves et al. — Modelling accumulation of a
+high-altitude Himalayan glacier
+</a>
+</td>
+<td class="year">2026</td>
+</tr>
+
+</tbody>
+</table>
+</div>
+
+<div class="note">
+<strong>Scope of this collection:</strong>
+The table is a selected literature collection, not
+an exhaustive bibliography. It includes both primary
+modelling studies and review papers. A review paper
+synthesises existing modelling approaches rather
+than necessarily introducing a new glacier model.
+</div>
+</section>
+
+<section>
+<h2>3. Major Modelling Approaches</h2>
+
+<p>
+Himalayan glacier modelling can be classified according
+to the physical processes represented, the spatial
+scale of application and the mathematical complexity
+of the model.
+</p>
+
+<div class="card-grid">
+
+<div class="card">
+<h3>3.1 Temperature-index models</h3>
+<p>
+Estimate snow and ice melt using air temperature
+as a proxy for available melt energy.
+</p>
+<p><strong>Typical applications:</strong> Long-term
+mass-balance reconstruction and regional projections.</p>
+</div>
+
+<div class="card">
+<h3>3.2 Energy-balance models</h3>
+<p>
+Represent the physical energy exchanges at the
+glacier surface, including shortwave and longwave
+radiation, turbulent fluxes and ground heat flux.
+</p>
+<p><strong>Typical applications:</strong> Surface
+melt, sublimation and climate sensitivity.</p>
+</div>
+
+<div class="card">
+<h3>3.3 Ice-flow models</h3>
+<p>
+Represent glacier motion using ice rheology,
+mass conservation, driving stress and basal
+boundary conditions.
+</p>
+<p><strong>Typical applications:</strong> Velocity,
+thickness evolution, terminus retreat and
+future glacier geometry.</p>
+</div>
+
+<div class="card">
+<h3>3.4 Debris-covered glacier models</h3>
+<p>
+Represent the thermal properties and evolution
+of supraglacial debris and its interaction
+with ice flow and surface mass balance.
+</p>
+<p><strong>Typical applications:</strong> Debris
+insulation, ice cliffs, differential melt and
+tongue detachment.</p>
+</div>
+
+<div class="card">
+<h3>3.5 Glacio-hydrological models</h3>
+<p>
+Couple glacier melt and snow processes with
+rainfall, evapotranspiration, groundwater,
+runoff and river discharge.
+</p>
+<p><strong>Typical applications:</strong> Basin
+water resources and peak-water projections.</p>
+</div>
+
+<div class="card">
+<h3>3.6 Regional glacier models</h3>
+<p>
+Apply simplified or distributed glacier models
+across large glacier inventories and climatic regions.
+</p>
+<p><strong>Typical applications:</strong> Regional
+mass change, glacier projections and uncertainty
+assessment.</p>
+</div>
+
+</div>
+</section>
+
+<section>
+<h2>4. Mathematical Foundations</h2>
+
+<h3>4.1 Glacier mass conservation</h3>
+<p>
+A fundamental equation governing glacier evolution
+is the conservation of ice mass. In a simplified
+depth-averaged form:
+</p>
+
+<div class="lead">
+∂H/∂t = B − ∇ · (H u)
+</div>
+
+<p>
+Here, H is ice thickness, B is the local mass-balance
+rate expressed as ice-equivalent thickness per unit
+time, and u is depth-averaged horizontal ice velocity.
+</p>
+
+<h3>4.2 Ice rheology</h3>
+<p>
+The deformation of glacier ice is commonly represented
+using Glen's flow law:
+</p>
+
+<div class="lead">
+ε̇ = A τⁿ
+</div>
+
+<p>
+Here, ε̇ is effective strain rate, τ is effective
+deviatoric stress, A is a temperature-dependent
+rate factor and n is commonly taken to be close to 3.
+</p>
+
+<h3>4.3 Surface energy balance</h3>
+<p>
+A simplified glacier surface energy balance can
+be written as:
+</p>
+
+<div class="lead">
+Q<sub>M</sub> =
+SW<sub>net</sub> + LW<sub>net</sub> +
+Q<sub>H</sub> + Q<sub>E</sub> + Q<sub>G</sub>
+</div>
+
+<p>
+The terms represent net shortwave radiation,
+net longwave radiation, sensible heat flux,
+latent heat flux and subsurface heat exchange.
+The precise sign convention depends on the model.
+</p>
+
+<h3>4.4 Distributed melt modelling</h3>
+<p>
+In distributed models, mass balance is represented
+as a spatially varying field:
+</p>
+
+<div class="lead">
+B = B(x, y, z, t)
+</div>
+
+<p>
+This allows temperature, precipitation, radiation,
+surface type and other properties to vary across
+the glacier and through time.
+</p>
+
+<h3>4.5 Glacier hydrology</h3>
+<p>
+A simplified catchment water balance is:
+</p>
+
+<div class="lead">
+dS/dt = P + M − ET − Q
+</div>
+
+<p>
+Here, S is water storage, P is precipitation,
+M is meltwater input, ET is evapotranspiration
+and Q is outflow. Actual glacio-hydrological
+models resolve additional storage and flow processes.
+</p>
+</section>
+
+<section>
+<h2>5. Important Modelling Tools and Frameworks</h2>
+
+<div class="card-grid">
+<div class="card">
+<h3>OGGM</h3>
+<p>
+Open Global Glacier Model. A modular framework
+for glacier evolution, ice thickness, mass balance
+and regional projections.
+</p>
+<a href="https://oggm.org/" target="_blank">Official website →</a>
+</div>
+
+<div class="card">
+<h3>PyGEM</h3>
+<p>
+Python Glacier Evolution Model. Designed for
+large-scale glacier mass-change and future
+projection studies.
+</p>
+<a href="https://github.com/PyGEM-Community/PyGEM" target="_blank">
+Project repository →
+</a>
+</div>
+
+<div class="card">
+<h3>Elmer/Ice</h3>
+<p>
+A finite-element framework for modelling ice
+dynamics and thermomechanical processes.
+</p>
+<a href="https://elmerice.elmerfem.org/" target="_blank">
+Official website →
+</a>
+</div>
+
+<div class="card">
+<h3>ISSM</h3>
+<p>
+Ice-sheet and glacier modelling framework
+for large-scale ice dynamics and inverse problems.
+</p>
+<a href="https://issm.jpl.nasa.gov/" target="_blank">
+Official website →
+</a>
+</div>
+
+<div class="card">
+<h3>WRF-Hydro</h3>
+<p>
+A modelling framework for hydrological processes
+and their coupling with atmospheric forcing.
+</p>
+<a href="https://ral.ucar.edu/projects/wrf_hydro" target="_blank">
+Official website →
+</a>
+</div>
+
+<div class="card">
+<h3>QGIS and Google Earth Engine</h3>
+<p>
+Useful for preparing glacier boundaries, DEMs,
+land-cover information, climate inputs and
+remote-sensing observations.
+</p>
+<a href="https://qgis.org/" target="_blank">QGIS →</a>
+</div>
+</div>
+</section>
+
+<section>
+<h2>6. Major Challenges in Himalayan Glacier Modelling</h2>
+
+<ul>
+<li>
+<strong>Meteorological forcing:</strong>
+Sparse high-altitude observations make it difficult
+to accurately distribute temperature, precipitation,
+radiation and wind across glacier surfaces.
+</li>
+<li>
+<strong>Precipitation uncertainty:</strong>
+The complex interaction of monsoon circulation,
+western disturbances and topography creates
+substantial uncertainty in precipitation estimates.
+</li>
+<li>
+<strong>Debris cover:</strong>
+Spatial variations in debris thickness, ice cliffs
+and supraglacial ponds complicate surface melt
+parameterisation.
+</li>
+<li>
+<strong>Ice thickness and bed geometry:</strong>
+Incomplete knowledge of glacier thickness and
+subglacial topography affects ice-flow simulations
+and future geometry.
+</li>
+<li>
+<strong>Glacier dynamics:</strong>
+Simplified models may not fully represent
+basal sliding, ice deformation, tributary
+interactions and terminus processes.
+</li>
+<li>
+<strong>Model calibration:</strong>
+Different combinations of parameters and forcing
+data can produce similar outputs, making
+independent validation essential.
+</li>
+<li>
+<strong>Coupling:</strong>
+Surface mass balance, ice flow, hydrology,
+debris transport and lake interactions are
+often modelled separately.
+</li>
+</ul>
+</section>
+
+<section>
+<h2>7. Open Research Questions</h2>
+
+<div class="card-grid">
+<div class="card">
+<h3>Glacier response time</h3>
+<p>
+How do glacier geometry, slope, bed topography
+and mass-balance gradients control response time
+across Himalayan glaciers?
+</p>
+</div>
+
+<div class="card">
+<h3>Debris and ice dynamics</h3>
+<p>
+How can debris transport, heterogeneous ablation
+and ice flow be represented within a unified
+numerical model?
+</p>
+</div>
+
+<div class="card">
+<h3>Proglacial lake interactions</h3>
+<p>
+How does lake thermal storage and glacier–lake
+interface ablation influence the evolution
+of lake-terminating glaciers?
+</p>
+</div>
+
+<div class="card">
+<h3>Firn processes</h3>
+<p>
+How can firn compaction, meltwater percolation,
+retention and refreezing be incorporated into
+Himalayan glacier models?
+</p>
+</div>
+
+<div class="card">
+<h3>Spatially distributed forcing</h3>
+<p>
+How can high-resolution climate data improve
+the representation of precipitation and energy
+balance across complex terrain?
+</p>
+</div>
+
+<div class="card">
+<h3>Coupled modelling</h3>
+<p>
+Can glacier dynamics, surface energy balance,
+hydrology and evolving surface features be
+modelled within one consistent framework?
+</p>
+</div>
+</div>
+</section>
+
+<section>
+<h2>8. A Quantitative Modelling Direction</h2>
+
+<p>
+An important future direction is the development
+of coupled models that represent the evolution
+of multiple glacier properties rather than
+treating them independently.
+</p>
+
+<div class="flow">Climatic forcing: temperature and precipitation</div>
+<div class="arrow">↓</div>
+<div class="flow">Surface energy balance and mass balance</div>
+<div class="arrow">↓</div>
+<div class="flow">Ice thickness, geometry and ice velocity</div>
+<div class="arrow">↓</div>
+<div class="flow">Surface features, debris and hydrological changes</div>
+<div class="arrow">↓</div>
+<div class="flow">Glacier evolution and future projections</div>
+
+<p>
+Such modelling approaches could help investigate
+the nonlinear response of Himalayan glaciers
+to climate forcing, including the role of
+spatial heterogeneity, delayed response and
+feedback between surface and dynamic processes.
+</p>
+</section>
+
+<section>
+<h2>9. About This Collection</h2>
+<div class="note">
+<p>
+This page is a developing research resource maintained
+by the Centre for Quantitative Glaciology. It focuses
+on mathematical and numerical modelling studies
+of Himalayan glaciers.
+</p>
+<p>
+The literature table includes selected primary
+research papers and reviews. The collection is
+not exhaustive. Model descriptions and results
+are concise summaries; consult the original papers
+for equations, parameterisations, calibration
+details and uncertainty estimates.
+</p>
+</div>
+</section>
+
+</main>
+
+<footer>
+Centre for Quantitative Glaciology · CQG
+</footer>
+
+</body>
+</html>
