@@ -1,0 +1,926 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Remote Sensing of Himalayan Glaciers | CQG</title>
+
+<style>
+:root {
+  --bg: #f5f8fa;
+  --card: #ffffff;
+  --text: #20313d;
+  --muted: #647784;
+  --accent: #247b91;
+  --line: #dce6eb;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Arial, sans-serif;
+  line-height: 1.7;
+}
+header {
+  background: #173b50;
+  color: white;
+  padding: 55px 8%;
+}
+header small {
+  color: #a9dce7;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+header h1 {
+  max-width: 950px;
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  line-height: 1.15;
+  margin: 18px 0;
+}
+header p {
+  max-width: 780px;
+  color: #d4e4eb;
+  font-size: 1.05rem;
+}
+nav {
+  padding: 15px 8%;
+  background: white;
+  border-bottom: 1px solid var(--line);
+}
+nav a {
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: bold;
+}
+main {
+  max-width: 1150px;
+  margin: 35px auto;
+  padding: 0 22px 60px;
+}
+section { margin: 35px 0; }
+h2 {
+  color: #173b50;
+  border-bottom: 2px solid var(--line);
+  padding-bottom: 10px;
+}
+h3 { color: #245d72; }
+p { color: #405461; }
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 18px;
+}
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 20px;
+}
+.card h3 { margin-top: 0; }
+.table-wrap {
+  overflow-x: auto;
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+}
+table {
+  border-collapse: collapse;
+  width: 100%;
+  min-width: 950px;
+  font-size: 0.91rem;
+}
+th, td {
+  padding: 14px;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  vertical-align: top;
+}
+th {
+  background: #eaf2f5;
+  color: #173b50;
+}
+tr:last-child td { border-bottom: none; }
+.equation {
+  background: #eaf2f5;
+  border-left: 4px solid var(--accent);
+  padding: 16px 20px;
+  margin: 15px 0;
+  overflow-x: auto;
+  font-family: Georgia, serif;
+  font-size: 1.05rem;
+}
+.note {
+  background: white;
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--accent);
+  border-radius: 8px;
+  padding: 18px;
+}
+.workflow {
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  padding: 20px;
+  margin: 12px 0;
+}
+.workflow strong { color: #245d72; }
+footer {
+  background: #173b50;
+  color: #d4e4eb;
+  text-align: center;
+  padding: 25px;
+  font-size: 0.9rem;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <small>Centre for Quantitative Glaciology · Glacier Studies</small>
+  <h1>Remote Sensing of Himalayan Glaciers</h1>
+  <p>
+    Investigating Himalayan glacier change through satellite
+    observations, optical and radar imagery, digital elevation
+    models, image processing and geospatial analysis.
+  </p>
+</header>
+
+<nav>
+  <a href="index.html">Home</a> &nbsp; / &nbsp;
+  <a href="glacier-studies.html">Glacier Studies</a> &nbsp; / &nbsp;
+  Remote Sensing of Himalayan Glaciers
+</nav>
+
+<main>
+
+<section>
+<h2>1. Overview</h2>
+<p>
+Remote sensing has transformed the study of Himalayan glaciers
+by enabling observations across extensive and often inaccessible
+mountain regions. Satellite imagery provides information about
+glacier extent, surface elevation, velocity, snow cover,
+debris distribution, supraglacial lakes and changes in
+glacier geometry.
+</p>
+<p>
+Repeated satellite observations allow researchers to investigate
+glacier evolution over timescales ranging from seasonal changes
+to several decades. These observations are particularly
+important in the Himalaya, where complex topography, elevation
+gradients and regional climatic differences influence glacier
+behaviour.
+</p>
+<p>
+Remote sensing does not directly measure every physical
+process occurring within a glacier. Instead, it provides
+observable quantities that can be combined with field
+measurements, geophysical observations and numerical models
+to investigate glacier dynamics and mass change.
+</p>
+</section>
+
+<section>
+<h2>2. Major Research Themes</h2>
+
+<div class="card-grid">
+
+<div class="card">
+<h3>Glacier mapping</h3>
+<p>
+Delineating glacier boundaries, measuring glacier area
+and monitoring changes in glacier extent over time.
+</p>
+</div>
+
+<div class="card">
+<h3>Glacier surface velocity</h3>
+<p>
+Estimating ice movement using optical feature tracking,
+SAR offset tracking and interferometric methods.
+</p>
+</div>
+
+<div class="card">
+<h3>Elevation and mass change</h3>
+<p>
+Using DEM differencing and satellite altimetry to
+estimate glacier surface elevation and geodetic
+mass-balance changes.
+</p>
+</div>
+
+<div class="card">
+<h3>Debris-covered glaciers</h3>
+<p>
+Mapping debris extent, thickness proxies, ice cliffs
+and supraglacial ponds.
+</p>
+</div>
+
+<div class="card">
+<h3>Supraglacial and proglacial lakes</h3>
+<p>
+Monitoring lake area, seasonal variability, expansion
+and glacier–lake interactions.
+</p>
+</div>
+
+<div class="card">
+<h3>Snow and accumulation</h3>
+<p>
+Investigating seasonal snow cover, snowline elevation
+and accumulation-related spatial patterns.
+</p>
+</div>
+
+<div class="card">
+<h3>Glacier hydrology</h3>
+<p>
+Mapping drainage features, meltwater channels, lakes
+and changing glacier surface hydrological networks.
+</p>
+</div>
+
+<div class="card">
+<h3>Glacier hazards</h3>
+<p>
+Monitoring unstable lakes, ice-dammed lakes, potential
+outburst events and changing glacier geometry.
+</p>
+</div>
+
+</div>
+</section>
+
+<section>
+<h2>3. Satellite Missions and Data Sources</h2>
+
+<div class="table-wrap">
+<table>
+<thead>
+<tr>
+<th>Mission / Dataset</th>
+<th>Sensor or data type</th>
+<th>Applications in glaciology</th>
+<th>Important considerations</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Landsat 5, 7, 8 and 9</td>
+<td>Multispectral optical imagery</td>
+<td>Glacier mapping, debris cover, snowlines and lake changes.</td>
+<td>Clouds, shadows, sensor differences and spatial resolution.</td>
+</tr>
+<tr>
+<td>Sentinel-2</td>
+<td>Multispectral optical imagery</td>
+<td>Glacier boundaries, snow cover, ponds and surface features.</td>
+<td>Cloud contamination and seasonal illumination.</td>
+</tr>
+<tr>
+<td>Sentinel-1</td>
+<td>C-band Synthetic Aperture Radar</td>
+<td>Surface displacement, glacier monitoring and all-weather imaging.</td>
+<td>Layover, shadow, decorrelation and radar geometry.</td>
+</tr>
+<tr>
+<td>ASTER</td>
+<td>Optical and stereo imagery</td>
+<td>DEM generation and glacier elevation change.</td>
+<td>Clouds, stereo matching and DEM uncertainty.</td>
+</tr>
+<tr>
+<td>ICESat-2</td>
+<td>Laser altimetry</td>
+<td>Surface elevation and elevation-change observations.</td>
+<td>Track spacing, surface slope and spatial sampling.</td>
+</tr>
+<tr>
+<td>CryoSat-2</td>
+<td>Radar altimetry</td>
+<td>Surface elevation and glacier elevation change.</td>
+<td>Complex terrain and radar penetration effects.</td>
+</tr>
+<tr>
+<td>ALOS / PALSAR</td>
+<td>L-band SAR</td>
+<td>Radar-based glacier observations and displacement analysis.</td>
+<td>Acquisition geometry and temporal decorrelation.</td>
+</tr>
+<tr>
+<td>SRTM</td>
+<td>Radar-derived elevation data</td>
+<td>Glacier topography and historical elevation reference.</td>
+<td>Acquisition date, radar penetration and terrain effects.</td>
+</tr>
+<tr>
+<td>ERA5 / ERA5-Land</td>
+<td>Atmospheric reanalysis</td>
+<td>Temperature, precipitation and climate forcing for glacier studies.</td>
+<td>Grid resolution and uncertainty at high elevations.</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<section>
+<h2>4. Glacier Boundary Delineation</h2>
+<p>
+Glacier mapping involves identifying glacier boundaries
+from satellite imagery. Optical imagery is commonly used
+because snow and ice have distinctive spectral properties.
+</p>
+
+<h3>4.1 Normalised Difference Snow Index</h3>
+<p>
+The Normalised Difference Snow Index (NDSI) uses the
+difference between visible green reflectance and
+shortwave infrared reflectance.
+</p>
+<div class="equation">
+NDSI = (Green − SWIR) / (Green + SWIR)
+</div>
+<p>
+NDSI can help distinguish snow and ice from many other
+surface types. A threshold is often applied to produce
+a preliminary snow or ice classification.
+</p>
+
+<h3>4.2 Manual and semi-automatic mapping</h3>
+<ul>
+<li>Spectral thresholding and band ratios.</li>
+<li>Supervised and unsupervised classification.</li>
+<li>Object-based image analysis.</li>
+<li>Manual digitisation and visual interpretation.</li>
+<li>Machine-learning and deep-learning segmentation.</li>
+</ul>
+
+<h3>4.3 Challenges in the Himalaya</h3>
+<ul>
+<li>Cloud and terrain shadows.</li>
+<li>Seasonal snow beyond glacier boundaries.</li>
+<li>Supraglacial debris that resembles surrounding terrain.</li>
+<li>Complex ice divides and steep mountain slopes.</li>
+<li>Small glaciers close to the spatial resolution of imagery.</li>
+</ul>
+</section>
+
+<section>
+<h2>5. Glacier Velocity Mapping</h2>
+<p>
+Glacier surface velocity is an important indicator of ice
+dynamics. Satellite image pairs can be compared to track
+surface features and estimate displacement.
+</p>
+
+<h3>Optical feature tracking</h3>
+<p>
+Distinctive surface features are matched between two
+images acquired at different times. Their displacement,
+combined with the time interval, provides an estimate
+of surface velocity.
+</p>
+
+<div class="equation">
+V = √(Δx² + Δy²) / Δt
+</div>
+
+<p>
+Here, Δx and Δy are horizontal displacement components,
+and Δt is the time between acquisitions.
+</p>
+
+<h3>SAR offset tracking</h3>
+<p>
+Radar image pairs can be used to estimate displacement
+by correlating image intensity or speckle patterns.
+This is useful in areas where optical imagery is
+frequently affected by clouds.
+</p>
+
+<h3>Interferometric SAR (InSAR)</h3>
+<p>
+Interferometric methods use the phase difference between
+radar acquisitions to estimate displacement along the
+satellite's line of sight. Their usefulness depends on
+coherence, acquisition geometry and the nature of glacier
+surface movement.
+</p>
+
+<div class="note">
+<strong>Important:</strong> Satellite-derived velocity is
+generally a surface displacement estimate. It is not
+automatically equal to depth-averaged ice velocity or
+basal sliding velocity.
+</div>
+</section>
+
+<section>
+<h2>6. Glacier Elevation and Mass Change</h2>
+
+<h3>6.1 Digital Elevation Models</h3>
+<p>
+A Digital Elevation Model (DEM) represents surface
+elevation over a spatial grid. DEMs derived from stereo
+satellite imagery, radar observations or other elevation
+sources can be compared to quantify surface elevation
+change.
+</p>
+
+<h3>6.2 DEM differencing</h3>
+<div class="equation">
+Δh = DEM₂ − DEM₁
+</div>
+<p>
+The elevation difference between two DEMs provides
+an estimate of surface elevation change over the
+observation period.
+</p>
+
+<h3>6.3 Geodetic mass balance</h3>
+<div class="equation">
+ΔM = ρ × ΔV
+</div>
+<p>
+Here, ΔV is glacier volume change and ρ is an appropriate
+density conversion factor. Estimating geodetic mass balance
+requires careful treatment of density, spatial coverage,
+voids and uncertainty.
+</p>
+
+<h3>6.4 Major sources of uncertainty</h3>
+<ul>
+<li>DEM co-registration errors.</li>
+<li>Radar penetration into snow and firn.</li>
+<li>Data voids and steep terrain.</li>
+<li>Seasonal snow differences between acquisition dates.</li>
+<li>Density assumptions when converting volume to mass.</li>
+<li>Changes in glacier boundaries between observations.</li>
+</ul>
+</section>
+
+<section>
+<h2>7. Remote Sensing of Debris-Covered Glaciers</h2>
+<p>
+Debris-covered glaciers present a major challenge for
+optical glacier mapping because their surface material
+can have spectral properties similar to surrounding
+mountain terrain.
+</p>
+
+<h3>Research applications</h3>
+<ul>
+<li>Mapping debris-covered glacier extent.</li>
+<li>Estimating debris thickness using thermal or spectral approaches.</li>
+<li>Detecting and mapping supraglacial ponds.</li>
+<li>Identifying ice cliffs and monitoring their evolution.</li>
+<li>Measuring surface elevation change.</li>
+<li>Tracking surface velocity and glacier retreat.</li>
+</ul>
+
+<div class="note">
+Debris thickness is not directly measured by ordinary
+multispectral imagery. Remote-sensing estimates generally
+require calibration or validation using field measurements,
+thermal observations or physically based models.
+</div>
+</section>
+
+<section>
+<h2>8. Remote Sensing of Supraglacial and Proglacial Lakes</h2>
+<p>
+Satellite imagery provides an effective way to monitor
+the distribution and evolution of lakes associated with
+Himalayan glaciers.
+</p>
+
+<div class="card-grid">
+<div class="card">
+<h3>Lake area</h3>
+<p>
+Delineating water boundaries and measuring lake expansion
+or contraction through time.
+</p>
+</div>
+<div class="card">
+<h3>Seasonal variation</h3>
+<p>
+Investigating seasonal changes in lake area and
+surface-water distribution.
+</p>
+</div>
+<div class="card">
+<h3>Lake connectivity</h3>
+<p>
+Identifying connections between supraglacial ponds,
+meltwater channels and larger lakes.
+</p>
+</div>
+<div class="card">
+<h3>Lake hazards</h3>
+<p>
+Monitoring changes in lake geometry and surrounding
+terrain relevant to hazard assessment.
+</p>
+</div>
+</div>
+
+<h3>Water classification</h3>
+<p>
+Spectral water indices, such as the Normalised Difference
+Water Index (NDWI), can assist in identifying surface water.
+However, shadows, turbid water and debris-covered terrain
+may complicate classification.
+</p>
+<div class="equation">
+NDWI = (Green − NIR) / (Green + NIR)
+</div>
+</section>
+
+<section>
+<h2>9. Snow Cover and Snowline Monitoring</h2>
+<p>
+Seasonal snow cover influences glacier accumulation and
+surface energy balance. Remote sensing allows researchers
+to monitor snow-covered area and investigate changes
+in snowline elevation.
+</p>
+<p>
+Repeated observations can help distinguish seasonal
+snow fluctuations from longer-term changes in glacier
+accumulation conditions.
+</p>
+<p>
+Important considerations include cloud masking, terrain
+shadows, acquisition timing, mixed pixels and the
+difficulty of distinguishing seasonal snow from glacier ice.
+</p>
+</section>
+
+<section>
+<h2>10. Remote-Sensing Data Processing Workflow</h2>
+
+<div class="workflow">
+<strong>Step 1 — Define the scientific question</strong>
+<p>
+Determine whether the objective is glacier mapping,
+velocity estimation, elevation change, lake monitoring
+or another application.
+</p>
+</div>
+
+<div class="workflow">
+<strong>Step 2 — Select satellite data</strong>
+<p>
+Choose suitable missions, spatial resolution, acquisition
+dates, temporal intervals and image coverage.
+</p>
+</div>
+
+<div class="workflow">
+<strong>Step 3 — Pre-processing</strong>
+<p>
+Apply atmospheric correction where appropriate, cloud
+masking, geometric correction and image co-registration.
+</p>
+</div>
+
+<div class="workflow">
+<strong>Step 4 — Feature extraction</strong>
+<p>
+Perform glacier classification, feature tracking,
+DEM generation or water-body delineation.
+</p>
+</div>
+
+<div class="workflow">
+<strong>Step 5 — Validation</strong>
+<p>
+Compare satellite-derived results with field measurements,
+reference datasets or independent observations.
+</p>
+</div>
+
+<div class="workflow">
+<strong>Step 6 — Uncertainty analysis</strong>
+<p>
+Quantify errors associated with classification, spatial
+resolution, image matching, elevation measurements
+and data processing.
+</p>
+</div>
+
+<div class="workflow">
+<strong>Step 7 — Scientific interpretation</strong>
+<p>
+Relate observed glacier changes to climatic forcing,
+glacier dynamics, topography and hydrological processes.
+</p>
+</div>
+</section>
+
+<section>
+<h2>11. Software and Computational Tools</h2>
+
+<div class="table-wrap">
+<table>
+<thead>
+<tr>
+<th>Tool</th>
+<th>Primary use</th>
+<th>Example application</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Google Earth Engine</td>
+<td>Cloud-based geospatial processing</td>
+<td>Long-term glacier mapping and lake monitoring.</td>
+</tr>
+<tr>
+<td>QGIS</td>
+<td>GIS and spatial analysis</td>
+<td>Glacier inventory mapping and spatial measurements.</td>
+</tr>
+<tr>
+<td>Python</td>
+<td>Scientific computing and image analysis</td>
+<td>Raster processing, classification and statistical analysis.</td>
+</tr>
+<tr>
+<td>GDAL</td>
+<td>Raster and vector processing</td>
+<td>DEM handling, reprojection and raster calculations.</td>
+</tr>
+<tr>
+<td>SNAP</td>
+<td>SAR processing</td>
+<td>Sentinel-1 preprocessing and radar analysis.</td>
+</tr>
+<tr>
+<td>ISCE</td>
+<td>Radar interferometry and geodesy</td>
+<td>Processing SAR data for displacement analysis.</td>
+</tr>
+<tr>
+<td>MicMac</td>
+<td>Photogrammetry</td>
+<td>DEM generation from stereo imagery.</td>
+</tr>
+<tr>
+<td>OGGM</td>
+<td>Glacier modelling</td>
+<td>Using glacier outlines and geospatial data for glacier simulations.</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<section>
+<h2>12. Mathematical and Computational Foundations</h2>
+
+<h3>Image classification</h3>
+<p>
+Classification assigns image pixels or objects to
+categories based on their spectral, spatial or temporal
+characteristics.
+</p>
+
+<h3>Image correlation</h3>
+<p>
+Feature tracking uses similarity measures between image
+patches to identify corresponding surface features.
+The resulting displacement field can be converted into
+a glacier velocity field.
+</p>
+
+<h3>Geostatistics</h3>
+<p>
+Spatial interpolation and statistical methods can be
+used to estimate glacier-wide quantities from incomplete
+observations.
+</p>
+
+<h3>Error propagation</h3>
+<p>
+Uncertainty in image measurements and derived quantities
+must be propagated through the analysis. For independent
+uncertainties in a simple DEM difference:
+</p>
+<div class="equation">
+σ<sub>Δh</sub> = √(σ₁² + σ₂²)
+</div>
+<p>
+In practice, spatial correlation, co-registration errors
+and systematic biases must also be considered.
+</p>
+
+<h3>Machine learning</h3>
+<p>
+Machine-learning approaches can assist with glacier
+classification, debris mapping, lake detection and
+surface-feature identification. Their performance
+depends on representative training data, validation
+and careful assessment of transferability across
+different Himalayan regions.
+</p>
+</section>
+
+<section>
+<h2>13. Selected Scientific Literature</h2>
+<p>
+The following is a selected starting bibliography.
+The table emphasises foundational remote-sensing
+approaches and major Himalayan or High Mountain Asia
+applications. It is not a systematic review.
+</p>
+
+<div class="table-wrap">
+<table>
+<thead>
+<tr>
+<th>What question does the paper address?</th>
+<th>What method is used?</th>
+<th>What result is found?</th>
+<th>Implications or future scope</th>
+<th>Link of paper</th>
+<th>Year</th>
+</tr>
+</thead>
+<tbody>
+
+<tr>
+<td>How can glacier surface velocity be estimated using satellite imagery?</td>
+<td>Optical feature tracking and image correlation.</td>
+<td>Demonstrates the use of satellite image pairs for glacier displacement measurements.</td>
+<td>Provides a foundation for regional glacier velocity mapping.</td>
+<td><a href="https://doi.org/10.1016/S0034-4257(02)00080-8" target="_blank">Berthier et al. (2005)</a></td>
+<td>2005</td>
+</tr>
+
+<tr>
+<td>How can glacier elevation change be measured across mountain regions?</td>
+<td>Satellite altimetry and geodetic observations.</td>
+<td>Demonstrates the use of satellite elevation measurements for glacier change studies.</td>
+<td>Highlights the importance of elevation observations for mass-balance estimates.</td>
+<td><a href="https://doi.org/10.1038/nature06342" target="_blank">Kääb et al. (2008)</a></td>
+<td>2008</td>
+</tr>
+
+<tr>
+<td>How can glacier surface displacement be measured from SAR imagery?</td>
+<td>SAR offset tracking and image correlation.</td>
+<td>Demonstrates radar-based methods for measuring surface displacement.</td>
+<td>Useful for areas with persistent cloud cover.</td>
+<td><a href="https://doi.org/10.1016/j.rse.2011.01.020" target="_blank">Strozzi et al. (2012)</a></td>
+<td>2012</td>
+</tr>
+
+<tr>
+<td>How have glacier mass changes varied across High Mountain Asia?</td>
+<td>Satellite geodetic observations and regional mass-change analysis.</td>
+<td>Identifies substantial spatial differences in glacier mass change.</td>
+<td>Provides a regional framework for examining glacier response.</td>
+<td><a href="https://doi.org/10.1038/s41586-019-1828-7" target="_blank">Shean et al. (2020)</a></td>
+<td>2020</td>
+</tr>
+
+<tr>
+<td>How have High Mountain Asia glaciers changed in area and mass?</td>
+<td>Satellite observations and geodetic analysis.</td>
+<td>Provides estimates of regional glacier change and spatial variability.</td>
+<td>Supports improved understanding of regional glacier evolution.</td>
+<td><a href="https://doi.org/10.1038/s41586-019-1555-4" target="_blank">Brun et al. (2019)</a></td>
+<td>2019</td>
+</tr>
+
+<tr>
+<td>How can glacier velocity be monitored across large regions?</td>
+<td>Satellite-based velocity products and feature tracking.</td>
+<td>Provides methods and observations for regional glacier dynamics.</td>
+<td>Longer time series can help identify changing glacier dynamics.</td>
+<td><a href="https://nsidc.org/data/measures" target="_blank">MEaSUREs glacier velocity products</a></td>
+<td>Dataset</td>
+</tr>
+
+</tbody>
+</table>
+</div>
+</section>
+
+<section>
+<h2>14. Limitations and Uncertainties</h2>
+<ul>
+<li>Cloud cover and seasonal snow can limit optical observations.</li>
+<li>Terrain shadows complicate glacier boundary delineation.</li>
+<li>Debris-covered ice is difficult to distinguish from surrounding terrain.</li>
+<li>Radar penetration can affect elevation-change estimates.</li>
+<li>Spatial and temporal resolution constrain the detection of small features.</li>
+<li>Image co-registration errors influence displacement and elevation estimates.</li>
+<li>Satellite observations require validation and careful interpretation.</li>
+</ul>
+</section>
+
+<section>
+<h2>15. Open Research Questions</h2>
+
+<div class="card-grid">
+<div class="card">
+<h3>Debris thickness</h3>
+<p>
+Can thermal and multispectral observations be combined
+to improve estimates of debris thickness across
+Himalayan glaciers?
+</p>
+</div>
+
+<div class="card">
+<h3>Velocity and retreat</h3>
+<p>
+How does glacier surface velocity relate to terminus
+retreat and changing glacier geometry?
+</p>
+</div>
+
+<div class="card">
+<h3>Lake evolution</h3>
+<p>
+Can long-term satellite observations identify the
+relationship between proglacial lake expansion
+and glacier retreat?
+</p>
+</div>
+
+<div class="card">
+<h3>Mass-balance uncertainty</h3>
+<p>
+How do DEM errors, density assumptions and data gaps
+affect regional glacier mass-change estimates?
+</p>
+</div>
+
+<div class="card">
+<h3>Machine learning</h3>
+<p>
+Can physically informed machine-learning models
+improve glacier mapping and feature detection?
+</p>
+</div>
+
+<div class="card">
+<h3>Field–satellite integration</h3>
+<p>
+How can sparse field observations improve the
+validation of satellite-derived glacier products?
+</p>
+</div>
+</div>
+</section>
+
+<section>
+<h2>16. Data Portals and Research Resources</h2>
+<ul>
+<li><a href="https://earthengine.google.com/" target="_blank">Google Earth Engine</a> — cloud-based satellite data analysis.</li>
+<li><a href="https://earthexplorer.usgs.gov/" target="_blank">USGS EarthExplorer</a> — Landsat, ASTER and other Earth observation datasets.</li>
+<li><a href="https://dataspace.copernicus.eu/" target="_blank">Copernicus Data Space Ecosystem</a> — Sentinel satellite imagery.</li>
+<li><a href="https://nsidc.org/" target="_blank">National Snow and Ice Data Center</a> — cryosphere datasets and research products.</li>
+<li><a href="https://www.glims.org/" target="_blank">Global Land Ice Measurements from Space (GLIMS)</a> — global glacier inventory and observations.</li>
+<li><a href="https://www.glims.org/RGI/" target="_blank">Randolph Glacier Inventory</a> — glacier outlines and inventory resources.</li>
+<li><a href="https://wgms.ch/" target="_blank">World Glacier Monitoring Service</a> — glacier monitoring and mass-balance observations.</li>
+</ul>
+</section>
+
+<section>
+<h2>17. About This Collection</h2>
+<div class="note">
+<p>
+This page is a developing research resource maintained
+by the Centre for Quantitative Glaciology. It introduces
+remote-sensing techniques used to investigate Himalayan
+glaciers and connects satellite observations with field
+measurements, physical processes and mathematical modelling.
+</p>
+<p>
+The literature collection is selective, not exhaustive.
+Dataset availability, processing requirements and
+measurement uncertainty should be evaluated for each
+scientific application.
+</p>
+</div>
+</section>
+
+</main>
+
+<footer>
+Centre for Quantitative Glaciology · CQG
+</footer>
+
+</body>
+</html>
