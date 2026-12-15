@@ -1,0 +1,807 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Computational Glaciology | CQG</title>
+
+<meta name="description" content="Computational methods, scientific Python, remote sensing, numerical modelling and machine learning in glaciology. A research initiative of the Centre for Quantitative Glaciology.">
+
+<style>
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --navy: #102a43;
+    --blue: #247ba0;
+    --ice: #e8f4f8;
+    --light: #f4f8fb;
+    --text: #263746;
+    --muted: #63788a;
+    --border: #dce7ed;
+    --white: #ffffff;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--light);
+    color: var(--text);
+    line-height: 1.7;
+}
+
+/* HEADER */
+
+header {
+    background: var(--navy);
+    color: white;
+    padding: 35px 20px;
+}
+
+.header-container {
+    max-width: 1100px;
+    margin: auto;
+}
+
+.logo {
+    font-size: 14px;
+    letter-spacing: 2px;
+    color: #a9d7e8;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+header h1 {
+    font-size: clamp(30px, 5vw, 46px);
+    margin-bottom: 12px;
+}
+
+header p {
+    max-width: 750px;
+    color: #d5e7ef;
+    font-size: 16px;
+}
+
+nav {
+    margin-top: 25px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+nav a {
+    color: #d5e7ef;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+/* HERO */
+
+.hero {
+    background: linear-gradient(120deg, #dceff6, #f3f8fa);
+    padding: 55px 20px;
+}
+
+.container {
+    max-width: 1050px;
+    margin: auto;
+}
+
+.eyebrow {
+    color: var(--blue);
+    font-size: 12px;
+    letter-spacing: 2px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.hero h2 {
+    font-size: clamp(25px, 4vw, 36px);
+    color: var(--navy);
+    max-width: 750px;
+    line-height: 1.3;
+    margin-bottom: 18px;
+}
+
+.hero p {
+    max-width: 800px;
+    color: #40596b;
+}
+
+/* GENERAL SECTIONS */
+
+section.content-section {
+    padding: 45px 20px;
+}
+
+.section-heading {
+    color: var(--navy);
+    font-size: 27px;
+    margin-bottom: 12px;
+}
+
+.section-intro {
+    color: var(--muted);
+    max-width: 850px;
+    margin-bottom: 28px;
+}
+
+/* SCIENTIFIC APPROACH */
+
+.approach {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+}
+
+.approach-card {
+    background: white;
+    padding: 22px;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+}
+
+.approach-card h3 {
+    color: var(--blue);
+    font-size: 17px;
+    margin-bottom: 9px;
+}
+
+.approach-card p {
+    font-size: 14px;
+    color: var(--muted);
+}
+
+/* PROJECT CARDS */
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+    gap: 20px;
+}
+
+.project {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.project:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 7px 20px rgba(16, 42, 67, 0.08);
+}
+
+.project-number {
+    color: var(--blue);
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+    margin-bottom: 10px;
+}
+
+.project h3 {
+    color: var(--navy);
+    font-size: 19px;
+    line-height: 1.4;
+    margin-bottom: 12px;
+}
+
+.project p {
+    color: var(--muted);
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.project ul {
+    padding-left: 20px;
+    color: #40596b;
+    font-size: 13px;
+    margin-bottom: 18px;
+}
+
+.project li {
+    margin-bottom: 5px;
+}
+
+.tag {
+    display: inline-block;
+    background: var(--ice);
+    color: #17617f;
+    font-size: 11px;
+    font-weight: bold;
+    border-radius: 4px;
+    padding: 5px 9px;
+    margin-bottom: 14px;
+    align-self: flex-start;
+}
+
+.project-status {
+    font-size: 12px;
+    font-weight: bold;
+    color: #718394;
+    margin-top: auto;
+    padding-top: 12px;
+    border-top: 1px solid var(--border);
+}
+
+/* WORKFLOW */
+
+.workflow {
+    background: #eaf3f7;
+}
+
+.workflow-steps {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    gap: 15px;
+}
+
+.step {
+    background: white;
+    border-radius: 8px;
+    padding: 20px;
+    border-top: 3px solid var(--blue);
+}
+
+.step h3 {
+    color: var(--navy);
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.step p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+/* FUTURE DIRECTIONS */
+
+.future-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 12px;
+}
+
+.future-item {
+    padding: 15px 18px;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    font-size: 14px;
+    color: #40596b;
+}
+
+/* CONTRIBUTION */
+
+.contribute {
+    background: var(--navy);
+    color: white;
+    padding: 42px 20px;
+}
+
+.contribute h2 {
+    font-size: 26px;
+    margin-bottom: 12px;
+}
+
+.contribute p {
+    max-width: 800px;
+    color: #d5e7ef;
+}
+
+/* FOOTER */
+
+footer {
+    background: #091e30;
+    color: #a9c1d0;
+    text-align: center;
+    padding: 25px 15px;
+    font-size: 12px;
+}
+
+footer a {
+    color: #b8ddeb;
+    text-decoration: none;
+}
+
+@media(max-width: 600px) {
+    header {
+        padding: 27px 18px;
+    }
+
+    nav {
+        gap: 13px;
+    }
+
+    section.content-section {
+        padding: 35px 17px;
+    }
+
+    .hero {
+        padding: 40px 18px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="header-container">
+
+        <div class="logo">
+            CENTRE FOR QUANTITATIVE GLACIOLOGY
+        </div>
+
+        <h1>Computational Glaciology</h1>
+
+        <p>
+            Exploring glacier systems through scientific computing,
+            mathematical modelling, geospatial analysis and
+            data-driven approaches.
+        </p>
+
+        <nav>
+            <a href="index.html">CQG Home</a>
+            <a href="#approach">Approach</a>
+            <a href="#projects">Projects</a>
+            <a href="#workflow">Workflows</a>
+            <a href="#future">Future Directions</a>
+        </nav>
+
+    </div>
+</header>
+
+
+<div class="hero">
+    <div class="container">
+
+        <div class="eyebrow">RESEARCH AND COMPUTATIONAL EXPLORATION</div>
+
+        <h2>
+            Understanding glacier dynamics through
+            mathematics, computation and observations.
+        </h2>
+
+        <p>
+            Glaciers are complex dynamic systems influenced by
+            climate, topography, ice mechanics, hydrology and
+            surface processes. Computational methods provide
+            opportunities to investigate these interactions,
+            quantify their variability and explore the mechanisms
+            governing glacier evolution.
+        </p>
+
+        <p style="margin-top:15px;">
+            This section brings together computational experiments,
+            scientific Python applications, remote sensing workflows,
+            numerical models and machine learning approaches relevant
+            to glacier research.
+        </p>
+
+    </div>
+</div>
+
+
+<!-- APPROACH -->
+
+<section class="content-section" id="approach">
+<div class="container">
+
+    <h2 class="section-heading">Research Approach</h2>
+
+    <p class="section-intro">
+        Computational glaciology involves the integration of
+        physical understanding, mathematical formulations,
+        observational datasets and numerical techniques.
+        The following approaches form the foundation of this section.
+    </p>
+
+    <div class="approach">
+
+        <div class="approach-card">
+            <h3>Scientific Computing</h3>
+            <p>
+                Numerical calculations, data manipulation,
+                statistical analysis and scientific visualisation
+                using Python and related computational tools.
+            </p>
+        </div>
+
+        <div class="approach-card">
+            <h3>Remote Sensing and GIS</h3>
+            <p>
+                Extraction and analysis of glacier properties
+                from satellite imagery, digital elevation models
+                and geospatial datasets.
+            </p>
+        </div>
+
+        <div class="approach-card">
+            <h3>Numerical Modelling</h3>
+            <p>
+                Mathematical representations of glacier flow,
+                mass balance, hydrology and glacier–climate
+                interactions.
+            </p>
+        </div>
+
+        <div class="approach-card">
+            <h3>Machine Learning</h3>
+            <p>
+                Statistical learning, pattern recognition,
+                prediction and data-driven investigation of
+                glacier characteristics and processes.
+            </p>
+        </div>
+
+    </div>
+</div>
+</section>
+
+
+<!-- PROJECTS -->
+
+<section class="content-section" id="projects">
+<div class="container">
+
+    <h2 class="section-heading">Computational Projects</h2>
+
+    <p class="section-intro">
+        A growing collection of computational investigations
+        connecting scientific methods with questions in
+        glaciology. Projects will be developed progressively
+        as new datasets, methods and research questions are explored.
+    </p>
+
+    <div class="project-grid">
+
+        <div class="project">
+            <div class="project-number">PROJECT 01</div>
+            <span class="tag">Scientific Python</span>
+            <h3>Himalayan Glacier Change Explorer</h3>
+            <p>
+                Investigating changes in glacier extent and
+                area across different periods using glacier
+                outline datasets.
+            </p>
+            <ul>
+                <li>Glacier area calculations</li>
+                <li>Temporal change analysis</li>
+                <li>Regional comparisons</li>
+                <li>Statistical visualisation</li>
+            </ul>
+            <div class="project-status">Planned</div>
+        </div>
+
+
+        <div class="project">
+            <div class="project-number">PROJECT 02</div>
+            <span class="tag">Geospatial Analysis</span>
+            <h3>Glacier Elevation and Hypsometry</h3>
+            <p>
+                Examining the distribution of glacier area
+                across different elevation bands and
+                investigating glacier topographic characteristics.
+            </p>
+            <ul>
+                <li>DEM processing</li>
+                <li>Elevation-band analysis</li>
+                <li>Hypsometric curves</li>
+                <li>Inter-glacier comparisons</li>
+            </ul>
+            <div class="project-status">Planned</div>
+        </div>
+
+
+        <div class="project">
+            <div class="project-number">PROJECT 03</div>
+            <span class="tag">Glacier Dynamics</span>
+            <h3>Glacier Velocity and Retreat</h3>
+            <p>
+                Investigating the relationship between glacier
+                surface velocity and terminus retreat,
+                including spatial and temporal variability.
+            </p>
+            <ul>
+                <li>Velocity distribution</li>
+                <li>Retreat-rate calculations</li>
+                <li>Regression analysis</li>
+                <li>Spatial variability</li>
+            </ul>
+            <div class="project-status">Planned</div>
+        </div>
+
+
+        <div class="project">
+            <div class="project-number">PROJECT 04</div>
+            <span class="tag">Surface Processes</span>
+            <h3>Supraglacial Ponds and Ice Cliffs</h3>
+            <p>
+                Exploring the spatial distribution,
+                evolution and topographic controls of
+                supraglacial features on debris-covered glaciers.
+            </p>
+            <ul>
+                <li>Pond area statistics</li>
+                <li>Ice-cliff distribution</li>
+                <li>Aspect and elevation dependence</li>
+                <li>Spatial clustering</li>
+            </ul>
+            <div class="project-status">Planned</div>
+        </div>
+
+
+        <div class="project">
+            <div class="project-number">PROJECT 05</div>
+            <span class="tag">Glacier–Lake Interactions</span>
+            <h3>Proglacial Lake Evolution Explorer</h3>
+            <p>
+                Analysing proglacial lake evolution and
+                investigating the relationship between
+                lake expansion and glacier terminus dynamics.
+            </p>
+            <ul>
+                <li>Lake area evolution</li>
+                <li>Expansion rates</li>
+                <li>Glacier–lake interface</li>
+                <li>Temporal comparisons</li>
+            </ul>
+            <div class="project-status">Planned</div>
+        </div>
+
+
+        <div class="project">
+            <div class="project-number">PROJECT 06</div>
+            <span class="tag">Mathematical Modelling</span>
+            <h3>Glacier Mass Balance Simulator</h3>
+            <p>
+                Developing a simplified mathematical
+                framework to investigate accumulation,
+                ablation and glacier sensitivity to climate.
+            </p>
+            <ul>
+                <li>Temperature-index melt model</li>
+                <li>Accumulation and ablation</li>
+                <li>Equilibrium line altitude</li>
+                <li>Climate sensitivity experiments</li>
+            </ul>
+            <div class="project-status">Planned</div>
+        </div>
+
+
+        <div class="project">
+            <div class="project-number">PROJECT 07</div>
+            <span class="tag">Numerical Modelling</span>
+            <h3>One-Dimensional Glacier Flowline Model</h3>
+            <p>
+                Exploring the mathematical and numerical
+                representation of glacier flow and
+                ice-thickness evolution.
+            </p>
+            <ul>
+                <li>Glen's flow law</li>
+                <li>Ice-thickness evolution</li>
+                <li>Surface velocity</li>
+                <li>Climate perturbation experiments</li>
+            </ul>
+            <div class="project-status">Planned</div>
+        </div>
+
+
+        <div class="project">
+            <div class="project-number">PROJECT 08</div>
+            <span class="tag">Climate Dynamics</span>
+            <h3>Glacier Response Time and Climate Memory</h3>
+            <p>
+                Investigating the delayed response of glacier
+                systems to climate perturbations and the
+                influence of glacier geometry.
+            </p>
+            <ul>
+                <li>Response-time estimation</li>
+                <li>Climate perturbation experiments</li>
+                <li>Geometry dependence</li>
+                <li>Numerical sensitivity analysis</li>
+            </ul>
+            <div class="project-status">Planned</div>
+        </div>
+
+
+    </div>
+</div>
+</section>
+
+
+<!-- WORKFLOW -->
+
+<section class="content-section workflow" id="workflow">
+<div class="container">
+
+    <h2 class="section-heading">Computational Workflows</h2>
+
+    <p class="section-intro">
+        Each investigation will follow a reproducible
+        computational workflow, from scientific questions
+        and data acquisition to interpretation and documentation.
+    </p>
+
+    <div class="workflow-steps">
+
+        <div class="step">
+            <h3>01. Research Question</h3>
+            <p>
+                Identify a scientific problem and formulate
+                testable questions about glacier processes.
+            </p>
+        </div>
+
+        <div class="step">
+            <h3>02. Data Acquisition</h3>
+            <p>
+                Identify appropriate satellite imagery,
+                observational datasets, climate records
+                and model outputs.
+            </p>
+        </div>
+
+        <div class="step">
+            <h3>03. Processing</h3>
+            <p>
+                Clean, process and analyse data using
+                appropriate scientific and geospatial tools.
+            </p>
+        </div>
+
+        <div class="step">
+            <h3>04. Computation</h3>
+            <p>
+                Apply mathematical models, numerical
+                methods and statistical techniques.
+            </p>
+        </div>
+
+        <div class="step">
+            <h3>05. Visualisation</h3>
+            <p>
+                Present results through scientific plots,
+                maps, spatial distributions and simulations.
+            </p>
+        </div>
+
+        <div class="step">
+            <h3>06. Interpretation</h3>
+            <p>
+                Interpret findings in the context of
+                glacier physics, limitations and
+                existing scientific literature.
+            </p>
+        </div>
+
+    </div>
+</div>
+</section>
+
+
+<!-- FUTURE DIRECTIONS -->
+
+<section class="content-section" id="future">
+<div class="container">
+
+    <h2 class="section-heading">Future Computational Directions</h2>
+
+    <p class="section-intro">
+        Computational glaciology is an expanding field.
+        The following topics represent additional workflows
+        and research directions that may be incorporated
+        as the collection develops.
+    </p>
+
+    <div class="future-list">
+
+        <div class="future-item">
+            Glacier mass-balance reconstruction
+        </div>
+
+        <div class="future-item">
+            Glacier thickness and bed topography analysis
+        </div>
+
+        <div class="future-item">
+            Glacier hydrology and meltwater routing
+        </div>
+
+        <div class="future-item">
+            Subglacial drainage and water storage
+        </div>
+
+        <div class="future-item">
+            Debris-cover distribution and thermal effects
+        </div>
+
+        <div class="future-item">
+            Ice-cliff and supraglacial pond interactions
+        </div>
+
+        <div class="future-item">
+            Machine learning for glacier mapping
+        </div>
+
+        <div class="future-item">
+            Physics-informed machine learning
+        </div>
+
+        <div class="future-item">
+            Glacier sensitivity and uncertainty analysis
+        </div>
+
+        <div class="future-item">
+            Glacier–lake coupled modelling
+        </div>
+
+        <div class="future-item">
+            Glacier response to future climate scenarios
+        </div>
+
+        <div class="future-item">
+            Numerical solutions of glacier flow equations
+        </div>
+
+    </div>
+</div>
+</section>
+
+
+<!-- CONTRIBUTION -->
+
+<section class="contribute">
+<div class="container">
+
+    <h2>A Growing Computational Research Collection</h2>
+
+    <p>
+        This section is intended to evolve alongside advances
+        in computational methods, scientific understanding
+        and the availability of glacier observations.
+
+        Each project will aim to document its scientific
+        motivation, datasets, methodology, computational
+        implementation, results and limitations.
+
+        The broader objective is to encourage quantitative,
+        reproducible and physically informed investigations
+        of glacier systems.
+    </p>
+
+</div>
+</section>
+
+
+<footer>
+    <p>
+        Centre for Quantitative Glaciology
+    </p>
+    <p>
+        Exploring the cryosphere through mathematics,
+        computation and scientific inquiry.
+    </p>
+    <p style="margin-top:10px;">
+        <a href="index.html">Return to CQG Home</a>
+    </p>
+</footer>
+
+</body>
+</html>
